@@ -17532,6 +17532,1141 @@
       },
       "notify": true,
       "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "radarpwn",
+      "name": "RadarPWN",
+      "url": "https://zenodo.org/records/7188636",
+      "task": "Attack detection (maritime radar)",
+      "domain": "Maritime OT / Integrated bridge systems",
+      "data": [
+        "PCAP",
+        "JSON",
+        "Logs"
+      ],
+      "paper": {
+        "cite": "Wolsing et al., IEEE LCN 2022",
+        "title": "Network Attacks Against Marine Radar Systems: A Taxonomy, Simulation Environment, and Dataset",
+        "doi": "10.1109/LCN53696.2022.9843801"
+      },
+      "notes": "Fraunhofer FKIE and RWTH Aachen University. Cyberattacks against the radar network of an integrated bridge system, emulated in three environments (BridgeCommand ship simulator, Radar Attack Tool and OpenCPN chart plotter): Navico BR24 and NMEA 0183 traffic in benign and attack scenarios (denial of service, scaling, rotation, translation, addition, removal and relocation of radar targets). 72 packet captures, about 22 hours, with the configuration files and logs of each run; 1.2 GB network archive, and a second archive with screen recordings of the runs. The captures contain ground-truth timing markers, which should be removed before training. Version 1.0.2.",
+      "category": "industrial",
+      "year": "2022",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "7"
+      },
+      "attack_families": [
+        "dos",
+        "spoofing"
+      ],
+      "size": {
+        "gb": "1.2",
+        "count": "72 captures"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "stin-sat20-ter20",
+      "name": "STIN (SAT20 / TER20)",
+      "aliases": [
+        "SAT20",
+        "TER20"
+      ],
+      "url": "https://github.com/kun9717/STIN-data-set/",
+      "task": "Intrusion detection (satellite-terrestrial networks)",
+      "domain": "Satellite-terrestrial integrated networks",
+      "data": [
+        "Flows (CSV)"
+      ],
+      "paper": {
+        "cite": "Li, Zhou, Tu, Wang & Zhang, IEEE Access 2020",
+        "title": "Distributed Network Intrusion Detection System in Satellite-Terrestrial Integrated Networks Using Federated Learning",
+        "doi": "10.1109/ACCESS.2020.3041641"
+      },
+      "notes": "Beijing Jiaotong University. Flow-based security data of a satellite-terrestrial integrated network emulated on a virtual SDN testbed, in two partitions: SAT20 from the satellite network (132,320 records) and TER20 from the terrestrial network (177,244 records), with DDoS, botnet, web and backdoor attacks; 309,564 records in total, 18.65 MB. No licence is stated for the data.",
+      "category": "backbone",
+      "year": "2020",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "dos",
+        "botnet-c2",
+        "web",
+        "malware"
+      ],
+      "size": {
+        "gb": "0.02",
+        "count": "309,564 records"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "sti-satellite-terrestrial",
+      "name": "STI (Satellite-Terrestrial Integrated) Dataset",
+      "url": "https://github.com/hjp007/STI",
+      "task": "Intrusion detection (satellite-terrestrial networks)",
+      "domain": "Satellite-terrestrial integrated networks",
+      "data": [
+        "CSV features (RAR archives)"
+      ],
+      "paper": {
+        "cite": "He, Li, Zhang, Niu & Li, IEEE TIFS 2025",
+        "title": "A Synthetic Data-Assisted Satellite Terrestrial Integrated Network Intrusion Detection Framework",
+        "doi": "10.1109/TIFS.2025.3530676"
+      },
+      "notes": "Simulated with OMNeT++ and INET: benign traffic and seven attacks, three in the satellite domain (signal disruption, UDP flood, jamming) and four in the terrestrial domain (DoS, DDoS, brute force, infiltration), in eight RAR archives, one per class. No licence is stated.",
+      "category": "backbone",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "7"
+      },
+      "attack_families": [
+        "dos",
+        "bruteforce",
+        "other"
+      ],
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "someip-traffic-kim",
+      "name": "SOME/IP Traffic (Kim et al.)",
+      "url": "https://figshare.com/articles/dataset/SOME_IP_traffic_normal_and_abnormal_traffic_/30970450",
+      "task": "In-vehicle intrusion detection (SOME/IP)",
+      "domain": "Automotive Ethernet (SOME/IP)",
+      "data": [
+        "PCAP"
+      ],
+      "paper": {
+        "cite": "Kim, Park, You & Kwak, Systems 2026",
+        "title": "XGBoost-Based Anomaly Detection Framework for SOME/IP in In-Vehicle Networks",
+        "doi": "10.3390/systems14020196"
+      },
+      "notes": "Korea University Sejong Campus and Kookmin University. Packet captures of an emulated SOME/IP network of nine virtual ECUs (vSomeIP) with publish-subscribe communication: benign traffic and denial of service, fuzzing, man-in-the-middle, spoofing and dropping attacks; 14,233,348 samples before augmentation. Distinct from SOME/IP IDS and SOMID. 2.11 GB. Licence CC BY 4.0.",
+      "category": "automotive",
+      "year": "2026",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "5"
+      },
+      "attack_families": [
+        "dos",
+        "fuzzing",
+        "spoofing"
+      ],
+      "size": {
+        "gb": "2.11",
+        "count": "14.2M samples"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "sip-dataset-gorbatov",
+      "name": "SIP Dataset (Gorbatov & Zhurba)",
+      "url": "https://github.com/VytalyGorbatov/sip-dataset",
+      "task": "VoIP intrusion detection (SIP)",
+      "domain": "VoIP / SIP",
+      "data": [
+        "Flow records with SIP payload (JSON)"
+      ],
+      "paper": {
+        "cite": "Gorbatov & Zhurba, System Technologies 2026",
+        "title": "Створення датасету на основі подій, класифікованих системою виявлення мережевих вторгнень",
+        "doi": "10.34185/1562-9945-3-164-2026-02"
+      },
+      "notes": "SIP traffic of an emulated VoIP environment (Asterisk on Docker): benign calls and SIP fuzzing, evasion and semantic exploitation in 27 mutation families, evaluated against Snort 3. 105,825 flow records (12,934 malicious) in JSON with the SIP message, a binary ground-truth label and the Snort alert of each record, split into training, validation and test sets; original archive 32.1 MB. No licence is stated.",
+      "category": "enterprise",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "fuzzing",
+        "exploitation"
+      ],
+      "size": {
+        "gb": "0.03",
+        "count": "105,825 records"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "rit-security-datasets",
+      "name": "RIT Security Datasets for Network and System Research",
+      "url": "https://repository.rit.edu/data/2/",
+      "task": "Attack detection",
+      "domain": "Enterprise network",
+      "data": [
+        "PCAPNG",
+        "Text and PDF documentation"
+      ],
+      "paper": {
+        "cite": "Hartpence, Johnson & Stackpole, RIT 2023",
+        "title": "Security Datasets for Network and System Research",
+        "doi": "10.57673/gccis-qj60"
+      },
+      "notes": "Rochester Institute of Technology. A collection of packet captures from attacks and information gathering in a controlled enterprise network: ARP and ICMP man-in-the-middle, scanning, a DNS covert channel and command and control with six frameworks, in 12 archives with documentation; about 36.8 MB.",
+      "category": "enterprise",
+      "year": "2023",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "emulated",
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "scanning",
+        "botnet-c2",
+        "exfiltration",
+        "spoofing"
+      ],
+      "size": {
+        "gb": "0.04",
+        "count": "12 archives"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "uam-bgp-120",
+      "name": "UAM-BGP-120 (Graph vs. Volumetric)",
+      "url": "https://github.com/jimenez-alvaro/bgp-anomaly-detection-graph-vs-volumetric",
+      "task": "BGP anomaly detection",
+      "domain": "Internet routing (BGP)",
+      "data": [
+        "CSV features (topological and volumetric)"
+      ],
+      "paper": {
+        "cite": "Jiménez Martín, Motaali, López de Vergara & de Pedro, CNSM 2026",
+        "title": "Graph Topology vs. Volumetric Features for BGP Anomaly Detection: An Empirical Evaluation",
+        "url": "https://github.com/jimenez-alvaro/bgp-anomaly-detection-graph-vs-volumetric"
+      },
+      "notes": "Universidad Autónoma de Madrid. 120 real BGP incidents from 2004 to 2023 in four anomaly categories, observed passively from the RIPE RIS collector rrc04, in two representations of the same corpus: 14 graph-topological features and 32 volumetric features (two CSV files, 3.27 MB), with the extraction and evaluation code. Code under MIT licence; no licence is stated for the data.",
+      "category": "backbone",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": "4"
+      },
+      "attack_families": [
+        "other"
+      ],
+      "derivation_tool": "BML",
+      "size": {
+        "gb": "0.003",
+        "count": "120 incidents"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "bgp-bursty-announcements-indosat",
+      "name": "BGP Bursty Announcements (Indosat incident)",
+      "url": "https://zenodo.org/records/3667719",
+      "task": "BGP anomaly detection",
+      "domain": "Internet routing (BGP)",
+      "data": [
+        "BGP updates (JSON)",
+        "Inter-arrival times database"
+      ],
+      "paper": {
+        "cite": "Moriano, Hill & Camp, Computer Networks 2021",
+        "title": "Using bursty announcements for detecting BGP routing anomalies",
+        "doi": "10.1016/j.comnet.2021.107835"
+      },
+      "notes": "Oak Ridge National Laboratory, Spelman College and Indiana University. BGP control-plane data of the operational Internet (RouteViews, BGPStream) to reproduce the analysis of the 2014 Indosat incident, with prefix hijacking and routing anomalies: updates and inter-arrival times of announcements in JSON and a database file; 13.8 GB. For non-commercial use only.",
+      "category": "backbone",
+      "year": "2020",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "other"
+      ],
+      "size": {
+        "gb": "13.8"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "natwork-ot-ics-attacks",
+      "name": "NATWORK OT-ICS Attacks Dataset (Montimage)",
+      "url": "https://natwork-data-portal.iti.gr/dataset/ot-ics-attacks-dataset",
+      "task": "ICS attack detection",
+      "domain": "ICS / OT (OpenPLC, ScadaBR)",
+      "data": [
+        "Flow and session features (CSV)"
+      ],
+      "paper": {
+        "cite": "Montimage, NATWORK data portal 2025",
+        "title": "OT-ICS attacks dataset",
+        "url": "https://natwork-data-portal.iti.gr/dataset/ot-ics-attacks-dataset"
+      },
+      "notes": "Montimage, EU project NATWORK. Network traffic features of a multi-stage IT/OT attack in a controlled industrial testbed with OpenPLC, ScadaBR, a vulnerable web application and Apache Tomcat (CVE-2021-44228 and CVE-2009-3548): benign traffic and the stages of scanning, Log4Shell discovery and exploitation, lateral movement and command and control, in six CSV files of flow and session features; packet captures are not distributed. 12.3 MiB. Licence ODbL.",
+      "category": "industrial",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "5"
+      },
+      "attack_families": [
+        "scanning",
+        "exploitation",
+        "lateral",
+        "botnet-c2"
+      ],
+      "size": {
+        "gb": "0.013"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "ctu-aip-attacks-2022",
+      "name": "CTU-AIP-Attacks-2022",
+      "url": "https://zenodo.org/records/7684550",
+      "task": "Attack analysis (honeypots)",
+      "domain": "Honeypot / IoT",
+      "data": [
+        "Daily aggregates per attacker (CSV)"
+      ],
+      "paper": {
+        "cite": "Bogado, Valeros & García, Zenodo 2023",
+        "title": "CTU-AIP-Attacks-2022",
+        "doi": "10.5281/zenodo.7684550"
+      },
+      "notes": "Stratosphere Laboratory, Czech Technical University in Prague. Attacks on 27 physical IoT honeypots, captured passively with Zeek and aggregated per attacker source address and day (flows, duration, packets and bytes), in 365 daily CSV files; raw packet captures are not distributed. All traffic is unsolicited, so there are no labels. 42.1 MB. Licence CC BY 4.0.",
+      "category": "backbone",
+      "year": "2023",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": null,
+      "derivation_tool": "Zeek",
+      "size": {
+        "gb": "0.04",
+        "count": "365 daily files"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "ai4cyber-apt-sandworm",
+      "name": "APT Sandworm Dataset (AI4CYBER)",
+      "url": "https://zenodo.org/records/16911636",
+      "task": "APT detection (critical infrastructure)",
+      "domain": "ICS / Wide-area monitoring system",
+      "data": [
+        "PCAP",
+        "Labelled flows (CSV)"
+      ],
+      "paper": {
+        "cite": "Iturbe, Dalamagkas, Radoglou-Grammatikis, Rios & Toledo, Future Generation Computer Systems 2026",
+        "title": "A pattern-aware LSTM-based approach for APT detection leveraging a realistic dataset for critical infrastructure security",
+        "doi": "10.1016/j.future.2025.108308"
+      },
+      "notes": "Tecnalia, Public Power Corporation (Greece), K3Y, MetaMind Innovations and University of Western Macedonia, EU project AI4CYBER. Emulated multi-stage advanced persistent threat, with reconnaissance and exploitation, against a wide-area monitoring system: one 1.8 GB packet capture and labelled flows (CSV, 1.3 MB) with multiclass labels.",
+      "category": "industrial",
+      "year": "2025",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "scanning",
+        "exploitation"
+      ],
+      "size": {
+        "gb": "1.8"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "ai4cyber-knxnet-ip-ids",
+      "name": "KNXnet/IP Intrusion Detection Dataset (AI4CYBER)",
+      "url": "https://zenodo.org/records/16957517",
+      "task": "Intrusion detection (building automation)",
+      "domain": "Building automation (KNXnet/IP)",
+      "data": [
+        "PCAP",
+        "Flows (generic and KNX-specific, CSV)"
+      ],
+      "paper": {
+        "cite": "Dalamagkas et al., Zenodo 2025",
+        "title": "KNXnet/IP Intrusion Detection Dataset",
+        "doi": "10.5281/zenodo.16957517"
+      },
+      "notes": "Public Power Corporation (Greece), MetaMind Innovations, University of Western Macedonia, Democritus University of Thrace and Kingston University, EU project AI4CYBER. Eight attack scenarios against a controlled KNXnet/IP building automation infrastructure: scanning, fuzzing, flooding (denial of service) and unauthorised access, as packet captures with generic and KNX-specific labelled flows. Distinct from the KNX BACS Security Dataset Bundle. Version 1.0.0; 602.4 MB. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2025",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "classes": {
+        "benign": null,
+        "attack": "8"
+      },
+      "attack_families": [
+        "scanning",
+        "fuzzing",
+        "dos",
+        "other"
+      ],
+      "size": {
+        "gb": "0.6",
+        "count": "8 scenarios"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "electron-sicam-goose-dos",
+      "name": "ELECTRON SICAM GOOSE DoS/DDoS",
+      "url": "https://zenodo.org/records/13912644",
+      "task": "ICS attack detection (IEC 61850)",
+      "domain": "ICS / Substation (IEC 61850 GOOSE)",
+      "data": [
+        "PCAPNG",
+        "CSV"
+      ],
+      "paper": {
+        "cite": "Enache, Stan & Barbulescu, Zenodo 2024",
+        "title": "Dataset for DoS and DDoS Attacks on Digital Meter SICAM via GOOSE Protocol Flooding",
+        "doi": "10.5281/zenodo.13912644"
+      },
+      "notes": "National University of Science and Technology Politehnica Bucharest and Electrica SA, EU project ELECTRON. Controlled experiments of DoS and DDoS attacks on a SICAM digital meter by GOOSE flooding (100 packets at 1 ms intervals, then 500), which make the meter unreachable by the control station; collected on 30 August 2024. Two captures with benign traffic, labelled per file. Version 1; 5.2 MB compressed. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2024",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "2"
+      },
+      "attack_families": [
+        "dos"
+      ],
+      "size": {
+        "gb": "0.005",
+        "count": "2 captures"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "electron-goose-fdi",
+      "name": "ELECTRON GOOSE False Data Injection",
+      "url": "https://zenodo.org/records/13908638",
+      "task": "ICS attack detection (IEC 61850)",
+      "domain": "ICS / Substation (IEC 61850 GOOSE)",
+      "data": [
+        "PCAPNG",
+        "CSV"
+      ],
+      "paper": {
+        "cite": "Enache, Stan & Barbulescu, Zenodo 2024",
+        "title": "Dataset for Detecting False Data Injection Attacks in GOOSE Protocol Communication between RTU and Bay Protection Unit",
+        "doi": "10.5281/zenodo.13908638"
+      },
+      "notes": "National University of Science and Technology Politehnica Bucharest and Electrica SA, EU project ELECTRON. False data injection attacks on the GOOSE communication between a remote terminal unit and a bay protection unit in an experimental industrial network, collected on 8 August 2024: two captures with clean traffic and FDI attacks, labelled per file. Version 1; 941 KB compressed. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2024",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "other"
+      ],
+      "size": {
+        "gb": "0.001",
+        "count": "2 captures"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "coap-uad",
+      "name": "CoAP_UAD (CoAP Under Attack Dataset)",
+      "url": "https://doi.org/10.6084/m9.figshare.26362876.v2",
+      "task": "IoT intrusion detection (CoAP)",
+      "domain": "IoT (CoAP)",
+      "data": [
+        "CSV (frames)"
+      ],
+      "paper": {
+        "cite": "Aveleira-Mata et al., Data in Brief 2025",
+        "title": "CoAP_UAD: CoAP under attack dataset — A comprehensive dataset for CoAP-based IoT security research",
+        "doi": "10.1016/j.dib.2025.112210"
+      },
+      "notes": "University of León and University of A Coruña. Traffic of a physical IoT testbed (ESP8266 devices, OpenWRT) with CoAP, UDP and DNS, under cross-protocol, man-in-the-middle and denial-of-service attacks on vulnerabilities described in the CoAP RFC: three CSV files with 117,946 frames (102,944 benign, 15,002 attack) and a binary label per frame. From the same group as MQTT_UAD. Version 2. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "3"
+      },
+      "attack_families": [
+        "dos",
+        "spoofing",
+        "other"
+      ],
+      "size": {
+        "gb": "0.08",
+        "count": "117,946 frames"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "web-ids23",
+      "name": "WEB-IDS23",
+      "url": "https://doi.org/10.26249/FK2/MOCIY8",
+      "task": "Intrusion detection (web and network services)",
+      "domain": "Network / Web services",
+      "data": [
+        "Flows (Zeek FlowMeter, CSV)"
+      ],
+      "paper": {
+        "cite": "Lanfer, Brockmann & Aschenbruck, DIMVA 2025",
+        "title": "Poster: Generating the WEB-IDS23 Dataset",
+        "doi": "10.1007/978-3-031-97620-9_4"
+      },
+      "notes": "Osnabrück University. Traffic emulated on OpenStack with HTTP and HTTPS, FTP, SMTP and SSH services: 12,059,749 flows with 82 features extracted with Zeek FlowMeter, one CSV file per class, multiclass labels for 20 attack types (brute force, denial of service, scans, web exploitation). Also on the authors' GitHub repository. Licence CC BY-SA 4.0.",
+      "category": "web",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "20"
+      },
+      "attack_families": [
+        "bruteforce",
+        "dos",
+        "scanning",
+        "web"
+      ],
+      "derivation_tool": "Zeek FlowMeter",
+      "size": {
+        "count": "12,059,749 flows"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "ziza-dns-exfiltration",
+      "name": "DNS Exfiltration Dataset (Žiža et al.)",
+      "url": "https://data.mendeley.com/datasets/c4n7fckkz3/3",
+      "task": "DNS exfiltration detection",
+      "domain": "DNS",
+      "data": [
+        "CSV features"
+      ],
+      "paper": {
+        "cite": "Žiža, Tadić & Vuletić, International Journal of Information Security 2023",
+        "title": "DNS exfiltration detection in the presence of adversarial attacks and modified exfiltrator behaviour",
+        "doi": "10.1007/s10207-023-00723-w"
+      },
+      "notes": "University of Belgrade. More than 50 million DNS requests recorded on a DNS server of an ISP, with IP addresses anonymised, together with exfiltration and tunnelling performed with DNSExfiltrator and Iodine; single-request and aggregate features give about 35 million records. A second file holds only exfiltrations by a modified DNSExfiltrator with randomised timing and lower entropy (adversarial variant). Version 3. Licence CC BY 4.0.",
+      "category": "web",
+      "year": "2023",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "exfiltration"
+      ],
+      "size": {
+        "count": "35M records"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "electron-kios-suc4",
+      "name": "ELECTRON KIOS SUC4 (Substation GOOSE)",
+      "url": "https://zenodo.org/records/12960228",
+      "task": "ICS attack detection (IEC 61850)",
+      "domain": "ICS / Substation protection (IEC 61850 GOOSE)",
+      "data": [
+        "PCAPNG",
+        "Electrical measurements (CSV, MAT)"
+      ],
+      "paper": {
+        "cite": "Tekki, Hadjidemetriou, Asprou & Ciornei, Zenodo 2024",
+        "title": "Dataset for KIOS CoE Sandboxing use-case SUC4 corresponding to cyber attacks affecting the Coordinated Overcurrent Protection Scheme (IEC 61850 GOOSE)",
+        "doi": "10.5281/zenodo.12960228"
+      },
+      "notes": "KIOS Centre of Excellence, University of Cyprus, EU project ELECTRON. Sandboxing use case on the coordinated overcurrent protection of a substation, with real-time electrical simulation and IEDs communicating over IEC 61850 GOOSE: normal operation and false data injection (scenario 1), normal operation with a breaker failure and message suppression (scenario 2), with electrical measurements and GOOSE packet captures, labelled per scenario. The network part is four PCAPNG files of 952.7 KB, within 255.2 MB in total. Version 1. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2024",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "2"
+      },
+      "attack_families": [
+        "other"
+      ],
+      "size": {
+        "gb": "0.001",
+        "count": "4 captures"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "electron-kios-suc2",
+      "name": "ELECTRON KIOS SUC2 (Wide Area Protection)",
+      "url": "https://zenodo.org/records/12949261",
+      "task": "ICS attack detection (IEEE C37.118)",
+      "domain": "ICS / Wide-area protection (IEEE C37.118)",
+      "data": [
+        "PCAPNG",
+        "Electrical measurements (CSV, MAT)"
+      ],
+      "paper": {
+        "cite": "Charalambous, Asprou, Ciornei & Hadjidemetriou, Zenodo 2024",
+        "title": "Dataset for Sandboxing use case SUC2 related to cyber attacks affecting Wide Area Protection",
+        "doi": "10.5281/zenodo.12949261"
+      },
+      "notes": "KIOS Centre of Excellence, University of Cyprus, EU project ELECTRON. Sandboxing use case on a wide-area protection scheme fed by PMUs, on a digital twin of the IEEE 9-bus system with OPAL-RT and Typhoon: a short-circuit fault (scenario 1), man-in-the-middle false data injection on PMU measurements (scenario 2) and man-in-the-middle with denial of service (scenario 3), as time series of measurements labelled per scenario. Only scenario 3 contains network traffic (IEEE C37.118 over UDP): one 835.8 KB PCAPNG file and a 590 KB CSV, within 1.7 GB in total. Version 1.0. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2024",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": "2"
+      },
+      "attack_families": [
+        "dos",
+        "other"
+      ],
+      "size": {
+        "gb": "0.002",
+        "count": "1 capture"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "ciciomt2024-cleaned",
+      "name": "CICIoMT2024 Cleaned Dataset",
+      "url": "https://zenodo.org/records/19452870",
+      "task": "IoMT multiprotocol IDS",
+      "domain": "IoMT",
+      "data": [
+        "Parquet",
+        "CSV"
+      ],
+      "paper": {
+        "cite": "Dadkhah et al., Internet of Things 2024",
+        "title": "CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT",
+        "doi": "10.1016/j.iot.2024.101351"
+      },
+      "notes": "Bina Nusantara University, Harapan Bangsa Institute of Technology, Bandung Institute of Technology and University of Indonesia. Cleaned and structured derivative of CICIoMT2024 by a four-phase preprocessing and exploratory analysis pipeline: Wi-Fi/MQTT flows (9,128,910 records) and Bluetooth Low Energy records with the multiclass labels of the original (DoS and DDoS, reconnaissance, spoofing, MQTT attacks), with the outputs of each phase; no raw packet captures. Version 1.0; 250.6 MB compressed. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "18"
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "spoofing",
+        "other"
+      ],
+      "size": {
+        "gb": "0.25",
+        "count": "9,128,910 flows (Wi-Fi/MQTT)"
+      },
+      "parents": [
+        "ciciomt2024"
+      ],
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "ainception",
+      "name": "AInception Dataset",
+      "url": "https://zenodo.org/records/17659656",
+      "task": "Intrusion detection and threat correlation",
+      "domain": "Military ICT / UAV / IT-OT",
+      "data": [
+        "NetFlow (JSON)",
+        "Host logs",
+        "Suricata alerts",
+        "STIX graphs",
+        "PCAP fragments"
+      ],
+      "paper": {
+        "cite": "AInception Consortium, FFI Report 25/039",
+        "title": "The AInception Dataset",
+        "doi": "10.5281/zenodo.17659656"
+      },
+      "notes": "AInception consortium (European Defence Fund, grant 101103385) with FFI. System, network and cyber-physical logs of 15 simulations of three military cyber-defence storylines: UAV border surveillance (SL100), a non-combatant evacuation operation (SL300) and a battlegroup home base (SL700), with benign activity and multi-step attacks (reconnaissance, exploitation, lateral movement, persistence, privilege escalation, disruption). NetFlow, host logs, Suricata alerts, packet capture fragments, UAV flight logs and STIX infrastructure graphs, with partial labels and MITRE ATT&CK mapping. One record for the 15 simulations. 133.6 GB. Licence CC BY 4.0.",
+      "category": "enterprise",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null,
+        "attck": true
+      },
+      "attack_families": [
+        "scanning",
+        "exploitation",
+        "lateral",
+        "attck"
+      ],
+      "size": {
+        "gb": "133.6",
+        "count": "15 simulations"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "composed-encrypted-malicious-traffic",
+      "name": "Composed Encrypted Malicious Traffic Dataset",
+      "url": "https://data.mendeley.com/datasets/ztyk4h3v6s/2",
+      "task": "Encrypted malicious traffic detection",
+      "domain": "Encrypted traffic / Merged benchmarks",
+      "data": [
+        "CSV features (113)"
+      ],
+      "paper": {
+        "cite": "Wang, Fok & Thing, Computers & Security 2022",
+        "title": "Machine learning for encrypted malicious traffic detection: Approaches, datasets and comparative study",
+        "doi": "10.1016/j.cose.2021.102542"
+      },
+      "notes": "ST Engineering, Singapore. Balanced composite of encrypted malicious and legitimate traffic from five public datasets (Malware Capture Facility Project, ISCX IDS2012, CICIDS2017, CIC-AndMal2017 and UNSW NS2019): 113 features per session, up to 15 packets per session, 117,627 sessions and 1,637,017 packets according to the paper, with binary labels and training and test samples. Distinct from the Encrypted Traffic Feature Dataset of Wang & Thing. Version 2 (12 October 2021). Licence CC BY 4.0.",
+      "category": "encrypted",
+      "year": "2021",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "mix",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "malware",
+        "botnet-c2"
+      ],
+      "size": {
+        "count": "117,627 sessions"
+      },
+      "parents": [
+        "stratosphere-malware-capture-facility",
+        "cic-iscx-2012",
+        "cicids2017",
+        "cic-andmal2017"
+      ],
+      "parents_text": [
+        "UNSW NS2019"
+      ],
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "origami-5g-security-traces",
+      "name": "ORIGAMI 5G Security Trace Dataset",
+      "url": "https://zenodo.org/records/21295720",
+      "task": "Security mechanism analysis (5G)",
+      "domain": "5G NSA (RRC/NAS)",
+      "data": [
+        "Decoded RRC/NAS messages (TXT)",
+        "CSV",
+        "Python scripts"
+      ],
+      "paper": {
+        "cite": "Lasierra et al., IEEE Open Journal of the Communications Society 2025",
+        "title": "Fact-Checking 5G Security: Bridging the Gap Between Expectations and Reality",
+        "doi": "10.1109/OJCOMS.2025.3593140"
+      },
+      "notes": "i2CAT, EU project ORIGAMI. Anonymised 5G RRC and NAS messages from a commercial non-standalone network, in 2,262 repeated recordings, with a derived structured dataset and the extraction scripts. The traces have no labels and no attack classes: the dataset supports the assessment of the security mechanisms in use, not supervised intrusion detection. No raw packet captures. 2 GB. Licence CC BY 4.0.",
+      "category": "5g",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": null,
+      "size": {
+        "gb": "2",
+        "count": "2,262 recordings"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "modbus-pv-inverter-attacks",
+      "name": "Modbus/TCP PV Inverter Attack Dataset",
+      "url": "https://zenodo.org/records/23321341",
+      "task": "ICS attack detection (Modbus/TCP)",
+      "domain": "ICS / Photovoltaic inverter (Modbus/TCP)",
+      "data": [
+        "PCAPNG"
+      ],
+      "paper": {
+        "cite": "Kujovic, Zenodo 2026",
+        "title": "Modbus/TCP PV Inverter Attack Dataset",
+        "doi": "10.5281/zenodo.23321341"
+      },
+      "notes": "Technische Hochschule Mittelhessen. Anonymised packet captures of six experimental sessions against a commercial residential photovoltaic inverter on a physical testbed (Modbus/TCP, ARP, ICMP): command injection, register probing, ARP-poisoning denial of service and spoofing, and a baseline reconnaissance session, labelled per session. A small dataset: 2,744 packets are published, out of 12,530 captured. Vendor and model are not disclosed. Version 1.0.0; 65.9 KB. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2026",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "exploitation",
+        "scanning",
+        "dos",
+        "spoofing"
+      ],
+      "size": {
+        "count": "2,744 packets"
+      },
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "trace-share-meaning-preservation",
+      "name": "Trace-Share: Trace Meaning Preservation",
+      "url": "https://zenodo.org/records/3547528",
+      "task": "Benchmark dataset composition",
+      "domain": "Network / Composite traces",
+      "data": [
+        "PCAP",
+        "YAML",
+        "Alerts (XML)",
+        "CSV"
+      ],
+      "family": "Trace-Share",
+      "paper": {
+        "cite": "Cermak et al., TMA 2018",
+        "title": "Towards Provable Network Traffic Measurement and Analysis via Semi-Labeled Trace Datasets",
+        "doi": "10.23919/TMA.2018.8506498"
+      },
+      "notes": "Masaryk University. Data of the evaluation of trace meaning preservation in the Trace-Share project: five attack traces (HTTP flood DoS, FTP brute force, Pony Loader botnet, Nmap scan, WannaCry ransomware) combined with background traffic from CSE-CIC-IDS2018, as original, normalised and adjusted packet captures with ID2T annotations, IDS alerts and per-trace CSV files. Version 1.0.0; 491 MB (150.5 MB of traces).",
+      "category": "enterprise",
+      "year": "2019",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "mix",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "5"
+      },
+      "attack_families": [
+        "dos",
+        "bruteforce",
+        "botnet-c2",
+        "scanning",
+        "malware"
+      ],
+      "derivation_tool": "ID2T",
+      "size": {
+        "gb": "0.49",
+        "count": "5 scenarios"
+      },
+      "parents": [
+        "cse-cic-ids2018"
+      ],
+      "notify": true,
+      "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "trace-share-statistical-preservation",
+      "name": "Trace-Share: Statistical Characteristics Preservation",
+      "url": "https://zenodo.org/records/3553063",
+      "task": "Benchmark dataset composition",
+      "domain": "Network / Composite traces",
+      "data": [
+        "PCAP",
+        "YAML",
+        "Statistics",
+        "Notebook"
+      ],
+      "family": "Trace-Share",
+      "paper": {
+        "cite": "Cermak et al., TMA 2018",
+        "title": "Towards Provable Network Traffic Measurement and Analysis via Semi-Labeled Trace Datasets",
+        "doi": "10.23919/TMA.2018.8506498"
+      },
+      "notes": "Masaryk University. Data of the evaluation of statistical characteristics preservation in the Trace-Share project, a separate experiment from Trace Meaning Preservation: 72 attack traces from public sources (exploitation, malware and other categories) combined with background traffic from CSE-CIC-IDS2018, as normalised packet captures (104.5 MB) and combination configurations, with the statistics computed by ID2T and their differences. Version 1.0.0; 1.3 GB.",
+      "category": "enterprise",
+      "year": "2019",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "mix",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "72"
+      },
+      "attack_families": [
+        "exploitation",
+        "malware"
+      ],
+      "derivation_tool": "ID2T",
+      "size": {
+        "gb": "1.3",
+        "count": "72 attack traces"
+      },
+      "parents": [
+        "cse-cic-ids2018"
+      ],
+      "notify": true,
+      "new_since": "2026-11-28"
     }
   ],
   "model_intro": "Each dataset of the Observatory is described by the same entity model as the paper: the dataset at the centre, linked to ten entities. The five above it describe where the dataset comes from (dashed lines are optional associations: not every dataset has a family, a paper or a derivation tool); the five below describe what it contains and how to get it. Every value is also a filter of the catalogue: select one to see the datasets that have it.",
