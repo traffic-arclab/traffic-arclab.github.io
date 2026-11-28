@@ -29,6 +29,11 @@
           "iomt-trafficdata"
         ]
       }
+    },
+    {
+      "version": "1.2",
+      "date": "2026-11-28",
+      "summary": "123 datasets added (374 available in total); 14 datasets updated with new versions, links, papers and licences."
     }
   ],
   "changelog_since": "2026-11-06",

@@ -60,7 +60,7 @@
    "domain": "enterprise",
    "year": "2026",
    "task": "Intrusion detection",
-   "url": "https://zenodo.org/records/24394558",
+   "url": "https://zenodo.org/records/24562314",
    "paper": "Corățu, Apostol, Toma & Aciobanitei, Zenodo 2026 — Multi-source Cybersecurity LAN dataset"
   },
   {
@@ -106,7 +106,7 @@
    "year": "2026",
    "task": "Intrusion detection",
    "url": "https://zenodo.org/records/23610536",
-   "paper": "Shui, Zenodo 2026 — A Network Intrusion Detection Dataset for Geothermal Well Scale inhibitor Injection Control Systems"
+   "paper": "Wang, Shui, Sun, Zhang, Wan & Wei, Scientific Data 2026 — A Network Intrusion Detection Dataset for Geothermal Well Scale Inhibitor Injection Control Systems"
   },
   {
    "id": "ics-nad",
@@ -170,6 +170,1113 @@
    "task": "Intrusion detection",
    "url": "https://zenodo.org/records/23198408",
    "paper": "Aiddi et al., IEEE Access 2026 — GSBP-CP: A Real-Hardware Cross-Layer Dataset and Benchmark for Intrusion Detection in Grid-Connected Photovoltaic Systems"
+  },
+  {
+   "id": "orion-2026",
+   "name": "Orion 2026",
+   "domain": "ddos",
+   "year": "2026",
+   "task": "DDoS detection",
+   "url": "https://www.uel.br/grupos/orion/datasets/orion-2026.html",
+   "paper": "Schiavon et al., IEEE Access 2026 — Orion 2026: An IP Flow Dataset for Network Traffic Analysis and DDoS Intrusion Detection"
+  },
+  {
+   "id": "soc-mld",
+   "name": "SOC-MLD",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/23116148",
+   "paper": "Mai, Nguyễn, Phan & Lê, Zenodo 2026 — SOC-MLD: A Session-Aware Multi-Layer Dataset for Machine Learning-Based Network Attack Detection"
+  },
+  {
+   "id": "data4cyber",
+   "name": "Data4Cyber",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "Intrusion and anomaly detection",
+   "url": "https://zenodo.org/records/24105329",
+   "paper": "Sen et al., IEEE CSR 2026 — Data4Cyber: Labeled Cyber-Physical Datasets for Distribution-Grid Management Systems Under Representative OT Attacks"
+  },
+  {
+   "id": "but-annotated-encrypted-traffic",
+   "name": "Annotated Encrypted Network Traffic Dataset (BUT)",
+   "domain": "encrypted",
+   "year": "2026",
+   "task": "Malware detection and application / OS identification in encrypted traffic",
+   "url": "https://zenodo.org/records/18336960",
+   "paper": "Rysavy, Zenodo 2026 — Annotated Encrypted Network Traffic Dataset for Application, OS, and Malware Identification"
+  },
+  {
+   "id": "ai4cyber-uc3-pcaps",
+   "name": "AI4CYBER UC3 Cyberattack Packet Captures",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/15649231",
+   "paper": "PDMFC & Karagiannis, Zenodo 2025 — Shennina, HPing, Nmap Scanning, DDOS attack PCAPs"
+  },
+  {
+   "id": "minids",
+   "name": "MINIDS",
+   "domain": "automotive",
+   "year": "2026",
+   "task": "In-vehicle intrusion detection",
+   "url": "https://zenodo.org/records/19429093",
+   "paper": "Zhu et al., DAC 2026 — SCIMI: Semantic-Aware Collaborative Intrusion Detection for Multi-domain In-Vehicle Networks"
+  },
+  {
+   "id": "fg-entad",
+   "name": "FG-ENTAD",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Anomaly detection",
+   "url": "https://data.mendeley.com/datasets/g5dtm7349f/2",
+   "paper": "Quirumbay Yagual, Mendeley Data 2026 — FG-ENTAD"
+  },
+  {
+   "id": "sdn-idps",
+   "name": "SDN-IDPS",
+   "domain": "sdn",
+   "year": "2026",
+   "task": "Intrusion detection",
+   "url": "https://data.mendeley.com/datasets/gys6h7y3zv/1",
+   "paper": "Ahman, Mendeley Data 2026 — SDN-IDPS Dataset"
+  },
+  {
+   "id": "gecic-iot23",
+   "name": "GeCIC-IoT23",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT intrusion detection",
+   "url": "https://zenodo.org/records/24342276",
+   "paper": "Vitorino, Pinto, Maia, Amorim & Praça, FPS 2025 — Revisiting Network Traffic Analysis: Compatible Network Flows for ML Models"
+  },
+  {
+   "id": "gebot-iot",
+   "name": "GeBoT-IoT",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT intrusion detection",
+   "url": "https://zenodo.org/records/24191206",
+   "paper": "Vitorino, Pinto, Maia, Amorim & Praça, FPS 2025 — Revisiting Network Traffic Analysis: Compatible Network Flows for ML Models"
+  },
+  {
+   "id": "bigflow-nids",
+   "name": "BigFlow-NIDS",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Cross-dataset NIDS",
+   "url": "https://data.mendeley.com/datasets/nv729tbdgz/2",
+   "paper": "Uddin & Arefin, Mendeley Data 2026 — BigFlow-NIDS"
+  },
+  {
+   "id": "6tischset-2026",
+   "name": "6TiSCHSet-2026",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IIoT intrusion detection",
+   "url": "https://zenodo.org/records/22113022",
+   "paper": "Aydin, Aydin, Jin & Gormus, IEEE Access 2026 — 6TiSCHSet-2026: A Multi-Layer Attack Dataset and Leakage-Aware Intrusion-Detection Benchmark for IETF 6TiSCH Networks"
+  },
+  {
+   "id": "ics-dataset-sudyana",
+   "name": "ICS Dataset (Sudyana)",
+   "domain": "industrial",
+   "year": "2025",
+   "task": "Anomaly detection (attacks and faults)",
+   "url": "https://zenodo.org/records/17165850",
+   "paper": "Sudyana, Zenodo 2025 — ICS Dataset"
+  },
+  {
+   "id": "cesnet-cc25",
+   "name": "CESNET-CC25",
+   "domain": "malware",
+   "year": "2025",
+   "task": "Botnet C2 detection",
+   "url": "https://zenodo.org/records/16752462",
+   "paper": "Oškera, Koumar, Pokorná, Jeřábek & Čejka, Zenodo 2025 — CESNET-CC25: Long-term capture of C&C communication of botnets in the PCAP format"
+  },
+  {
+   "id": "dnstunnel2026",
+   "name": "DNSTunnel2026",
+   "domain": "web",
+   "year": "2026",
+   "task": "DNS tunneling detection",
+   "url": "https://zenodo.org/records/23326431",
+   "paper": "Buber, Kugu & Sahingoz, Zenodo 2026 — Detecting DNS Tunneling Attacks via a Realistic Dataset in a Multi-Dimensional Feature-Driven Machine Learning Framework"
+  },
+  {
+   "id": "ddos-host-background-traffic",
+   "name": "DDoS and Host Background Traffic",
+   "domain": "ddos",
+   "year": "2024",
+   "task": "DDoS detection",
+   "url": "https://zenodo.org/records/14049440",
+   "paper": "Zang, De Iaco, Wu & Savi, IEEE ICC 2025 — In-Kernel Traffic Sketching for Volumetric DDoS Detection"
+  },
+  {
+   "id": "doh-mobile-traffic",
+   "name": "DoH-Mobile-Traffic",
+   "domain": "web",
+   "year": "2025",
+   "task": "DoH detection",
+   "url": "https://zenodo.org/records/14839650",
+   "paper": "Zuo, Guo, Xu, Zhang & Cheng, Information Fusion 2025 — METC: A Hybrid Deep Learning Framework for Cross-Network Encrypted DNS over HTTPS Traffic Detection and Tunnel Identification"
+  },
+  {
+   "id": "federated-ocpp16-ids",
+   "name": "Federated OCPP 1.6 Intrusion Detection Dataset",
+   "domain": "iot",
+   "year": "2025",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/14887131",
+   "paper": "Dalamagkas et al., IEEE DataPort 2025 — Federated OCPP 1.6 Intrusion Detection Dataset"
+  },
+  {
+   "id": "ddos-sandbox",
+   "name": "DDoS-Sandbox",
+   "domain": "5g",
+   "year": "2025",
+   "task": "DDoS detection (application layer)",
+   "url": "https://zenodo.org/records/15703855",
+   "paper": "Benzaid, Zenodo 2025 — DDoS-Sandbox"
+  },
+  {
+   "id": "ndt-heavy-hitter",
+   "name": "Network Digital Twin Heavy Hitter Dataset",
+   "domain": "ddos",
+   "year": "2025",
+   "task": "DDoS detection (heavy hitter flows)",
+   "url": "https://zenodo.org/records/14841650",
+   "paper": "Karamchandani et al., IEEE Communications Magazine 2025 — On the Applicability of Network Digital Twins in Generating Synthetic Data for Heavy Hitter Discrimination"
+  },
+  {
+   "id": "zero-swarm-modbus",
+   "name": "Zero-SWARM Modbus Normal and Malicious Traffic",
+   "domain": "industrial",
+   "year": "2025",
+   "task": "ICS intrusion detection",
+   "url": "https://zenodo.org/records/15082260",
+   "paper": "Lazaridis & Mpatziakas, Zenodo 2025 — Modbus Normal and Malicious Network Traffic"
+  },
+  {
+   "id": "mssf-malnet-2024",
+   "name": "MSSF-MalNet-2024",
+   "domain": "backbone",
+   "year": "2024",
+   "task": "Malicious traffic detection",
+   "url": "https://zenodo.org/records/15453468",
+   "paper": "Saadoon & Behadili, Zenodo 2024 — MSSF-MalNet-2024"
+  },
+  {
+   "id": "iot-icmp-ping-flood",
+   "name": "IoT ICMP/Ping Normal and Malicious Traffic",
+   "domain": "iot",
+   "year": "2023",
+   "task": "IoT intrusion detection (ping flood)",
+   "url": "https://zenodo.org/records/8111635",
+   "paper": "Almorabea et al., IEEE Access 2023 — IoT Network-Based Intrusion Detection Framework: A Solution to Process Ping Floods Originating From Embedded Devices"
+  },
+  {
+   "id": "nancy-oran-5g-attacks",
+   "name": "NANCY Cyberattacks on O-RAN 5G Testbed",
+   "domain": "5g",
+   "year": "2024",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/14811122",
+   "paper": "Liatifis et al., IEEE DataPort 2024 — NANCY SNS JU Project - Cyberattacks on O-RAN 5G Testbed Dataset"
+  },
+  {
+   "id": "lspr23",
+   "name": "LSPR23",
+   "domain": "enterprise",
+   "year": "2024",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/8042347",
+   "paper": "Dijk et al., Journal of Information Security and Applications 2024 — LSPR23: A novel IDS dataset from the largest live-fire cybersecurity exercise"
+  },
+  {
+   "id": "lspr24",
+   "name": "LSPR24",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/14900873",
+   "paper": "Dijk, Meier, Melella & Pihelgas, Zenodo 2025 — Locked Shields Partners Run 24 (LSPR24): A Next-Generation Cybersecurity Dataset for Blue Team Automation"
+  },
+  {
+   "id": "zigbeenet",
+   "name": "ZigBeeNet",
+   "domain": "iot",
+   "year": "2024",
+   "task": "Device identification, benign baseline",
+   "url": "https://zenodo.org/records/13957307",
+   "paper": "Keleşoğlu & Sobczak, Applied Sciences 2024 — ZigBeeNet: Decrypted Zigbee IoT Network Traffic Dataset in Smart Home Environment"
+  },
+  {
+   "id": "rbd24",
+   "name": "RBD24",
+   "domain": "enterprise",
+   "year": "2024",
+   "task": "Risk activity detection",
+   "url": "https://zenodo.org/records/13787591",
+   "paper": "Calvo et al., Computers & Security 2025 — RBD24: A labelled dataset with risk activities using log application data"
+  },
+  {
+   "id": "sandi-2024",
+   "name": "SANDI-2024",
+   "domain": "industrial",
+   "year": "2024",
+   "task": "ICS intrusion detection",
+   "url": "https://zenodo.org/records/15487636",
+   "paper": "Gutierrez Mlot et al., Data in Brief 2024 — A dataset to train intrusion detection systems based on machine learning models for electrical substations"
+  },
+  {
+   "id": "5g-raas-uad",
+   "name": "5G-RaaS-UAD",
+   "domain": "5g",
+   "year": "2026",
+   "task": "Ransomware traffic detection",
+   "url": "https://github.com/joseAveleira/5g-raas-uad",
+   "paper": "Narciandi-Rodríguez et al., GitHub 2026 — A network traffic dataset of Android ransomware execution in a private 5G standalone network"
+  },
+  {
+   "id": "raven-cloudnet2024",
+   "name": "RAVEN CloudNet2024",
+   "domain": "backbone",
+   "year": "2024",
+   "task": "Early detection of malicious activities",
+   "url": "https://github.com/nerds-ufes/cloudnet2024",
+   "paper": "Coelho, Comarela & Villaça, IEEE CloudNet 2024 — Early Detection and Classification of Malicious Activities in Network and Cloud Services"
+  },
+  {
+   "id": "cicids2017-field-evaluation",
+   "name": "CICIDS2017 Field Evaluation (Ismail & Machado)",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Intrusion detection (out-of-distribution evaluation)",
+   "url": "https://zenodo.org/records/23406844",
+   "paper": "Ismail & Machado, Zenodo 2026 — Machine Learning-Based Intrusion Detection: Replication and Evaluation of CICIDS2017-Trained Models Against Real Attack Traffic"
+  },
+  {
+   "id": "enriched-cicids2017-web-attacks",
+   "name": "Enriched CICIDS2017 Web Attacks",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Web attack detection",
+   "url": "https://zenodo.org/records/22730225",
+   "paper": "Berkat et al., Information 2026 — Real-Traffic Enrichment for Improved Minority Web Attack Detection in Network Intrusion Detection"
+  },
+  {
+   "id": "botiot-sb",
+   "name": "BotIoT-SB",
+   "domain": "iot",
+   "year": "2024",
+   "task": "IoT botnet detection",
+   "url": "https://zenodo.org/records/14014277",
+   "paper": "Craciun et al., Informatics 2025 — Hybrid Machine Learning for IoT-Enabled Smart Buildings"
+  },
+  {
+   "id": "mavhoney-d46",
+   "name": "MAVHoney-D46",
+   "domain": "uav",
+   "year": "2026",
+   "task": "Scanning and reconnaissance analysis (MAVLink)",
+   "url": "https://zenodo.org/records/24287584",
+   "paper": "Mewundi, Chowdary & Honnavalli, Zenodo 2026 — MAVHoney-D46: A 46-Day Multi-Sensor Dataset of Internet Traffic to a Low-Interaction MAVLink-Associated Honeypot on Port 5760"
+  },
+  {
+   "id": "ufu-dns-exfiltration",
+   "name": "UFU DNS Exfiltration Dataset",
+   "domain": "web",
+   "year": "2026",
+   "task": "DNS exfiltration detection",
+   "url": "https://data.mendeley.com/datasets/v2cy9y58t7/2",
+   "paper": "Rocha, Mendeley Data 2026 — DNS Data Exfiltration Dataset: Syntactic and Flow-based Features"
+  },
+  {
+   "id": "cpps-digital-substations",
+   "name": "CPPS Dataset for Cyber Security of Digital Substations",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "ICS intrusion detection",
+   "url": "https://zenodo.org/records/23558261",
+   "paper": "Cibin et al., Zenodo 2026 — Cyber-Physical Power System Dataset for Cyber Security of Digital Substations"
+  },
+  {
+   "id": "doh-tunnel-traffic-hkd",
+   "name": "DoH-Tunnel-Traffic-HKD",
+   "domain": "web",
+   "year": "2023",
+   "task": "DNS tunnel tool recognition",
+   "url": "https://hdl.handle.net/2115/88092",
+   "paper": "Mitsuhashi, Jin, Iida, Shinagawa & Takai, IEEE TNSM 2023 — Malicious DNS Tunnel Tool Recognition Using Persistent DoH Traffic Analysis"
+  },
+  {
+   "id": "doh-dga-malware-traffic-hkd",
+   "name": "DoH-DGA-Malware-Traffic-HKD",
+   "domain": "web",
+   "year": "2022",
+   "task": "DGA malware detection in DoH traffic",
+   "url": "https://hdl.handle.net/2115/86574",
+   "paper": "Mitsuhashi, Jin, Iida, Shinagawa & Takai, IEEE CCNC 2023 — Detection of DGA-based Malware Communications from DoH Traffic Using Machine Learning Analysis"
+  },
+  {
+   "id": "cnr-ieiit-dns-tunneling",
+   "name": "CNR-IEIIT DNS Tunneling",
+   "domain": "web",
+   "year": "2024",
+   "task": "DNS tunneling detection",
+   "url": "https://github.com/mopamopa/DNS-tunneling",
+   "paper": "Aiello, Mongelli & Papaleo, International Journal of Communication Systems 2014 — DNS tunneling detection through statistical fingerprints of protocol messages and machine learning"
+  },
+  {
+   "id": "unified-packet-flow-ids",
+   "name": "Unified Packet-Flow IDS Datasets",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Early intrusion detection",
+   "url": "https://zenodo.org/records/20778180",
+   "paper": "Ahmad & Truscan, Zenodo 2026 — Pre-processed Public IDS Datasets in a Unified Packet-Flow Representation"
+  },
+  {
+   "id": "ssh-username-enumeration",
+   "name": "SSH Username Enumeration Attack Detection Dataset",
+   "domain": "enterprise",
+   "year": "2021",
+   "task": "Attack detection (SSH username enumeration)",
+   "url": "https://zenodo.org/records/5564663",
+   "paper": "Agghey et al., Symmetry 2021 — Detection of Username Enumeration Attack on SSH Protocol: Machine Learning Approach"
+  },
+  {
+   "id": "guard-lorawan-attacks",
+   "name": "GUARD LoRaWAN Network Attacks",
+   "domain": "wireless",
+   "year": "2022",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/6637445",
+   "paper": "Hopmann (Cornelio), Zenodo 2022 — LoRaWAN Network Attacks"
+  },
+  {
+   "id": "ait-netflow",
+   "name": "AIT Netflow Data Set",
+   "domain": "enterprise",
+   "year": "2024",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/13168643",
+   "paper": "Soro, Landauer, Skopik, Hotwagner & Wurzenberger, Zenodo 2024 — AIT Netflow Data Set"
+  },
+  {
+   "id": "x-iomt",
+   "name": "X-IoMT",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoMT anomaly and intrusion detection",
+   "url": "https://zenodo.org/records/18598934",
+   "paper": "Pinto, Silva & Inácio, IEEE Internet of Things Journal 2026 — X-IoMT: A Cross-Layer IoMT Dataset for Anomaly Detection With FGSM- and PGD-Based Adversarial Augmentation"
+  },
+  {
+   "id": "odesa-ssh-honeypot",
+   "name": "Odesa SSH Honeypot Dataset",
+   "domain": "backbone",
+   "year": "2026",
+   "task": "SSH attack and botnet analysis",
+   "url": "https://zenodo.org/records/20435481",
+   "paper": "Boiko & Niiakyi, Data in Brief 2026 — A 4-month dataset of interactive SSH honeypot logs and command payloads"
+  },
+  {
+   "id": "shield-i46",
+   "name": "SHIELD-i46",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Intrusion detection and prevention",
+   "url": "https://github.com/i46-projects/SHIELD-i46",
+   "paper": "i46, GitHub 2025 — SHIELD-i46: CyberSecDome Network Traffic Dataset"
+  },
+  {
+   "id": "pandacap-ssh-honeypot",
+   "name": "PANDAcap SSH Honeypot Dataset",
+   "domain": "backbone",
+   "year": "2020",
+   "task": "SSH brute force analysis",
+   "url": "https://zenodo.org/records/3759652",
+   "paper": "Stamatogiannakis, Bos & Groth, EuroSec 2020 — PANDAcap: A Framework for Streamlining Collection of Full-System Traces"
+  },
+  {
+   "id": "sdn-tcp-syn-ddos",
+   "name": "SDN TCP-SYN Attack DDoS Dataset",
+   "domain": "sdn",
+   "year": "2022",
+   "task": "DDoS detection",
+   "url": "https://data.mendeley.com/datasets/236bd4cjmk/2",
+   "paper": "Kumar & Gupta, Mendeley Data 2022 — SDN-TCP-SYN ATTACK-DDOS DATASET"
+  },
+  {
+   "id": "wifi-association-disassociation",
+   "name": "Wi-Fi Association/Disassociation Dataset",
+   "domain": "wireless",
+   "year": "2023",
+   "task": "Wi-Fi intrusion detection (deauthentication)",
+   "url": "https://github.com/samsonkg/Wi-Fi-Association_Disassociation-Dataset",
+   "paper": "Gebresilassie et al., Electronics 2023 — Transfer and CNN-Based De-Authentication (Disassociation) DoS Attack Detection in IoT Wi-Fi Networks"
+  },
+  {
+   "id": "nitsdn",
+   "name": "NITSDN",
+   "domain": "sdn",
+   "year": "2023",
+   "task": "Intrusion detection",
+   "url": "https://github.com/bipalbika/NITSDN_Dataset",
+   "paper": "Khanal, Kumar & Ansari, ICACCP 2023 — NITSDN: Development of SDN Dataset for ML-Based Intrusion Detection System"
+  },
+  {
+   "id": "pdmfc-ai4cyber",
+   "name": "PDMFC Dataset (AI4CYBER)",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/16943481",
+   "paper": "PDMFC, Zenodo 2025 — PDMFC Dataset"
+  },
+  {
+   "id": "safesurf-darknet-2025",
+   "name": "SafeSurf Darknet 2025",
+   "domain": "encrypted",
+   "year": "2025",
+   "task": "Darknet traffic detection and classification",
+   "url": "https://data.mendeley.com/datasets/kcrnj6z4rm/2",
+   "paper": "Abu Al-Haija, Obaidat, Al-Syouf, Awawdeh & Masa'deh, Cluster Computing 2025 — SafeSurf Darknet 2025: A novel dataset for darknet traffic detection and analysis"
+  },
+  {
+   "id": "lsnm2024",
+   "name": "LSNM2024",
+   "domain": "enterprise",
+   "year": "2024",
+   "task": "Intrusion detection",
+   "url": "https://data.mendeley.com/datasets/7pzyfvv9jn/2",
+   "paper": "Abu Al-Haija, Masoud, Yasin, Alesawi & Alkarnawi, ICICS 2024 — Revolutionizing Threat Hunting in Communication Networks: Introducing a Cutting-Edge Large-Scale Multiclass Dataset"
+  },
+  {
+   "id": "adddosdn",
+   "name": "AdDDoSDN",
+   "domain": "sdn",
+   "year": "2025",
+   "task": "DDoS detection (adversarial)",
+   "url": "https://data.mendeley.com/datasets/9jp6r68y98/1",
+   "paper": "Mokti, Mendeley Data 2025 — AdDDoSDN: Adversarial DDoS Attacks Dataset for Software-Defined Networks"
+  },
+  {
+   "id": "ddosdn2025",
+   "name": "DDOSDN2025",
+   "domain": "sdn",
+   "year": "2026",
+   "task": "DDoS detection",
+   "url": "https://data.mendeley.com/datasets/9c5yjbk354/2",
+   "paper": "Mokti, Mendeley Data 2026 — DDOSDN2025"
+  },
+  {
+   "id": "lspr25",
+   "name": "LSPR25",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Intrusion detection (temporal distribution shift)",
+   "url": "https://zenodo.org/records/17093949",
+   "paper": "Dijk, Vaarandi, Meier & Pihelgas, Zenodo 2025 — Locked Shields Partners Run 25 (LSPR25)"
+  },
+  {
+   "id": "apex-ids2026",
+   "name": "APEX-IDS2026",
+   "domain": "backbone",
+   "year": "2026",
+   "task": "Intrusion detection",
+   "url": "https://github.com/ju4700/APEX-IDS2026",
+   "paper": "Uddin, Zenodo 2026 — APEX-IDS2026: A Large-Scale Real-World Network Perimeter Threat Dataset"
+  },
+  {
+   "id": "witfoo-precinct6",
+   "name": "WitFoo Precinct6 Cybersecurity 100M",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Incident and intrusion detection (provenance graphs)",
+   "url": "https://huggingface.co/datasets/witfoo/precinct6-cybersecurity-100m",
+   "paper": "WitFoo, Hugging Face 2026 — Precinct6 Cybersecurity 100M"
+  },
+  {
+   "id": "cesnet-os-fingerprinting",
+   "name": "CESNET TCP/IP OS Fingerprinting Datasets",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "OS identification",
+   "url": "https://zenodo.org/records/14703490",
+   "paper": "Hulák, Bartoš & Čejka, IFIP Networking 2025 — Transferability of TCP/IP-based OS fingerprinting models"
+  },
+  {
+   "id": "stealthy-goose",
+   "name": "Stealthy GOOSE",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "ICS intrusion detection (GOOSE spoofing)",
+   "url": "https://github.com/akamranbee19/Stealthy_GOOSE",
+   "paper": "KTH Royal Institute of Technology, GitHub 2026 — Stealthy GOOSE: IEC 61850 GOOSE Dataset"
+  },
+  {
+   "id": "trust-lab",
+   "name": "TRUST Lab Dataset",
+   "domain": "iot",
+   "year": "2026",
+   "task": "Intrusion detection",
+   "url": "https://github.com/trustlabupct/trustlab_dataset",
+   "paper": "Villafranca, Tasic & Cano, Frontiers in Computer Science 2026 — TRUSTLab dataset: a real-world CICFlowMeter dataset for IoT/edge intrusion detection"
+  },
+  {
+   "id": "kis-2019",
+   "name": "KIS 2019",
+   "domain": "enterprise",
+   "year": "2019",
+   "task": "Intrusion detection",
+   "url": "https://nil.uniza.sk/en/dataset-kis-2019_en/",
+   "paper": "Uramová, Mokoš, Rodina, Seemann & Kohútik, University of Žilina 2019 — KIS 2019 network traffic dataset"
+  },
+  {
+   "id": "navbot25",
+   "name": "NavBot25",
+   "domain": "iot",
+   "year": "2026",
+   "task": "Intrusion detection (ROS robots)",
+   "url": "https://zenodo.org/records/18210878",
+   "paper": "Zailan, Ong & Lim, Data in Brief 2026 — NAVBOT25: Dataset for ROS-based autonomous robot navigation"
+  },
+  {
+   "id": "tls-fingerprints-os-identification",
+   "name": "TLS Fingerprints for OS Identification",
+   "domain": "encrypted",
+   "year": "2019",
+   "task": "OS identification in encrypted traffic",
+   "url": "https://zenodo.org/records/3461771",
+   "paper": "Laštovička, Špaček, Velan & Čeleda, Zenodo 2019 — Dataset Using TLS Fingerprints for OS Identification in Encrypted Traffic"
+  },
+  {
+   "id": "knx-bacs-security",
+   "name": "KNX BACS Security Dataset Bundle",
+   "domain": "industrial",
+   "year": "2022",
+   "task": "Intrusion detection (building automation)",
+   "url": "https://github.com/vgraveto/knx-datasets",
+   "paper": "Graveto, Cruz & Simões, IEEE Access 2023 — A Network Intrusion Detection System for Building Automation and Control Systems"
+  },
+  {
+   "id": "meta-ids-validation",
+   "name": "Meta-IDS Federated Learning Validation Dataset",
+   "domain": "backbone",
+   "year": "2023",
+   "task": "Intrusion detection (federated learning)",
+   "url": "https://zenodo.org/records/7956304",
+   "paper": "Bakhshi Zadi Mahmoodi et al., IEEE Access 2023 — Autonomous Federated Learning for Distributed Intrusion Detection Systems in Public Networks"
+  },
+  {
+   "id": "smart-grid-modbus-mms-mitm",
+   "name": "Smart Grid Modbus/MMS MITM Datasets",
+   "domain": "industrial",
+   "year": "2023",
+   "task": "MITM detection",
+   "url": "https://zenodo.org/records/8375657",
+   "paper": "Elrawy, Hadjidemetriou, Laoudias & Michael, Sustainable Energy, Grids and Networks 2023 — Detecting and classifying man-in-the-middle attacks in the private area network of smart grids"
+  },
+  {
+   "id": "cesnet-miner22",
+   "name": "CESNET-MINER22",
+   "domain": "malware",
+   "year": "2022",
+   "task": "Cryptominer detection",
+   "url": "https://zenodo.org/records/7189293",
+   "paper": "Plný, Hynek & Čejka, NordSec 2022 — DeCrypto: Finding Cryptocurrency Miners on ISP Networks"
+  },
+  {
+   "id": "cesnet-miner22-ts",
+   "name": "CESNET-MINER22-TS",
+   "domain": "malware",
+   "year": "2023",
+   "task": "Cryptominer detection (periodicity)",
+   "url": "https://zenodo.org/records/8033351",
+   "paper": "Koumar, Plný & Čejka, CNSM 2023 — Enhancing DeCrypto: Finding Cryptocurrency Miners Based on Periodic Behavior"
+  },
+  {
+   "id": "nettisa-flow-datasets",
+   "name": "NetTiSA Flow Datasets",
+   "domain": "enterprise",
+   "year": "2023",
+   "task": "Network traffic classification (security tasks)",
+   "url": "https://zenodo.org/records/8301043",
+   "paper": "Koumar, Hynek, Pešek & Čejka, Computer Networks 2024 — NetTiSA: Extended IP flow with time-series features for universal bandwidth-constrained high-speed network traffic classification"
+  },
+  {
+   "id": "attackmate-evaluation-data",
+   "name": "AttackMate Evaluation Data",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Attack detection (kill chain)",
+   "url": "https://zenodo.org/records/19810174",
+   "paper": "Landauer, Hotwagner, Boenke, Skopik & Wurzenberger, Digital Threats: Research and Practice 2026 — AttackMate: Realistic Emulation and Automation of Cyber Attack Scenarios across the Kill Chain"
+  },
+  {
+   "id": "bh-ksu23",
+   "name": "BH-KSU23",
+   "domain": "malware",
+   "year": "2023",
+   "task": "C2 traffic detection",
+   "url": "https://data.mendeley.com/datasets/wjxc69xj3n/1",
+   "paper": "Binsaeed & Hafez, Mendeley Data 2023 — BH-KSU23: A Novel Dataset for Evaluating and Enhancing Intrusion Detection Systems Targeting Command-and-Control Traffic"
+  },
+  {
+   "id": "tuwien-smart-factory-malware",
+   "name": "TU Wien Smart Factory Malware Communication",
+   "domain": "industrial",
+   "year": "2025",
+   "task": "ICS intrusion detection",
+   "url": "https://researchdata.tuwien.ac.at/records/ghdc6-45k78",
+   "paper": "Brenner, Fabini, Offermanns, Semper & Zseby, Computer Networks 2024 — Malware communication in smart factories: A network traffic data set"
+  },
+  {
+   "id": "ncsrd-ds-5gddos",
+   "name": "NCSRD-DS-5GDDoS",
+   "domain": "5g",
+   "year": "2024",
+   "task": "DDoS detection (5G radio and core metrics)",
+   "url": "https://zenodo.org/records/13900057",
+   "paper": "Christopoulou et al., IEEE CSCN 2024 — User Terminals as Attackers: An Open Dataset Analysis of DDoS Attacks in 5G Networks"
+  },
+  {
+   "id": "kubernetes-misuse-detection",
+   "name": "Misuse Detection in Containers (Kubernetes)",
+   "domain": "sdn",
+   "year": "2024",
+   "task": "Misuse detection in containers",
+   "url": "https://aperta.ulakbim.gov.tr/records/273835",
+   "paper": "Sever & Dogan, ITU Journal on Future and Evolving Technologies 2023 — A Kubernetes dataset for misuse detection"
+  },
+  {
+   "id": "itu-ml5g-ps-006",
+   "name": "ITU-ML5G-PS-006 SDN Intrusion Dataset",
+   "domain": "sdn",
+   "year": "2025",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/15303565",
+   "paper": "Chatzimiltis, Zenodo 2025 — ITU-ML5G-PS-006: Intrusion and Vulnerability Detection in Software-Defined Networks (SDN)"
+  },
+  {
+   "id": "en2025",
+   "name": "EN2025",
+   "domain": "malware",
+   "year": "2026",
+   "task": "Malware detection (traffic and API calls)",
+   "url": "https://zenodo.org/records/18218588",
+   "paper": "Chen, Zenodo 2026 — EN2025"
+  },
+  {
+   "id": "bccc-dllayer-ids-2025",
+   "name": "BCCC-DLLayer-IDS-2025",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Intrusion detection (Layer 2)",
+   "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/data-link-layer-intrusion-detection-dataset-bccc-dllayer-ids-2025/",
+   "paper": "Ahmadnejad Roudsari, York University 2025 — A CNN–LSTM–Attention Hybrid Architecture for Real-Time Intrusion Detection at the Data Link Layer"
+  },
+  {
+   "id": "bccc-iot-apt-zwave-2026",
+   "name": "BCCC-IoT-APT-ZWave-2026",
+   "domain": "iot",
+   "year": "2026",
+   "task": "APT detection",
+   "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-iot-apt-detection-dataset-bccc-iot-apt-zwave-2026/",
+   "paper": "Shafi et al., Technologies 2026 — Multi-Source IoT APT Detection Using a Two-Expert Dynamic Fusion Model: The BCCC-IoT-APT-ZWave-2026 Dataset"
+  },
+  {
+   "id": "hornet-40",
+   "name": "Hornet 40",
+   "domain": "backbone",
+   "year": "2021",
+   "task": "Attack analysis (honeypots)",
+   "url": "https://zenodo.org/records/7761397",
+   "paper": "Valeros & Garcia, Data in Brief 2022 — Hornet 40: Network dataset of geographically placed honeypots"
+  },
+  {
+   "id": "uia-iot-ids",
+   "name": "UIA-IOT-IDS",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT intrusion detection and sensor anomaly detection",
+   "url": "https://data.mendeley.com/datasets/h23z8f9h3y/2",
+   "paper": "Zhang, Sechi & Noori, Mendeley Data 2026 — UIA-IOT-IDS dataset: Comprehensive IoT network intrusion detection and sensor-anomaly"
+  },
+  {
+   "id": "gambit",
+   "name": "GAMBiT",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Attacker behaviour analysis",
+   "url": "https://doi.org/10.21227/dwkg-n940",
+   "paper": "Beltz et al., Data in Brief 2026 — Guarding against malicious biased threats (GAMBiT) datasets: Revealing cognitive bias in human-subjects red-team cyber range operations"
+  },
+  {
+   "id": "ics-scada-cyber-kit",
+   "name": "ICS SCADA Cyber Kit Testbed",
+   "domain": "industrial",
+   "year": "2021",
+   "task": "ICS anomaly detection",
+   "url": "https://data.mendeley.com/datasets/k76xhm22yj/1",
+   "paper": "Mubarak, Habaebi, Islam & Khan, ICCCE 2021 — ICS Cyber Attack Detection with Ensemble Machine Learning and DPI using Cyber-kit Datasets"
+  },
+  {
+   "id": "single-flow-time-series",
+   "name": "Single Flow Time Series Analysis Datasets",
+   "domain": "enterprise",
+   "year": "2023",
+   "task": "Network traffic classification (security tasks)",
+   "url": "https://zenodo.org/records/8035724",
+   "paper": "Koumar, Hynek & Čejka, CNSM 2023 — Network Traffic Classification Based on Single Flow Time Series Analysis"
+  },
+  {
+   "id": "cadesh",
+   "name": "CADeSH",
+   "domain": "iot",
+   "year": "2022",
+   "task": "IoT anomaly detection (collaborative)",
+   "url": "https://zenodo.org/records/6406052",
+   "paper": "Meidan, Avraham, Libhaber & Shabtai, IEEE Internet of Things Journal 2023 — CADeSH: Collaborative Anomaly Detection for Smart Homes"
+  },
+  {
+   "id": "etf-iot-botnet",
+   "name": "ETF IoT Botnet Dataset",
+   "domain": "malware",
+   "year": "2021",
+   "task": "IoT botnet detection",
+   "url": "https://data.mendeley.com/datasets/nbs66kvx6n/1",
+   "paper": "Jovanović & Vuletić, Computer Science and Information Systems 2024 — PI-BODE: Programmable Intraflow-based IoT Botnet Detection system"
+  },
+  {
+   "id": "cyber-attack-evaluation-dpi",
+   "name": "Cyber Attack Evaluation Dataset for Deep Packet Inspection",
+   "domain": "enterprise",
+   "year": "2022",
+   "task": "Attack detection",
+   "url": "https://data.mendeley.com/datasets/3szjvt3w78/1",
+   "paper": "Shandilya, Ganguli, Izonin & Nagar, Data in Brief 2023 — Cyber attack evaluation dataset for deep packet inspection and analysis"
+  },
+  {
+   "id": "sdn-ddos-hirsi",
+   "name": "SDN-DDoS Traffic Dataset (Hirsi et al.)",
+   "domain": "sdn",
+   "year": "2024",
+   "task": "DDoS detection",
+   "url": "https://data.mendeley.com/datasets/b7vw628825/1",
+   "paper": "Hirsi, Audah & Salh, Mendeley Data 2024 — SDN-DDoS Traffic Dataset"
+  },
+  {
+   "id": "spedia",
+   "name": "SPEDIA",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Insider threat detection",
+   "url": "https://zenodo.org/records/15525713",
+   "paper": "Álvarez Muñiz et al., Computers & Security 2026 — Design and generation of a dataset for training insider threat prevention and detection models: The SPEDIA dataset"
+  },
+  {
+   "id": "dns-threats",
+   "name": "DNS Threats Dataset",
+   "domain": "web",
+   "year": "2022",
+   "task": "DGA and DNS tunneling detection",
+   "url": "https://zenodo.org/records/6508640",
+   "paper": "Palau, Catania, Guerra, García & Rigaki, ASAI 2019 — Detecting DNS Threats: A Deep Learning Model to Rule Them All"
+  },
+  {
+   "id": "encrypted-traffic-feature-wang-thing",
+   "name": "Encrypted Traffic Feature Dataset (Wang & Thing)",
+   "domain": "encrypted",
+   "year": "2022",
+   "task": "Encrypted malicious traffic detection",
+   "url": "https://data.mendeley.com/datasets/xw7r4tt54g/1",
+   "paper": "Wang & Thing, arXiv 2023 — Feature Mining for Encrypted Malicious Traffic Detection with Deep Learning and Other Machine Learning Algorithms"
+  },
+  {
+   "id": "upna-ransomware-traffic",
+   "name": "UPNA Crypto-Ransomware Traffic Samples",
+   "domain": "malware",
+   "year": "2021",
+   "task": "Ransomware detection (file-sharing traffic)",
+   "url": "https://data.mendeley.com/datasets/yhg5wk39kf/2",
+   "paper": "Berrueta, Morató, Magaña & Izal, Mendeley Data 2021 — Ransomware and user samples for training and validating ML models"
+  },
+  {
+   "id": "s3id",
+   "name": "S3ID",
+   "domain": "sdn",
+   "year": "2025",
+   "task": "Intrusion detection (SDN, space systems)",
+   "url": "https://github.com/UniSACyber/S3ID",
+   "paper": "Uhongora, Thinyane & Law, IEEE CSR 2025 — Development of an SDN-based Space System Simulation Framework for Intrusion Detection"
+  },
+  {
+   "id": "ukmddosdn",
+   "name": "UKMDDoSDN v2",
+   "domain": "sdn",
+   "year": "2025",
+   "task": "DDoS detection",
+   "url": "https://data.mendeley.com/datasets/43nfv26gpk/2",
+   "paper": "Mokti, Mendeley Data 2025 — UKMDDoSDN: A DDoS Attacks Dataset for Software-Defined Networks"
+  },
+  {
+   "id": "natwork-dost-prometheus",
+   "name": "Denial-of-Sustainability Prometheus TimeSeries Dataset",
+   "domain": "sdn",
+   "year": "",
+   "task": "Attack detection (Kubernetes services)",
+   "url": "https://natwork-data-portal.iti.gr/dataset/denial-of-sustainability-prometheus-timeseries-dataset",
+   "paper": "University of Essex, NATWORK data portal — Denial-of-Sustainability Prometheus TimeSeries Dataset"
+  },
+  {
+   "id": "uq-iot-ids2021",
+   "name": "UQ-IoT-IDS2021",
+   "domain": "iot",
+   "year": "2022",
+   "task": "IoT intrusion detection",
+   "url": "https://doi.org/10.48610/6acdb93",
+   "paper": "He, Kim & Zhang, UQ eSpace 2022 — UQ-IoT-IDS2021"
+  },
+  {
+   "id": "radarpwn",
+   "name": "RadarPWN",
+   "domain": "industrial",
+   "year": "2022",
+   "task": "Attack detection (maritime radar)",
+   "url": "https://zenodo.org/records/7188636",
+   "paper": "Wolsing et al., IEEE LCN 2022 — Network Attacks Against Marine Radar Systems: A Taxonomy, Simulation Environment, and Dataset"
+  },
+  {
+   "id": "stin-sat20-ter20",
+   "name": "STIN (SAT20 / TER20)",
+   "domain": "backbone",
+   "year": "2020",
+   "task": "Intrusion detection (satellite-terrestrial networks)",
+   "url": "https://github.com/kun9717/STIN-data-set/",
+   "paper": "Li, Zhou, Tu, Wang & Zhang, IEEE Access 2020 — Distributed Network Intrusion Detection System in Satellite-Terrestrial Integrated Networks Using Federated Learning"
+  },
+  {
+   "id": "sti-satellite-terrestrial",
+   "name": "STI (Satellite-Terrestrial Integrated) Dataset",
+   "domain": "backbone",
+   "year": "2025",
+   "task": "Intrusion detection (satellite-terrestrial networks)",
+   "url": "https://github.com/hjp007/STI",
+   "paper": "He, Li, Zhang, Niu & Li, IEEE TIFS 2025 — A Synthetic Data-Assisted Satellite Terrestrial Integrated Network Intrusion Detection Framework"
+  },
+  {
+   "id": "someip-traffic-kim",
+   "name": "SOME/IP Traffic (Kim et al.)",
+   "domain": "automotive",
+   "year": "2026",
+   "task": "In-vehicle intrusion detection (SOME/IP)",
+   "url": "https://figshare.com/articles/dataset/SOME_IP_traffic_normal_and_abnormal_traffic_/30970450",
+   "paper": "Kim, Park, You & Kwak, Systems 2026 — XGBoost-Based Anomaly Detection Framework for SOME/IP in In-Vehicle Networks"
+  },
+  {
+   "id": "sip-dataset-gorbatov",
+   "name": "SIP Dataset (Gorbatov & Zhurba)",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "VoIP intrusion detection (SIP)",
+   "url": "https://github.com/VytalyGorbatov/sip-dataset",
+   "paper": "Gorbatov & Zhurba, System Technologies 2026 — Створення датасету на основі подій, класифікованих системою виявлення мережевих вторгнень"
+  },
+  {
+   "id": "rit-security-datasets",
+   "name": "RIT Security Datasets for Network and System Research",
+   "domain": "enterprise",
+   "year": "2023",
+   "task": "Attack detection",
+   "url": "https://repository.rit.edu/data/2/",
+   "paper": "Hartpence, Johnson & Stackpole, RIT 2023 — Security Datasets for Network and System Research"
+  },
+  {
+   "id": "uam-bgp-120",
+   "name": "UAM-BGP-120 (Graph vs. Volumetric)",
+   "domain": "backbone",
+   "year": "2026",
+   "task": "BGP anomaly detection",
+   "url": "https://github.com/jimenez-alvaro/bgp-anomaly-detection-graph-vs-volumetric",
+   "paper": "Jiménez Martín, Motaali, López de Vergara & de Pedro, CNSM 2026 — Graph Topology vs. Volumetric Features for BGP Anomaly Detection: An Empirical Evaluation"
+  },
+  {
+   "id": "bgp-bursty-announcements-indosat",
+   "name": "BGP Bursty Announcements (Indosat incident)",
+   "domain": "backbone",
+   "year": "2020",
+   "task": "BGP anomaly detection",
+   "url": "https://zenodo.org/records/3667719",
+   "paper": "Moriano, Hill & Camp, Computer Networks 2021 — Using bursty announcements for detecting BGP routing anomalies"
+  },
+  {
+   "id": "natwork-ot-ics-attacks",
+   "name": "NATWORK OT-ICS Attacks Dataset (Montimage)",
+   "domain": "industrial",
+   "year": "2025",
+   "task": "ICS attack detection",
+   "url": "https://natwork-data-portal.iti.gr/dataset/ot-ics-attacks-dataset",
+   "paper": "Montimage, NATWORK data portal 2025 — OT-ICS attacks dataset"
+  },
+  {
+   "id": "ctu-aip-attacks-2022",
+   "name": "CTU-AIP-Attacks-2022",
+   "domain": "backbone",
+   "year": "2023",
+   "task": "Attack analysis (honeypots)",
+   "url": "https://zenodo.org/records/7684550",
+   "paper": "Bogado, Valeros & García, Zenodo 2023 — CTU-AIP-Attacks-2022"
+  },
+  {
+   "id": "ai4cyber-apt-sandworm",
+   "name": "APT Sandworm Dataset (AI4CYBER)",
+   "domain": "industrial",
+   "year": "2025",
+   "task": "APT detection (critical infrastructure)",
+   "url": "https://zenodo.org/records/16911636",
+   "paper": "Iturbe, Dalamagkas, Radoglou-Grammatikis, Rios & Toledo, Future Generation Computer Systems 2026 — A pattern-aware LSTM-based approach for APT detection leveraging a realistic dataset for critical infrastructure security"
+  },
+  {
+   "id": "ai4cyber-knxnet-ip-ids",
+   "name": "KNXnet/IP Intrusion Detection Dataset (AI4CYBER)",
+   "domain": "iot",
+   "year": "2025",
+   "task": "Intrusion detection (building automation)",
+   "url": "https://zenodo.org/records/16957517",
+   "paper": "Dalamagkas et al., Zenodo 2025 — KNXnet/IP Intrusion Detection Dataset"
+  },
+  {
+   "id": "electron-sicam-goose-dos",
+   "name": "ELECTRON SICAM GOOSE DoS/DDoS",
+   "domain": "industrial",
+   "year": "2024",
+   "task": "ICS attack detection (IEC 61850)",
+   "url": "https://zenodo.org/records/13912644",
+   "paper": "Enache, Stan & Barbulescu, Zenodo 2024 — Dataset for DoS and DDoS Attacks on Digital Meter SICAM via GOOSE Protocol Flooding"
+  },
+  {
+   "id": "electron-goose-fdi",
+   "name": "ELECTRON GOOSE False Data Injection",
+   "domain": "industrial",
+   "year": "2024",
+   "task": "ICS attack detection (IEC 61850)",
+   "url": "https://zenodo.org/records/13908638",
+   "paper": "Enache, Stan & Barbulescu, Zenodo 2024 — Dataset for Detecting False Data Injection Attacks in GOOSE Protocol Communication between RTU and Bay Protection Unit"
+  },
+  {
+   "id": "coap-uad",
+   "name": "CoAP_UAD (CoAP Under Attack Dataset)",
+   "domain": "iot",
+   "year": "2025",
+   "task": "IoT intrusion detection (CoAP)",
+   "url": "https://doi.org/10.6084/m9.figshare.26362876.v2",
+   "paper": "Aveleira-Mata et al., Data in Brief 2025 — CoAP_UAD: CoAP under attack dataset — A comprehensive dataset for CoAP-based IoT security research"
+  },
+  {
+   "id": "web-ids23",
+   "name": "WEB-IDS23",
+   "domain": "web",
+   "year": "2025",
+   "task": "Intrusion detection (web and network services)",
+   "url": "https://doi.org/10.26249/FK2/MOCIY8",
+   "paper": "Lanfer, Brockmann & Aschenbruck, DIMVA 2025 — Poster: Generating the WEB-IDS23 Dataset"
+  },
+  {
+   "id": "ziza-dns-exfiltration",
+   "name": "DNS Exfiltration Dataset (Žiža et al.)",
+   "domain": "web",
+   "year": "2023",
+   "task": "DNS exfiltration detection",
+   "url": "https://data.mendeley.com/datasets/c4n7fckkz3/3",
+   "paper": "Žiža, Tadić & Vuletić, International Journal of Information Security 2023 — DNS exfiltration detection in the presence of adversarial attacks and modified exfiltrator behaviour"
+  },
+  {
+   "id": "electron-kios-suc4",
+   "name": "ELECTRON KIOS SUC4 (Substation GOOSE)",
+   "domain": "industrial",
+   "year": "2024",
+   "task": "ICS attack detection (IEC 61850)",
+   "url": "https://zenodo.org/records/12960228",
+   "paper": "Tekki, Hadjidemetriou, Asprou & Ciornei, Zenodo 2024 — Dataset for KIOS CoE Sandboxing use-case SUC4 corresponding to cyber attacks affecting the Coordinated Overcurrent Protection Scheme (IEC 61850 GOOSE)"
+  },
+  {
+   "id": "electron-kios-suc2",
+   "name": "ELECTRON KIOS SUC2 (Wide Area Protection)",
+   "domain": "industrial",
+   "year": "2024",
+   "task": "ICS attack detection (IEEE C37.118)",
+   "url": "https://zenodo.org/records/12949261",
+   "paper": "Charalambous, Asprou, Ciornei & Hadjidemetriou, Zenodo 2024 — Dataset for Sandboxing use case SUC2 related to cyber attacks affecting Wide Area Protection"
+  },
+  {
+   "id": "ciciomt2024-cleaned",
+   "name": "CICIoMT2024 Cleaned Dataset",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoMT multiprotocol IDS",
+   "url": "https://zenodo.org/records/19452870",
+   "paper": "Dadkhah et al., Internet of Things 2024 — CICIoMT2024: A benchmark dataset for multi-protocol security assessment in IoMT"
+  },
+  {
+   "id": "ainception",
+   "name": "AInception Dataset",
+   "domain": "enterprise",
+   "year": "2025",
+   "task": "Intrusion detection and threat correlation",
+   "url": "https://zenodo.org/records/17659656",
+   "paper": "AInception Consortium, FFI Report 25/039 — The AInception Dataset"
+  },
+  {
+   "id": "composed-encrypted-malicious-traffic",
+   "name": "Composed Encrypted Malicious Traffic Dataset",
+   "domain": "encrypted",
+   "year": "2021",
+   "task": "Encrypted malicious traffic detection",
+   "url": "https://data.mendeley.com/datasets/ztyk4h3v6s/2",
+   "paper": "Wang, Fok & Thing, Computers & Security 2022 — Machine learning for encrypted malicious traffic detection: Approaches, datasets and comparative study"
+  },
+  {
+   "id": "origami-5g-security-traces",
+   "name": "ORIGAMI 5G Security Trace Dataset",
+   "domain": "5g",
+   "year": "2026",
+   "task": "Security mechanism analysis (5G)",
+   "url": "https://zenodo.org/records/21295720",
+   "paper": "Lasierra et al., IEEE Open Journal of the Communications Society 2025 — Fact-Checking 5G Security: Bridging the Gap Between Expectations and Reality"
+  },
+  {
+   "id": "modbus-pv-inverter-attacks",
+   "name": "Modbus/TCP PV Inverter Attack Dataset",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "ICS attack detection (Modbus/TCP)",
+   "url": "https://zenodo.org/records/23321341",
+   "paper": "Kujovic, Zenodo 2026 — Modbus/TCP PV Inverter Attack Dataset"
+  },
+  {
+   "id": "trace-share-meaning-preservation",
+   "name": "Trace-Share: Trace Meaning Preservation",
+   "domain": "enterprise",
+   "year": "2019",
+   "task": "Benchmark dataset composition",
+   "url": "https://zenodo.org/records/3547528",
+   "paper": "Cermak et al., TMA 2018 — Towards Provable Network Traffic Measurement and Analysis via Semi-Labeled Trace Datasets"
+  },
+  {
+   "id": "trace-share-statistical-preservation",
+   "name": "Trace-Share: Statistical Characteristics Preservation",
+   "domain": "enterprise",
+   "year": "2019",
+   "task": "Benchmark dataset composition",
+   "url": "https://zenodo.org/records/3553063",
+   "paper": "Cermak et al., TMA 2018 — Towards Provable Network Traffic Measurement and Analysis via Semi-Labeled Trace Datasets"
   }
  ]
 }

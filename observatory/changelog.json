@@ -1767,6 +1767,1004 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-26",
+   "commit": "107478d",
+   "source": "repository",
+   "message": "Observatory 1.2: 93 new records (curated list of 26 Nov 2026)",
+   "changes": [
+    {
+     "kind": "added",
+     "id": "5g-raas-uad",
+     "name": "5G-RaaS-UAD"
+    },
+    {
+     "kind": "added",
+     "id": "6tischset-2026",
+     "name": "6TiSCHSet-2026"
+    },
+    {
+     "kind": "added",
+     "id": "adddosdn",
+     "name": "AdDDoSDN"
+    },
+    {
+     "kind": "added",
+     "id": "ai4cyber-uc3-pcaps",
+     "name": "AI4CYBER UC3 Cyberattack Packet Captures"
+    },
+    {
+     "kind": "added",
+     "id": "ait-netflow",
+     "name": "AIT Netflow Data Set"
+    },
+    {
+     "kind": "added",
+     "id": "but-annotated-encrypted-traffic",
+     "name": "Annotated Encrypted Network Traffic Dataset (BUT)"
+    },
+    {
+     "kind": "added",
+     "id": "apex-ids2026",
+     "name": "APEX-IDS2026"
+    },
+    {
+     "kind": "added",
+     "id": "attackmate-evaluation-data",
+     "name": "AttackMate Evaluation Data"
+    },
+    {
+     "kind": "added",
+     "id": "bccc-dllayer-ids-2025",
+     "name": "BCCC-DLLayer-IDS-2025"
+    },
+    {
+     "kind": "added",
+     "id": "bccc-iot-apt-zwave-2026",
+     "name": "BCCC-IoT-APT-ZWave-2026"
+    },
+    {
+     "kind": "added",
+     "id": "bh-ksu23",
+     "name": "BH-KSU23"
+    },
+    {
+     "kind": "added",
+     "id": "bigflow-nids",
+     "name": "BigFlow-NIDS"
+    },
+    {
+     "kind": "added",
+     "id": "botiot-sb",
+     "name": "BotIoT-SB"
+    },
+    {
+     "kind": "added",
+     "id": "cadesh",
+     "name": "CADeSH"
+    },
+    {
+     "kind": "added",
+     "id": "cesnet-os-fingerprinting",
+     "name": "CESNET TCP/IP OS Fingerprinting Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "cesnet-cc25",
+     "name": "CESNET-CC25"
+    },
+    {
+     "kind": "added",
+     "id": "cesnet-miner22",
+     "name": "CESNET-MINER22"
+    },
+    {
+     "kind": "added",
+     "id": "cesnet-miner22-ts",
+     "name": "CESNET-MINER22-TS"
+    },
+    {
+     "kind": "added",
+     "id": "cicids2017-field-evaluation",
+     "name": "CICIDS2017 Field Evaluation (Ismail & Machado)"
+    },
+    {
+     "kind": "added",
+     "id": "cnr-ieiit-dns-tunneling",
+     "name": "CNR-IEIIT DNS Tunneling"
+    },
+    {
+     "kind": "added",
+     "id": "cpps-digital-substations",
+     "name": "CPPS Dataset for Cyber Security of Digital Substations"
+    },
+    {
+     "kind": "added",
+     "id": "cyber-attack-evaluation-dpi",
+     "name": "Cyber Attack Evaluation Dataset for Deep Packet Inspection"
+    },
+    {
+     "kind": "added",
+     "id": "data4cyber",
+     "name": "Data4Cyber"
+    },
+    {
+     "kind": "added",
+     "id": "ddos-host-background-traffic",
+     "name": "DDoS and Host Background Traffic"
+    },
+    {
+     "kind": "added",
+     "id": "ddos-sandbox",
+     "name": "DDoS-Sandbox"
+    },
+    {
+     "kind": "added",
+     "id": "ddosdn2025",
+     "name": "DDOSDN2025"
+    },
+    {
+     "kind": "added",
+     "id": "dns-threats",
+     "name": "DNS Threats Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "dnstunnel2026",
+     "name": "DNSTunnel2026"
+    },
+    {
+     "kind": "added",
+     "id": "doh-dga-malware-traffic-hkd",
+     "name": "DoH-DGA-Malware-Traffic-HKD"
+    },
+    {
+     "kind": "added",
+     "id": "doh-mobile-traffic",
+     "name": "DoH-Mobile-Traffic"
+    },
+    {
+     "kind": "added",
+     "id": "doh-tunnel-traffic-hkd",
+     "name": "DoH-Tunnel-Traffic-HKD"
+    },
+    {
+     "kind": "added",
+     "id": "en2025",
+     "name": "EN2025"
+    },
+    {
+     "kind": "added",
+     "id": "encrypted-traffic-feature-wang-thing",
+     "name": "Encrypted Traffic Feature Dataset (Wang & Thing)"
+    },
+    {
+     "kind": "added",
+     "id": "enriched-cicids2017-web-attacks",
+     "name": "Enriched CICIDS2017 Web Attacks"
+    },
+    {
+     "kind": "added",
+     "id": "etf-iot-botnet",
+     "name": "ETF IoT Botnet Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "federated-ocpp16-ids",
+     "name": "Federated OCPP 1.6 Intrusion Detection Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "fg-entad",
+     "name": "FG-ENTAD"
+    },
+    {
+     "kind": "added",
+     "id": "gambit",
+     "name": "GAMBiT"
+    },
+    {
+     "kind": "added",
+     "id": "gebot-iot",
+     "name": "GeBoT-IoT"
+    },
+    {
+     "kind": "added",
+     "id": "gecic-iot23",
+     "name": "GeCIC-IoT23"
+    },
+    {
+     "kind": "added",
+     "id": "guard-lorawan-attacks",
+     "name": "GUARD LoRaWAN Network Attacks"
+    },
+    {
+     "kind": "added",
+     "id": "hornet-40",
+     "name": "Hornet 40"
+    },
+    {
+     "kind": "added",
+     "id": "ics-dataset-sudyana",
+     "name": "ICS Dataset (Sudyana)"
+    },
+    {
+     "kind": "added",
+     "id": "ics-scada-cyber-kit",
+     "name": "ICS SCADA Cyber Kit Testbed"
+    },
+    {
+     "kind": "added",
+     "id": "iot-icmp-ping-flood",
+     "name": "IoT ICMP/Ping Normal and Malicious Traffic"
+    },
+    {
+     "kind": "added",
+     "id": "itu-ml5g-ps-006",
+     "name": "ITU-ML5G-PS-006 SDN Intrusion Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "kis-2019",
+     "name": "KIS 2019"
+    },
+    {
+     "kind": "added",
+     "id": "knx-bacs-security",
+     "name": "KNX BACS Security Dataset Bundle"
+    },
+    {
+     "kind": "added",
+     "id": "lsnm2024",
+     "name": "LSNM2024"
+    },
+    {
+     "kind": "added",
+     "id": "lspr23",
+     "name": "LSPR23"
+    },
+    {
+     "kind": "added",
+     "id": "lspr24",
+     "name": "LSPR24"
+    },
+    {
+     "kind": "added",
+     "id": "lspr25",
+     "name": "LSPR25"
+    },
+    {
+     "kind": "added",
+     "id": "mavhoney-d46",
+     "name": "MAVHoney-D46"
+    },
+    {
+     "kind": "added",
+     "id": "meta-ids-validation",
+     "name": "Meta-IDS Federated Learning Validation Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "minids",
+     "name": "MINIDS"
+    },
+    {
+     "kind": "added",
+     "id": "kubernetes-misuse-detection",
+     "name": "Misuse Detection in Containers (Kubernetes)"
+    },
+    {
+     "kind": "added",
+     "id": "mssf-malnet-2024",
+     "name": "MSSF-MalNet-2024"
+    },
+    {
+     "kind": "added",
+     "id": "nancy-oran-5g-attacks",
+     "name": "NANCY Cyberattacks on O-RAN 5G Testbed"
+    },
+    {
+     "kind": "added",
+     "id": "navbot25",
+     "name": "NavBot25"
+    },
+    {
+     "kind": "added",
+     "id": "ncsrd-ds-5gddos",
+     "name": "NCSRD-DS-5GDDoS"
+    },
+    {
+     "kind": "added",
+     "id": "nettisa-flow-datasets",
+     "name": "NetTiSA Flow Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "ndt-heavy-hitter",
+     "name": "Network Digital Twin Heavy Hitter Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "nitsdn",
+     "name": "NITSDN"
+    },
+    {
+     "kind": "added",
+     "id": "odesa-ssh-honeypot",
+     "name": "Odesa SSH Honeypot Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "orion-2026",
+     "name": "Orion 2026"
+    },
+    {
+     "kind": "added",
+     "id": "pandacap-ssh-honeypot",
+     "name": "PANDAcap SSH Honeypot Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "pdmfc-ai4cyber",
+     "name": "PDMFC Dataset (AI4CYBER)"
+    },
+    {
+     "kind": "added",
+     "id": "raven-cloudnet2024",
+     "name": "RAVEN CloudNet2024"
+    },
+    {
+     "kind": "added",
+     "id": "rbd24",
+     "name": "RBD24"
+    },
+    {
+     "kind": "added",
+     "id": "safesurf-darknet-2025",
+     "name": "SafeSurf Darknet 2025"
+    },
+    {
+     "kind": "added",
+     "id": "sandi-2024",
+     "name": "SANDI-2024"
+    },
+    {
+     "kind": "added",
+     "id": "sdn-tcp-syn-ddos",
+     "name": "SDN TCP-SYN Attack DDoS Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "sdn-ddos-hirsi",
+     "name": "SDN-DDoS Traffic Dataset (Hirsi et al.)"
+    },
+    {
+     "kind": "added",
+     "id": "sdn-idps",
+     "name": "SDN-IDPS"
+    },
+    {
+     "kind": "added",
+     "id": "shield-i46",
+     "name": "SHIELD-i46"
+    },
+    {
+     "kind": "added",
+     "id": "single-flow-time-series",
+     "name": "Single Flow Time Series Analysis Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "smart-grid-modbus-mms-mitm",
+     "name": "Smart Grid Modbus/MMS MITM Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "soc-mld",
+     "name": "SOC-MLD"
+    },
+    {
+     "kind": "added",
+     "id": "spedia",
+     "name": "SPEDIA"
+    },
+    {
+     "kind": "added",
+     "id": "ssh-username-enumeration",
+     "name": "SSH Username Enumeration Attack Detection Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "stealthy-goose",
+     "name": "Stealthy GOOSE"
+    },
+    {
+     "kind": "added",
+     "id": "tls-fingerprints-os-identification",
+     "name": "TLS Fingerprints for OS Identification"
+    },
+    {
+     "kind": "added",
+     "id": "trust-lab",
+     "name": "TRUST Lab Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "tuwien-smart-factory-malware",
+     "name": "TU Wien Smart Factory Malware Communication"
+    },
+    {
+     "kind": "added",
+     "id": "ufu-dns-exfiltration",
+     "name": "UFU DNS Exfiltration Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "uia-iot-ids",
+     "name": "UIA-IOT-IDS"
+    },
+    {
+     "kind": "added",
+     "id": "unified-packet-flow-ids",
+     "name": "Unified Packet-Flow IDS Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "upna-ransomware-traffic",
+     "name": "UPNA Crypto-Ransomware Traffic Samples"
+    },
+    {
+     "kind": "added",
+     "id": "wifi-association-disassociation",
+     "name": "Wi-Fi Association/Disassociation Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "witfoo-precinct6",
+     "name": "WitFoo Precinct6 Cybersecurity 100M"
+    },
+    {
+     "kind": "added",
+     "id": "x-iomt",
+     "name": "X-IoMT"
+    },
+    {
+     "kind": "added",
+     "id": "zero-swarm-modbus",
+     "name": "Zero-SWARM Modbus Normal and Malicious Traffic"
+    },
+    {
+     "kind": "added",
+     "id": "zigbeenet",
+     "name": "ZigBeeNet"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "commit": "f48bb23",
+   "source": "repository",
+   "message": "Observatory 1.2: 10 records updated (new versions, links, papers, licences); release date 28 Nov 2026",
+   "changes": [
+    {
+     "kind": "changed",
+     "id": "ait-log-dataset",
+     "name": "AIT Log Data Set V2.0 (AIT-LDSv2)",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://fkie-cad.github.io/COMIDDS/content/all_datasets/",
+       "new": "https://zenodo.org/records/19483937"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "cam-lds-network-captures",
+     "name": "CAM-LDS network captures",
+     "fields": [
+      {
+       "field": "Description",
+       "revised": true
+      },
+      {
+       "field": "Paper",
+       "old": "Landauer et al., Zenodo 2026",
+       "new": "Landauer, Hotwagner, Boenke, Skopik & Wurzenberger, International Journal of Information Security 2026"
+      },
+      {
+       "field": "Paper title",
+       "old": "CAM-LDS network captures",
+       "new": "CAM-LDS: cyber attack manifestations for automatic interpretation of system logs and security alerts"
+      },
+      {
+       "field": "Paper link",
+       "old": "https://zenodo.org/records/18701095",
+       "new": "–"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "–",
+       "new": "10.1007/s10207-026-01318-x"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "cyberflowiot-gicap",
+     "name": "CyberFlowIoT-GICAP",
+     "fields": [
+      {
+       "field": "Paper",
+       "old": "Martinez Gonzalez, Baseca & Munoz, 2026",
+       "new": "Martínez, Cambra, Urda, Rincón & Herrero, Data in Brief 2026"
+      },
+      {
+       "field": "Paper title",
+       "old": "CyberFlowIoT-GICAP: Labelled IoT flow-based traffic dataset",
+       "new": "Labelled IoT flow-based network traffic dataset for cyberattack detection"
+      },
+      {
+       "field": "Paper link",
+       "old": "https://hdl.handle.net/10259/11273",
+       "new": "–"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "–",
+       "new": "10.1016/j.dib.2026.112717"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "geothermal-scale-inhibitor-ids",
+     "name": "Geothermal Well Scale-Inhibitor Injection IDS Dataset",
+     "fields": [
+      {
+       "field": "Paper",
+       "old": "Shui, Zenodo 2026",
+       "new": "Wang, Shui, Sun, Zhang, Wan & Wei, Scientific Data 2026"
+      },
+      {
+       "field": "Paper title",
+       "old": "A Network Intrusion Detection Dataset for Geothermal Well Scale inhibitor Injection Control Systems",
+       "new": "A Network Intrusion Detection Dataset for Geothermal Well Scale Inhibitor Injection Control Systems"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "10.5281/zenodo.23610536",
+       "new": "10.1038/s41597-026-08792-x"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "gotham-device-level-iot-network-traffic",
+     "name": "Gotham Dataset 2025",
+     "fields": [
+      {
+       "field": "Paper",
+       "old": "Belarbi et al., Zenodo 2025",
+       "new": "Belarbi, Spyridopoulos, Anthi, Rana, Carnelli & Khan, Data 2026"
+      },
+      {
+       "field": "Paper title",
+       "old": "Gotham Device-Level IoT Network Traffic",
+       "new": "A Device-Level IoT Network Traffic Dataset with Distributed Capture and Non-IID Characteristics"
+      },
+      {
+       "field": "Paper link",
+       "old": "https://zenodo.org/records/14502760",
+       "new": "–"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "–",
+       "new": "10.3390/data11080207"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "ics-flow",
+     "name": "ICS-Flow",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "–",
+       "new": "https://www.kaggle.com/datasets/alirezadehlaghi/icssim"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "iot-dh",
+     "name": "IoT-DH Dataset",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://data.mendeley.com/datasets/8dns3xbckv/1",
+       "new": "https://data.mendeley.com/datasets/8dns3xbckv/3"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "iot-sfc-v2",
+     "name": "IoT-SFC v2",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://data.mendeley.com/datasets/j9xffc2psb/6",
+       "new": "https://data.mendeley.com/datasets/j9xffc2psb/8"
+      },
+      {
+       "field": "Size (GB)",
+       "old": "13.85",
+       "new": "12.63"
+      },
+      {
+       "field": "Size",
+       "old": "49,902,287 records",
+       "new": "42,020,554 records"
+      },
+      {
+       "field": "Paper link",
+       "old": "https://data.mendeley.com/datasets/j9xffc2psb/6",
+       "new": "https://data.mendeley.com/datasets/j9xffc2psb/8"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "tqh-c2-encrypted-command-control",
+     "name": "TQH-C2",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://zenodo.org/records/22732327",
+       "new": "https://zenodo.org/records/23905375"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "wpa3-attacks",
+     "name": "WPA3 Attacks Dataset",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://data.mendeley.com/datasets/cxx5t5nw7z/1",
+       "new": "https://data.mendeley.com/datasets/cxx5t5nw7z/3"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "10.17632/cxx5t5nw7z.1",
+       "new": "10.17632/cxx5t5nw7z.3"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "commit": "c1888c9",
+   "source": "repository",
+   "message": "Observatory 1.2: 4 new records (S3ID, UKMDDoSDN v2, NATWORK DoST, UQ-IoT-IDS2021); HIKARI-2021, Multi-source LAN and Hornet updated; corrections to new records",
+   "changes": [
+    {
+     "kind": "added",
+     "id": "natwork-dost-prometheus",
+     "name": "Denial-of-Sustainability Prometheus TimeSeries Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "s3id",
+     "name": "S3ID"
+    },
+    {
+     "kind": "added",
+     "id": "ukmddosdn",
+     "name": "UKMDDoSDN v2"
+    },
+    {
+     "kind": "added",
+     "id": "uq-iot-ids2021",
+     "name": "UQ-IoT-IDS2021"
+    },
+    {
+     "kind": "changed",
+     "id": "ctu-hornet-65-niner",
+     "name": "CTU Hornet 65 Niner",
+     "fields": [
+      {
+       "field": "Family",
+       "old": "Hornet",
+       "new": "–"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "enriched-cicids2017-web-attacks",
+     "name": "Enriched CICIDS2017 Web Attacks",
+     "fields": [
+      {
+       "field": "Description",
+       "revised": true
+      },
+      {
+       "field": "Benign class",
+       "old": "yes",
+       "new": "no"
+      },
+      {
+       "field": "Derived from",
+       "old": "cicids2017",
+       "new": "–"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "hikari-2021",
+     "name": "HIKARI-2021",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://zenodo.org/records/5111946",
+       "new": "https://zenodo.org/records/6463389"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      },
+      {
+       "field": "Size (GB)",
+       "old": "11.7",
+       "new": "27.42"
+      },
+      {
+       "field": "Size",
+       "old": "555k flows",
+       "new": "555k flows (2021 part)"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "hornet-honeypot-dataset",
+     "name": "Hornet 15",
+     "fields": [
+      {
+       "field": "Paper title",
+       "old": "Hornet 15: Network dataset of geographically placed honeypots",
+       "new": "Hornet 40: Network dataset of geographically placed honeypots"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      },
+      {
+       "field": "Size (GB)",
+       "old": "–",
+       "new": "0.56"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "hornet-40",
+     "name": "Hornet 40",
+     "fields": [
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "multi-source-cybersecurity-lan",
+     "name": "Multi-source Cybersecurity LAN dataset",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://zenodo.org/records/24394558",
+       "new": "https://zenodo.org/records/24562314"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "10.5281/zenodo.24394558",
+       "new": "10.5281/zenodo.24562314"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "tuwien-smart-factory-malware",
+     "name": "TU Wien Smart Factory Malware Communication",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://researchdata.tuwien.at/records/ghdc6-45k78",
+       "new": "https://researchdata.tuwien.ac.at/records/ghdc6-45k78"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "commit": "0297a26",
+   "source": "repository",
+   "message": "Observatory 1.2: 26 new records (verified list of 28 Nov 2026)",
+   "changes": [
+    {
+     "kind": "added",
+     "id": "ainception",
+     "name": "AInception Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "ai4cyber-apt-sandworm",
+     "name": "APT Sandworm Dataset (AI4CYBER)"
+    },
+    {
+     "kind": "added",
+     "id": "bgp-bursty-announcements-indosat",
+     "name": "BGP Bursty Announcements (Indosat incident)"
+    },
+    {
+     "kind": "added",
+     "id": "ciciomt2024-cleaned",
+     "name": "CICIoMT2024 Cleaned Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "coap-uad",
+     "name": "CoAP_UAD (CoAP Under Attack Dataset)"
+    },
+    {
+     "kind": "added",
+     "id": "composed-encrypted-malicious-traffic",
+     "name": "Composed Encrypted Malicious Traffic Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "ctu-aip-attacks-2022",
+     "name": "CTU-AIP-Attacks-2022"
+    },
+    {
+     "kind": "added",
+     "id": "ziza-dns-exfiltration",
+     "name": "DNS Exfiltration Dataset (Žiža et al.)"
+    },
+    {
+     "kind": "added",
+     "id": "electron-goose-fdi",
+     "name": "ELECTRON GOOSE False Data Injection"
+    },
+    {
+     "kind": "added",
+     "id": "electron-kios-suc2",
+     "name": "ELECTRON KIOS SUC2 (Wide Area Protection)"
+    },
+    {
+     "kind": "added",
+     "id": "electron-kios-suc4",
+     "name": "ELECTRON KIOS SUC4 (Substation GOOSE)"
+    },
+    {
+     "kind": "added",
+     "id": "electron-sicam-goose-dos",
+     "name": "ELECTRON SICAM GOOSE DoS/DDoS"
+    },
+    {
+     "kind": "added",
+     "id": "ai4cyber-knxnet-ip-ids",
+     "name": "KNXnet/IP Intrusion Detection Dataset (AI4CYBER)"
+    },
+    {
+     "kind": "added",
+     "id": "modbus-pv-inverter-attacks",
+     "name": "Modbus/TCP PV Inverter Attack Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "natwork-ot-ics-attacks",
+     "name": "NATWORK OT-ICS Attacks Dataset (Montimage)"
+    },
+    {
+     "kind": "added",
+     "id": "origami-5g-security-traces",
+     "name": "ORIGAMI 5G Security Trace Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "radarpwn",
+     "name": "RadarPWN"
+    },
+    {
+     "kind": "added",
+     "id": "rit-security-datasets",
+     "name": "RIT Security Datasets for Network and System Research"
+    },
+    {
+     "kind": "added",
+     "id": "sip-dataset-gorbatov",
+     "name": "SIP Dataset (Gorbatov & Zhurba)"
+    },
+    {
+     "kind": "added",
+     "id": "someip-traffic-kim",
+     "name": "SOME/IP Traffic (Kim et al.)"
+    },
+    {
+     "kind": "added",
+     "id": "sti-satellite-terrestrial",
+     "name": "STI (Satellite-Terrestrial Integrated) Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "stin-sat20-ter20",
+     "name": "STIN (SAT20 / TER20)"
+    },
+    {
+     "kind": "added",
+     "id": "trace-share-statistical-preservation",
+     "name": "Trace-Share: Statistical Characteristics Preservation"
+    },
+    {
+     "kind": "added",
+     "id": "trace-share-meaning-preservation",
+     "name": "Trace-Share: Trace Meaning Preservation"
+    },
+    {
+     "kind": "added",
+     "id": "uam-bgp-120",
+     "name": "UAM-BGP-120 (Graph vs. Volumetric)"
+    },
+    {
+     "kind": "added",
+     "id": "web-ids23",
+     "name": "WEB-IDS23"
+    }
+   ]
   }
  ]
 }

@@ -119,8 +119,8 @@ NEVER_PUBLISHED = {'zero-swarm-modbus-normal-and-malicious', 'lorawan-network-at
 
 
 # Records of NEVER_PUBLISHED added again on purpose later: hidden in the states of the catalogue before that day only
-# (CTU-IDSEVAL-6: loaded by mistake until 11 Nov 2026, added for release 1.1)
-REPUBLISHED = {'ctu-idseval-6': '2026-11-12'}
+# (CTU-IDSEVAL-6: loaded by mistake until 11 Nov 2026, added for release 1.1; 6TiSCHSet-2026: added for release 1.2)
+REPUBLISHED = {'ctu-idseval-6': '2026-11-12', '6tischset-2026': '2026-11-26'}
 
 
 def published(records, day=''):
