@@ -1136,23 +1136,36 @@ html:has(.pub-jump) { scroll-padding-top: calc(var(--header-h) + 72px); }
   .latest-pubs { gap: 14px; }
 }
 /* Long entries of the full menu ("Cybersecurity Observatory", "Workshops & Special Issues") on two lines. */
-@media (min-width: 90.001em) {
+@media (min-width: 80.001em) {
   .nav-link-stack { line-height: 1.15; }
   .nav-stack > span { display: block; }
 }
 /* Full menu: the seal hangs into the left margin, so that the name starts on the content edge
    (aligned with the titles below). The hang is limited by the room left of the container, keeping 8px from the window. */
-@media (min-width: 90.001em) {
+@media (min-width: 80.001em) {
   .brand { --brand-hang: calc(50px + 13px); margin-left: calc(-1 * min(var(--brand-hang), var(--gutter) + max(0px, (100vw - var(--container) - 2 * var(--gutter)) / 2) - 8px)); }
 }
 /* With the Observatory entry the full menu is a little tighter just above the collapse width. */
-@media (min-width: 90.001em) and (max-width: 95em) {
+@media (min-width: 80.001em) and (max-width: 95em) {
   .nav-link { padding-inline: 8px; }
   .nav-link[aria-current="page"]::before, .nav-link.is-current::before { left: 8px; right: 8px; }
 }
-/* The full menu needs about 1440px with the default 16px text; below that it collapses behind the menu button
+/* From 1280 to 1440px (e.g. a 13" laptop with the default 1440-point screen) the full menu stays,
+   with a smaller seal and name on the left, an icon-only theme button and tighter entries. */
+@media (min-width: 80.001em) and (max-width: 90em) {
+  .brand { --brand-hang: calc(40px + 10px); gap: 10px; }
+  .brand-seal { width: 40px; height: 40px; }
+  .brand-name { font-size: 1.12rem; }
+  .brand-group { margin-left: 4px; padding-left: 8px; }
+  .brand-tagline { margin-top: 4px; font-size: .56rem; letter-spacing: .07em; }
+  .theme-toggle { min-width: 42px; padding: 0; }
+  .theme-toggle-label { display: none; }
+  .nav-link { padding-inline: 6px; }
+  .nav-link[aria-current="page"]::before, .nav-link.is-current::before { left: 6px; right: 6px; }
+}
+/* The full menu needs about 1280px with the default 16px text; below that it collapses behind the menu button
    (js/site.js uses the same width). The widths are in em, so that they grow with the text size chosen in the browser. */
-@media (max-width: 90em) {
+@media (max-width: 80em) {
   :root { --header-h: 69px; }
   .header-inner { min-height: 68px; }
   .nav-toggle {
