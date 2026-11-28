@@ -1150,10 +1150,10 @@ html:has(.pub-jump) { scroll-padding-top: calc(var(--header-h) + 72px); }
   .nav-link { padding-inline: 8px; }
   .nav-link[aria-current="page"]::before, .nav-link.is-current::before { left: 8px; right: 8px; }
 }
-/* From 1280 to 1440px (e.g. a 13" laptop with the default 1440-point screen) the full menu stays,
+/* From 1280 to 1440px (e.g. a 13" laptop with the default 1440-point screen) the full menu stays, with the seal on the line of the top bar,
    with a smaller seal and name on the left, an icon-only theme button and tighter entries. */
 @media (min-width: 80.001em) and (max-width: 90em) {
-  .brand { --brand-hang: calc(40px + 10px); gap: 10px; }
+  .brand { margin-left: 0; gap: 10px; }   /* no hang here: the seal starts on the line of the top bar text */
   .brand-seal { width: 40px; height: 40px; }
   .brand-name { font-size: 1.12rem; }
   .brand-group { margin-left: 4px; padding-left: 8px; }
