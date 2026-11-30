@@ -21,6 +21,28 @@
   "source": "openalex"
  },
  {
+  "id": "W7239813595",
+  "title": "Operationalizing Quantum Machine Learning for IoT Network Intrusion Detection",
+  "authors": [
+   "D. Ciuonzo",
+   "I. Guarino",
+   "A. Nascita",
+   "A. Pescapè",
+   "V. Spadari"
+  ],
+  "venue": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "date": "2026-11-24",
+  "year": 2026,
+  "category": "preprint",
+  "doi": "10.48550/arxiv.2611.32314",
+  "url": "https://doi.org/10.48550/arxiv.2611.32314",
+  "pdf": "https://arxiv.org/pdf/2611.32314",
+  "source": "openalex"
+ },
+ {
   "id": "W7235720183",
   "title": "The Cybersecurity Dataset Observatory: Which Data for AI in Cybersecurity?",
   "authors": [
@@ -28,7 +50,7 @@
    "G. Mangiacapre",
    "A. Pescapè"
   ],
-  "venue": "arXiv (Cornell University)",
+  "venue": "arXiv",
   "volume": "",
   "issue": "",
   "pages": "",
@@ -288,7 +310,7 @@
    "A. Pescapè",
    "D. Rossi"
   ],
-  "venue": "arXiv (Cornell University)",
+  "venue": "arXiv",
   "volume": "",
   "issue": "",
   "pages": "",
@@ -2002,7 +2024,7 @@
    "A. Pescapè",
    "D. Rossi"
   ],
-  "venue": "arXiv (Cornell University)",
+  "venue": "arXiv",
   "volume": "",
   "issue": "",
   "pages": "",
@@ -2515,7 +2537,7 @@
    "A. Pescapè",
    "I. Vaccari"
   ],
-  "venue": "arXiv (Cornell University)",
+  "venue": "arXiv",
   "volume": "",
   "issue": "",
   "pages": "",
@@ -4360,6 +4382,26 @@
   "source": "openalex"
  },
  {
+  "id": "W4250317274",
+  "title": "Proceedings of the 2014 ACM international workshop on Wireless and mobile technologies for smart cities",
+  "authors": [
+   "A. Pescapè",
+   "A. Botta",
+   "P. Chatzimisios"
+  ],
+  "venue": "Mobile Ad Hoc Networking and Computing",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "date": "2014-08-11",
+  "year": 2014,
+  "category": "book",
+  "doi": "10.1145/2633661",
+  "url": "https://doi.org/10.1145/2633661",
+  "pdf": "",
+  "source": "openalex"
+ },
+ {
   "id": "W2019269619",
   "title": "On the Integration of Cloud Computing and Internet of Things",
   "authors": [
@@ -4645,13 +4687,13 @@
   "source": "openalex"
  },
  {
-  "id": "scholar-proceedingsofthefirsteditionworkshoponhi",
+  "id": "W4230285070",
   "title": "Proceedings of the first edition workshop on High performance and programmable networking",
   "authors": [
    "A. Pescapè",
-   "et al."
+   "S. Fernandes"
   ],
-  "venue": "Association for Computing Machinery",
+  "venue": "HPDC'13: The 22nd International Symposium on High-Performance Parallel and Distributed Computing",
   "volume": "",
   "issue": "",
   "pages": "",
@@ -4661,7 +4703,7 @@
   "doi": "10.1145/2465839",
   "url": "https://doi.org/10.1145/2465839",
   "pdf": "",
-  "source": "scholar"
+  "source": "openalex"
  },
  {
   "id": "W2134501068",
@@ -4917,7 +4959,7 @@
   "source": "openalex"
  },
  {
-  "id": "legacy-324",
+  "id": "legacy-327",
   "title": "",
   "authors": [],
   "venue": "",
@@ -6170,7 +6212,7 @@
   "html": "G. Aceto, A. Dainotti, W. de Donato, F. Gargiulo, A. Pescap&egrave; C. Sansone, \"Combining Multiple Traffic Classification Techniques within a Single Platform\", <i>RECIPE Robust and Efficient traffic Classification in IP nEtworks</i>, Fridericiana Editrice Universitaria, pp.1-16, ISBN:978-88-833-8081-5, Napoli, Italy, 2009"
  },
  {
-  "id": "legacy-318",
+  "id": "legacy-321",
   "title": "",
   "authors": [],
   "venue": "",
@@ -6187,7 +6229,7 @@
   "html": "M. Mellia, A. Pescap&egrave;, L. Salgarelli, <a href=\"http://dx.doi.org/10.1016/j.comnet.2008.12.007\">Traffic classification and its applications to modern networks</a>, <i>Computer Networks</i>, Volume 53, Issue 6, 23 April 2009, Pages 759-760."
  },
  {
-  "id": "legacy-319",
+  "id": "legacy-322",
   "title": "",
   "authors": [],
   "venue": "",
@@ -6204,7 +6246,7 @@
   "html": "L. Angrisani, A. Pescap&egrave;, M. Vadursi, G. Ventre, \"<a href=\"http://wpage.unina.it/pescape/doc/IETCommpescape.pdf\"> Performance measurement of IEEE 802.11b-based networks affected by narrowband interference through cross-layer measurements</a>'', <i>IET Communications (formerly IEEE Proceedings - Communications)</i>, vol.2, no.1, pp.82-91, January 2008 - (<span style=\"color: rgb(255, 102, 102);\">This paper has been awarded with the IET Communications Premium Award 2009</span>)"
  },
  {
-  "id": "legacy-328",
+  "id": "legacy-331",
   "title": "",
   "authors": [],
   "venue": "",
@@ -7087,7 +7129,7 @@
   "source": "scholar"
  },
  {
-  "id": "legacy-329",
+  "id": "legacy-332",
   "title": "",
   "authors": [],
   "venue": "",
@@ -7104,7 +7146,7 @@
   "html": "A.Botta, A. Pescap&egrave;, and G. Ventre, \"<a href=\"http://wpage.unina.it/pescape/doc/wnm2006pescape.pdf\">Identification of Network Bricks in Heterogeneous Scenarios</a>'', 31st IEEE Conference on Local Computer Networks (LCN), Nov. 2006 pp. 675 - 682"
  },
  {
-  "id": "legacy-330",
+  "id": "legacy-333",
   "title": "",
   "authors": [],
   "venue": "",
@@ -7154,7 +7196,7 @@
    "J. A. Chandy",
    "Z. Chen",
    "S. C. Chiu",
-   "P. T. Chung",
+   "P.-T. Chung",
    "C. A. Constantinides",
    "R. F. DeMara",
    "F. Quintana",
@@ -7531,7 +7573,7 @@
    "P. S. Rossi"
   ],
   "venue": "Globecom",
-  "volume": "",
+  "volume": "1",
   "issue": "",
   "pages": "6 pp.",
   "date": "2005-01-01",
@@ -7957,7 +7999,7 @@
   "source": "openalex"
  },
  {
-  "id": "legacy-333",
+  "id": "legacy-336",
   "title": "",
   "authors": [],
   "venue": "",
@@ -8014,7 +8056,7 @@
    "F. Li",
    "I. Marsh",
    "I. Más",
-   "D. Moltchanov",
+   "D. A. Moltchanov",
    "E. Monteiro",
    "A. Panagakis",
    "A. Pescapè",
@@ -8052,7 +8094,7 @@
    "L. Fengyi",
    "M. Ian",
    "I. Más",
-   "D. Moltchanov",
+   "D. A. Moltchanov",
    "M. Edmundo",
    "P. Antonis",
    "A. Pescapè",
@@ -8062,7 +8104,7 @@
    "D. Salvatore"
   ],
   "venue": "Lecture notes in computer science",
-  "volume": "",
+  "volume": "2856",
   "issue": "",
   "pages": "",
   "date": "2003-01-01",
@@ -8389,7 +8431,7 @@
   "source": "scholar"
  },
  {
-  "id": "legacy-338",
+  "id": "legacy-341",
   "title": "",
   "authors": [],
   "venue": "",
