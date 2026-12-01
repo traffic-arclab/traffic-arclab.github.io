@@ -1164,8 +1164,6 @@ def engine(data, records, families):
       <div class="container obs-engine-inner">
         <button type="button" class="obs-bell-corner" data-subscribe title="Stay updated: get an email when new datasets of your domains are added">
           <span class="obs-bell-btn">{BELL}</span><span class="obs-bell-caption">Stay updated</span></button>
-        <a class="obs-bell-corner obs-faq-corner" href="faq.html" title="Frequently asked questions about the datasets and the Observatory">
-          <span class="obs-bell-btn obs-faq-mark" aria-hidden="true">?</span><span class="obs-bell-caption">FAQ</span></a>
         <h1 id="obs-engine-title" class="obs-engine-title">{MARK}<span>{esc(data['title'])}</span></h1>
         <p class="obs-engine-tagline">{esc(data.get('tagline') or data['lead'])}</p>
         {f'<p class="obs-engine-desc">{esc(data["description"])}</p>' if data.get('description') else ''}
@@ -1741,6 +1739,7 @@ def observatory_page(data, history=None):
               <p class="pub-empty" id="obs-empty" hidden>No dataset matches this search. Try fewer words or remove a filter.</p>
             </div>
             <p class="obs-note">Counts refer to the catalogue as of {updated(data).day} {updated(data):%B %Y}.</p>
+            <p class="obs-faq-line"><a href="faq.html"><span class="obs-faq-mark" aria-hidden="true">?</span>Frequently asked questions</a></p>
           </div>
         </div>
       </div>
