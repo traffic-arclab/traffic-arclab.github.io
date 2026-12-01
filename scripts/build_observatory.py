@@ -1739,7 +1739,7 @@ def observatory_page(data, history=None):
               <p class="pub-empty" id="obs-empty" hidden>No dataset matches this search. Try fewer words or remove a filter.</p>
             </div>
             <p class="obs-note">Counts refer to the catalogue as of {updated(data).day} {updated(data):%B %Y}.</p>
-            <p class="obs-faq-line"><a href="faq.html"><span class="obs-faq-mark" aria-hidden="true">?</span>Frequently asked questions</a></p>
+            <p class="obs-faq-line"><a href="faq.html"><span class="obs-faq-mark" aria-hidden="true">?</span>Frequently Asked Questions</a></p>
           </div>
         </div>
       </div>
