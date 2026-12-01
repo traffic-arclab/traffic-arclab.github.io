@@ -1176,6 +1176,7 @@ def engine(data, records, families):
         <ul class="obs-engine-stats" aria-label="The catalogue in numbers">
 {opening_counts(data, records)}
           <li>last update <strong>{updated(data).day} {updated(data):%b %Y}</strong></li>{version_link(data)}
+          <li><a class="obs-faq-link" href="faq.html" title="Frequently asked questions about the datasets"><span class="obs-faq-mark" aria-hidden="true">?</span>FAQ</a></li>
         </ul>
         <div class="obs-engine-foot">
 {cite}          <div class="obs-engine-submit">
