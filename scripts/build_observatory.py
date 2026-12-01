@@ -3,6 +3,7 @@
 
     observatory/index.html   catalogue of network-attack datasets
                              and the form to submit a new dataset
+    observatory/faq.html     questions about the datasets, answered from the catalogue
 
 The home page also gets a band that presents the Observatory
 (between the OBSERVATORY-FEATURE markers), with a "New" badge until "new_until".
@@ -841,7 +842,228 @@ def changelog_page(data, log):
     return re.sub(r'\n  <script src="\.\./js/datasets\.js(?:\?v=[0-9a-f]*)?" defer></script>', '', page, count=1)
 
 
-OBS_URL = 'https://traffic-arclab.github.io/observatory/'
+# --------------------------------------------------------------------------
+# FAQ page
+# --------------------------------------------------------------------------
+
+# Datasets whose attack traffic is adversarial or built to evade detection, as their own records describe it
+# (AdDDoSDN: "adversarial attacks"; DNSTunnel2026: tunnelling "under several adversarial scenarios"; SIP Dataset:
+# "fuzzing, evasion and semantic exploitation"). The other lists of the FAQ are computed from the fields.
+ADVERSARIAL = ['adddosdn', 'dnstunnel2026', 'sip-dataset-gorbatov']
+ARTIFACT_TEXT = {'PCAP': 'packet captures', 'PCAP + derived': 'packet captures and derived records',
+                 'Derived only': 'derived records', 'Bus / V2X msgs': 'bus or V2X message traces',
+                 'Bus / V2X msgs + derived': 'bus message traces and derived records'}
+
+
+def faq_items(data, records):
+    """The questions of observatory/faq.html: (question, direct answer, more), from the available datasets.
+
+    The answer is one paragraph that stands on its own; "more" is HTML (lists, notes) where the links to the
+    catalogue start with {base}: './' on the page, the address of the catalogue in the structured data."""
+    rows = [r for r in records if is_dataset(r) and r.get('access') != 'unavailable']
+    total = len(rows)
+    first = lambda r: (year_span(r) or (0, 0))[0]
+    pcap = lambda r: 'PCAP' in (r.get('representation') or '')
+    domain = lambda key: [r for r in rows if r['category'] == key]
+    newest = lambda rs: sorted(rs, key=lambda r: (-first(r), r['name'].lower()))
+    n_domains = len({r['category'] for r in rows})
+
+    def line(r, detail=None):
+        what = detail if detail is not None else r.get('task') or ''
+        art = ARTIFACT_TEXT.get(r.get('representation') or '')
+        tail = '; '.join(t for t in (what, art) if t)
+        return (f'<li><a href="{{base}}?q={quote(r["name"])}#catalogue">{esc(r["name"])}</a>'
+                f'{f" ({esc(r["year"])})" if r.get("year") else ""}{f": {esc(tail)}" if tail else ""}</li>')
+
+    def items(rs, detail=None):
+        return '<ul>' + ''.join(line(r, detail(r) if detail else None) for r in rs) + '</ul>'
+
+    def part(title, rs, detail=None):
+        return f'<p><strong>{esc(title)}</strong></p>' + items(rs, detail)
+
+    out = []
+
+    # 1. packet captures
+    with_pcap = [r for r in rows if pcap(r)]
+    both = sum(1 for r in with_pcap if r['representation'] == 'PCAP + derived')
+    last = max(first(r) for r in with_pcap)
+    latest = newest([r for r in with_pcap if first(r) == last])
+    out.append((
+        'Which network security datasets include raw PCAP files?',
+        f'Of the {total} datasets available in the Cybersecurity Dataset Observatory, {len(with_pcap)} distribute raw packet '
+        f'captures (PCAP or PCAPNG files): {both} together with derived flow or feature tables, {len(with_pcap) - both} as '
+        f'captures only. They cover {len({r["category"] for r in with_pcap})} of the {n_domains} application domains of the '
+        f'catalogue. The {len(latest)} released in {last} are listed below.',
+        items(latest, lambda r: label_of(DOMAINS, r['category']))
+        + '<p>To list them all, filter the catalogue by <a href="{base}?artifacts=pkt,pktder#catalogue">distributed '
+          'artifacts</a>; that filter also includes the in-vehicle bus and V2X message traces.</p>'))
+
+    # 2. recent datasets
+    end = updated(data).year
+    start = end - 2
+    recent = [r for r in rows if first(r) >= start]
+    by_year = {y: sum(1 for r in recent if first(r) == y) for y in range(start, end + 1)}
+    per_domain = sorted({r['category'] for r in recent}, key=lambda k: (-sum(1 for r in recent if r['category'] == k), label_of(DOMAINS, k)))
+    count = lambda k: sum(1 for r in recent if r['category'] == k)
+    out.append((
+        f'What are the most recent network intrusion datasets ({start}–{end})?',
+        f'The Cybersecurity Dataset Observatory lists {len(recent)} available datasets first released between {start} and {end}: '
+        + ', '.join(f'{n} in {y}' for y, n in list(by_year.items())[:-1]) + f' and {by_year[end]} in {end}. '
+        f'{sum(1 for r in recent if pcap(r))} of them include raw packet captures. The largest groups are '
+        f'{label_of(DOMAINS, per_domain[0])} ({count(per_domain[0])}) and {label_of(DOMAINS, per_domain[1])} ({count(per_domain[1])}); '
+        'the list below gives every domain.',
+        '<ul>' + ''.join(f'<li><a href="{{base}}?domain={k}&amp;year={start}-{end}#catalogue">{esc(label_of(DOMAINS, k))}</a>: '
+                         f'{count(k)} dataset{"s" if count(k) != 1 else ""}</li>' for k in per_domain) + '</ul>'))
+
+    # 3. encrypted and adversarial traffic
+    enc = newest(domain('encrypted'))
+    adv = newest([r for r in rows if r['id'] in ADVERSARIAL])
+    out.append((
+        'Which datasets provide labeled encrypted or adversarial network traffic?',
+        f'The Encrypted traffic domain of the Cybersecurity Dataset Observatory holds {len(enc)} labelled datasets of TLS, QUIC, '
+        'VPN, Tor and darknet traffic, for encrypted malware and command-and-control detection, darknet classification and '
+        f'application or OS identification. For adversarial traffic, {len(adv)} datasets include attacks designed to evade '
+        'detection: ' + ', '.join(r['name'] for r in adv[:-1]) + f' and {adv[-1]["name"]}.',
+        part('Encrypted traffic', enc) + part('Adversarial and evasive attacks', adv)))
+
+    # 4. IoT and IoMT
+    iot = domain('iot')
+    iomt = newest([r for r in iot if re.search(r'IoMT|IoHT', f'{r.get("domain", "")} {r.get("task", "")}')])
+    iot_new = newest([r for r in iot if pcap(r) and first(r) >= end - 1 and r not in iomt])
+    out.append((
+        'Which IoT and IoMT network traffic datasets are available for intrusion detection?',
+        f'The IoT, IIoT and IoMT domain of the Cybersecurity Dataset Observatory holds {len(iot)} available datasets, from '
+        'smart-home, MQTT, Z-Wave and ZigBee networks to industrial IoT, robots and EV charging stations. '
+        f'{len(iomt)} of them cover the Internet of Medical Things (IoMT) and {sum(1 for r in iot if pcap(r))} include raw packet '
+        f'captures. Below: the IoMT datasets and the IoT datasets with packet captures released since {end - 1}.',
+        part('Internet of Medical Things (IoMT)', iomt)
+        + part(f'IoT and IIoT datasets with packet captures, {end - 1}–{end}', iot_new)
+        + '<p>All of them: <a href="{base}?domain=iot#catalogue">the IoT, IIoT and IoMT domain</a> of the catalogue.</p>'))
+
+    # 5. vehicular networks
+    car, v2x = newest(domain('automotive')), newest(domain('v2x'))
+    out.append((
+        'Which datasets cover vehicular networks and CAN bus attacks?',
+        f'The Cybersecurity Dataset Observatory lists {len(car)} in-vehicle network datasets and {len(v2x)} vehicular V2X '
+        'datasets. The in-vehicle datasets record CAN, CAN-FD and SAE J1939 bus traffic or automotive Ethernet (AVTP, SOME/IP) '
+        'with attacks such as DoS, fuzzing, spoofing and replay; the V2X datasets hold message logs, generated in simulation, '
+        'for misbehavior detection.',
+        part('In-vehicle networks (CAN, CAN-FD, automotive Ethernet)', car, lambda r: r.get('domain', ''))
+        + part('Vehicular V2X', v2x)))
+
+    # 6. industrial control systems
+    ics = domain('industrial')
+    ics_pcap = newest([r for r in ics if pcap(r)])
+    out.append((
+        'Which datasets cover ICS and SCADA industrial network traffic?',
+        f'The ICS and OT domain of the Cybersecurity Dataset Observatory holds {len(ics)} available datasets of industrial '
+        'control traffic, with protocols such as Modbus, DNP3, IEC 60870-5-104, IEC 61850 (GOOSE, MMS), S7comm, OPC UA and KNX, '
+        f'from water, power-grid, substation and factory testbeds. {len(ics_pcap)} of them distribute raw packet captures; '
+        'they are listed below.',
+        items(ics_pcap, lambda r: r.get('domain', ''))
+        + '<p>All of them: <a href="{base}?domain=industrial#catalogue">the ICS and OT domain</a> of the catalogue.</p>'))
+
+    # 7. wireless, 5G and UAV
+    wl, g5, uav = newest(domain('wireless')), newest(domain('5g')), newest(domain('uav'))
+    radio = wl + g5 + uav
+    out.append((
+        'Which datasets cover Wi-Fi, wireless and 5G network security?',
+        f'The Cybersecurity Dataset Observatory lists {len(wl)} wireless and LPWAN datasets (Wi-Fi 802.11, including WPA2 '
+        f'Enterprise and WPA3, LoRaWAN and wireless sensor networks), {len(g5)} datasets of 5G networks, mostly of the mobile core and '
+        f'O-RAN, and {len(uav)} datasets of UAV and drone networks. {sum(1 for r in radio if pcap(r))} of these {len(radio)} '
+        'datasets include raw packet captures.',
+        part('Wi-Fi, LoRaWAN and wireless sensor networks', wl, lambda r: r.get('domain', ''))
+        + part('5G and mobile core', g5, lambda r: r.get('domain', ''))
+        + part('UAV and drones', uav)))
+
+    # 8. selection
+    out.append((
+        'How are datasets selected and included in the Observatory?',
+        'A dataset is included when it distributes recorded network communications (packet captures, flow records, wireless '
+        'frames, CAN or V2X messages, protocol logs) or features derived from them. Host-only telemetry, malware binaries and '
+        'sensor time series without network traffic are not eligible. Each record links the official distribution source '
+        'and, where identified, the original paper.',
+        '<ul><li>Datasets are recorded at the level of the release and its distributed artifacts: the same name can refer to '
+        'different releases, captures and derived feature tables.</li>'
+        '<li>Every submission is reviewed against the eligibility criterion before it is added.</li>'
+        '<li>The catalogue is published in dated releases; a dataset whose source stops distributing it stays in the catalogue, '
+        'marked Withdrawn. See the <a href="{base}changelog.html">changelog</a>.</li></ul>'))
+
+    # 9. submissions
+    out.append((
+        'How can I suggest a new dataset for the Observatory?',
+        'Use the Submit your dataset form on the Observatory page. It accepts datasets you have released yourself, datasets by '
+        'others that are missing from the catalogue, and corrections to the record of a listed dataset. Every submission is '
+        'reviewed against the eligibility criterion before it is added, and every applied correction is listed in the changelog.',
+        '<p><a href="{base}#submit">Submit a dataset or a correction</a></p>'))
+
+    # 10. citation
+    cite = data.get('citation') or {}
+    if cite.get('title') and cite.get('arxiv'):
+        names = cite['authors']
+        by = ', '.join(names[:-1]) + f' and {names[-1]}' if len(names) > 1 else names[0]
+        arxiv = cite['arxiv'].rstrip('/').rsplit('/', 1)[-1]
+        year = re.search(r'year=\{(\d{4})\}', cite.get('bibtex_entry') or '')
+        out.append((
+            'How do I cite the Cybersecurity Dataset Observatory?',
+            f'Cite the paper that presents it: {by}, “{cite["title"]}”, arXiv:{arxiv}{f" ({year.group(1)})" if year else ""}. To refer to the '
+            f'catalogue at a given date, also give the release you used (currently v{current_version(data)}): every release is '
+            'frozen as a copy of the catalogue and listed in the changelog.',
+            f'<p><a href="{esc(cite["arxiv"])}" rel="noopener">{esc(cite["arxiv"])}</a></p>'
+            + (f'<pre><code>{esc(cite["bibtex_entry"])}</code></pre>' if cite.get('bibtex_entry') else '')))
+    return out
+
+
+def faq_structured(items):
+    """schema.org FAQPage: the same questions and answers as the page (the links absolute, the BibTeX as plain text)."""
+    def answer(text, more):
+        more = more.replace('{base}', OBS_URL)
+        more = re.sub(r'<pre><code>(.*?)</code></pre>', lambda m: '<p>' + m.group(1).replace('\n', '<br>') + '</p>', more, flags=re.S)
+        return f'<p>{esc(text)}</p>{more}'
+    return {'@context': 'https://schema.org', '@type': 'FAQPage', 'url': OBS_URL + 'faq.html', 'inLanguage': 'en',
+            'mainEntity': [{'@type': 'Question', 'name': q,
+                            'acceptedAnswer': {'@type': 'Answer', 'text': answer(text, more)}} for q, text, more in items]}
+
+
+def faq_page(data, records):
+    """observatory/faq.html: questions a researcher asks about network-security datasets, answered from the catalogue."""
+    items = faq_items(data, records)
+    day = updated(data)
+    title = 'Frequently Asked Questions about Network Security Datasets'
+    hero = site.hero([('Datasets', None), (data['title'], 'index.html'), ('FAQ', None)], title,
+                     'Direct answers from the Cybersecurity Dataset Observatory: which network-traffic datasets include packet '
+                     'captures, cover IoT, industrial, vehicular or 5G networks, and how the catalogue is built and cited.')
+    toc = '\n'.join(f'            <li><a href="#q{i}">{esc(q)}</a></li>' for i, (q, _, _) in enumerate(items, 1))
+    body = '\n'.join(f'''          <h2 id="q{i}">{esc(q)}</h2>
+          <p>{esc(text)}</p>
+          {more.replace('{base}', './')}''' for i, (q, text, more) in enumerate(items, 1))
+    main = f'''{hero}
+
+    <section class="section page-body">
+      <div class="container">
+        <div class="prose obs-faq">
+          <p><strong>Last updated:</strong> <time datetime="{day.isoformat()}">{day:%B %Y}</time> · catalogue release <a href="changelog.html">v{esc(current_version(data))}</a></p>
+          <ol>
+{toc}
+          </ol>
+{body}
+        </div>
+      </div>
+    </section>'''
+    page = site.frame(f'FAQ: Network Security Datasets | {data["title"]}',
+                      'Answers about network-traffic datasets for AI in cybersecurity: which include PCAP files, the most recent '
+                      'intrusion datasets, IoT, ICS, vehicular and 5G datasets, how they are selected and how to cite them.',
+                      main, 'observatory')
+    if data.get('noindex', is_hidden(data)):
+        page = page.replace('<meta name="viewport"', '<meta name="robots" content="noindex, nofollow">\n  <meta name="viewport"', 1)
+    page = with_feedback(page, data)
+    page = seo_head(page, data, OBS_URL + 'faq.html', f'{title} | {data["title"]}',
+                    'Direct answers about network-traffic datasets for AI in cybersecurity, from the Cybersecurity Dataset Observatory.',
+                    faq_structured(items))
+    return re.sub(r'\n  <script src="\.\./js/datasets\.js(?:\?v=[0-9a-f]*)?" defer></script>', '', page, count=1)
+
+
+OBS_URL ='https://traffic-arclab.github.io/observatory/'
 OG_IMAGE = 'https://traffic-arclab.github.io/images/observatory-og.png'   # 1200x630, the preview of a shared link
 
 
@@ -920,7 +1142,9 @@ def with_feedback(page, data):
     query = '&'.join(f'{k}={quote(v, safe="@,")}' for k, v in (('cc', ','.join(fb.get('cc') or [])), ('subject', fb.get('subject', ''))) if v)
     href = f'mailto:{fb["to"]["email"]}' + (f'?{query}' if query else '')
     line = (f'\n        <p class="footer-feedback"><a href="{esc(href)}"><strong>Please leave your feedback!</strong></a> '
-            f'Missing features, unclear descriptions or problems with the website: help us improve the Observatory.</p>')
+            f'Missing features, unclear descriptions or problems with the website: help us improve the Observatory.</p>'
+            f'\n        <p class="footer-feedback"><a href="faq.html"><strong>Frequently asked questions</strong></a> '
+            f'about the Observatory and its network-traffic datasets.</p>')
     return re.sub(r'(<p class="footer-heading">Contact</p>.*?</p>)', lambda m: m.group(1) + line, page, count=1, flags=re.S)
 
 
@@ -1527,6 +1751,8 @@ def observatory_page(data, history=None):
         <div class="section-head"><h2 class="section-title">About the Observatory</h2></div>
         <div class="prose obs-about">
 {about}
+          <p>Answers to common questions, such as which datasets include packet captures, which cover IoT, industrial, vehicular
+          or 5G networks, and how to cite the Observatory, are collected in the <a href="faq.html">FAQ</a>.</p>
         </div>
 {model}
 {domain_table(records)}
@@ -1587,6 +1813,8 @@ def build():
         f.write('\n')
     with open(os.path.join(OUT, 'changelog.html'), 'w', encoding='utf-8') as f:
         f.write(changelog_page(data, log))
+    with open(os.path.join(OUT, 'faq.html'), 'w', encoding='utf-8') as f:
+        f.write(faq_page(data, records))
     return len(all_records(data)), update_features(data)
 
 
