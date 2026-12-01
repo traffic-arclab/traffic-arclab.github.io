@@ -1540,10 +1540,6 @@ thead .obs-rep-n .obs-rep-key { margin-right: 5px; }
 .obs-engine-stats strong { color: #fff; font: 600 1.15rem/1 var(--font-serif); font-variant-numeric: lining-nums; }
 .obs-version { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
 .obs-version:hover, .obs-version:focus-visible { color: #fff; border-bottom-style: solid; }
-.obs-faq-link { display: inline-flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; }
-.obs-faq-mark { display: grid; place-items: center; width: 1.25em; height: 1.25em; border: 1px solid currentColor; border-radius: 50%; font: 700 .78rem/1 var(--font-sans, inherit); }
-.obs-faq-link:hover, .obs-faq-link:focus-visible { color: #fff; }
-.obs-faq-link:hover .obs-faq-mark, .obs-faq-link:focus-visible .obs-faq-mark { border-color: var(--color-gold); color: var(--color-gold); }
 
 /* Observatory changelog (observatory/changelog.html) */
 .obs-log, .obs-history { --log-added: #1a7f52; --log-removed: #b3261e; --log-changed: var(--color-accent-ink); }
@@ -1600,6 +1596,10 @@ thead .obs-rep-n .obs-rep-key { margin-right: 5px; }
 .obs-bell-corner:hover .obs-bell, .obs-bell-corner:focus-visible .obs-bell { animation: obs-ring 1.2s ease-in-out; }
 .obs-bell-corner:focus-visible { outline: none; }
 .obs-bell-corner:focus-visible .obs-bell-btn { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+/* the FAQ, in the top left corner: the same round button as the bell, with a question mark */
+.obs-faq-corner { right: auto; left: var(--gutter); text-decoration: none; }
+.obs-faq-mark { font: 600 1.45em/1 var(--font-serif); }
+.obs-faq-corner:hover .obs-faq-mark, .obs-faq-corner:focus-visible .obs-faq-mark { color: var(--color-gold); }
 @media (max-width: 600px) { .obs-bell-corner { top: -8px; } .obs-bell-btn { width: 40px; height: 40px; font-size: 1.1rem; } .obs-bell-caption { font-size: .62rem; } }
 .obs-engine-foot { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: clamp(28px, 4vw, 64px); margin-top: clamp(28px, 3.5vw, 44px); }
 /* the request to cite the Observatory, then the paper (title and authors in the same type) with its links */
@@ -1919,7 +1919,7 @@ thead .obs-rep-n .obs-rep-key { margin-right: 5px; }
 .obs-rate:focus-within { outline: 2px solid var(--color-focus); outline-offset: 4px; border-radius: 4px; }
 .obs-rate-value { display: block; margin-top: 6px; color: var(--color-muted); font-size: .84rem; }
 
-/* a tablet: the title keeps clear of the bell in the top right corner */
+/* a tablet: the title keeps clear of the bell and the FAQ in the top corners */
 @media (max-width: 1000px) and (min-width: 641px) { .obs-engine-title { padding-inline: 96px; } }
 
 /* The Observatory on a phone ---------------------------------------------------- */
