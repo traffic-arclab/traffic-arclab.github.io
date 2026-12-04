@@ -1190,7 +1190,7 @@
   },
   {
    "id": "ziza-dns-exfiltration",
-   "name": "DNS Exfiltration Dataset (Žiža et al.)",
+   "name": "DNS Exfiltration Dataset",
    "domain": "web",
    "year": "2023",
    "task": "DNS exfiltration detection",
@@ -1277,6 +1277,222 @@
    "task": "Benchmark dataset composition",
    "url": "https://zenodo.org/records/3553063",
    "paper": "Cermak et al., TMA 2018 — Towards Provable Network Traffic Measurement and Analysis via Semi-Labeled Trace Datasets"
+  },
+  {
+   "id": "cow160x4-2026",
+   "name": "COW160x4",
+   "domain": "backbone",
+   "year": "2026",
+   "task": "Honeypot attack analysis",
+   "url": "https://zenodo.org/records/21260400",
+   "paper": "Mikuláš, Krajčík, Helebrandt & Kotuliak, Scientific Data 2026 — Deployment of 160 Cowrie SSH honeypot instances across four distinct configurations"
+  },
+  {
+   "id": "cyberlab-honeynet-2020",
+   "name": "CyberLab Honeynet Dataset",
+   "domain": "backbone",
+   "year": "2020",
+   "task": "Honeypot attack analysis",
+   "url": "https://zenodo.org/records/3687527",
+   "paper": "Sedlar, Kren, Štefanič Južnič & Volk, Zenodo 2020 — CyberLab honeynet dataset"
+  },
+  {
+   "id": "murhcad-cloud-honeynet-2025",
+   "name": "MURHCAD (Multi-Regional Cloud Honeynet Dataset)",
+   "domain": "backbone",
+   "year": "2025",
+   "task": "Honeypot attack analysis",
+   "url": "https://zenodo.org/records/15716735",
+   "paper": "Feito-Casares, Gómez-Talal & Rojo-Álvarez, IEEE Data Descriptions 2026 — Descriptor: Multiregional Cloud Honeynet Dataset (MURHCAD)"
+  },
+  {
+   "id": "wamm-web-attack-2026",
+   "name": "WAMM DS-Augmented-v2",
+   "domain": "web",
+   "year": "2026",
+   "task": "Web attack classification",
+   "url": "https://github.com/CyShield-Security-R-D/WAMM-Dataset-Repository",
+   "paper": "Osama et al., IEEE Access 2026 — Enhanced Web Payload Classification Using WAMM: An AI-Based Framework for Dataset Refinement and Model Evaluation"
+  },
+  {
+   "id": "ufu-do53-exf-2026",
+   "name": "UFU-Do53-EXF",
+   "domain": "web",
+   "year": "2026",
+   "task": "DNS exfiltration detection",
+   "url": "https://github.com/CborgesUFU/DNS-360-Dataset",
+   "paper": "Borges & Miani, SBSeg 2026 — UFU-Do53-EXF e UFU-DoH-EXF: conjuntos de dados para detecção de exfiltração via DNS"
+  },
+  {
+   "id": "ufu-doh-exf-2026",
+   "name": "UFU-DoH-EXF",
+   "domain": "web",
+   "year": "2026",
+   "task": "DNS exfiltration detection",
+   "url": "https://github.com/CborgesUFU/DNS-360-Dataset",
+   "paper": "Borges & Miani, SBSeg 2026 — UFU-Do53-EXF e UFU-DoH-EXF: conjuntos de dados para detecção de exfiltração via DNS"
+  },
+  {
+   "id": "graphtunnel-dns-2024",
+   "name": "GraphTunnel DNS Tunnel Datasets",
+   "domain": "web",
+   "year": "2024",
+   "task": "DNS tunnel detection",
+   "url": "https://github.com/ggyggy666/DNS-Tunnel-Datasets",
+   "paper": "Gao et al., IEEE TIFS 2024 — GraphTunnel: Robust DNS Tunnel Detection Based on DNS Recursive Resolution Graph"
+  },
+  {
+   "id": "gooseidrs-2026",
+   "name": "GOOSEIDRS Dataset",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "GOOSE masquerade detection",
+   "url": "https://zenodo.org/records/19969460",
+   "paper": "da Conceição Alberto et al., ACM Sustainability Week 2026 — GOOSEIDRS: Intrusion Detection and Automated Response for IEC61850 GOOSE Masquerade Attacks"
+  },
+  {
+   "id": "bccc-mal-netmemlog-2026",
+   "name": "BCCC-Mal-NetMemLog-2026",
+   "domain": "malware",
+   "year": "2026",
+   "task": "Multi-source malware detection",
+   "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-malware-analysis-dataset-using-network-traffic-memory-and-logs-bccc-mal-netmemlog-2026/",
+   "paper": "Behaviour-Centric Cybersecurity Center (BCCC), York University, 2026 — Multi-Source Malware Analysis Dataset Using Network Traffic, Memory and Logs (BCCC-Mal-NetMemLog-2026)"
+  },
+  {
+   "id": "fbsdetector-fbsad-msad",
+   "name": "FBSDetector Datasets (FBSAD, MSAD)",
+   "domain": "5g",
+   "year": "2025",
+   "task": "False base station and multi-step attack detection",
+   "url": "https://zenodo.org/records/15337578",
+   "paper": "Mubasshir, Karim & Bertino, USENIX Security 2025 — Gotta Detect 'Em All: Fake Base Station and Multi-Step Attack Detection in Cellular Networks"
+  },
+  {
+   "id": "aids-smart-lighting-2024",
+   "name": "A-IDS Smart Lighting Dataset",
+   "domain": "iot",
+   "year": "2024",
+   "task": "Anomaly-based intrusion detection, benign baseline",
+   "url": "https://gitlab.com/neus_cslab/a-ids-smart-lighting-supplemental-material",
+   "paper": "Lara et al., Internet of Things 2024 — Anomaly-based Intrusion Detection System for smart lighting"
+  },
+  {
+   "id": "isot-ransomware-detection",
+   "name": "ISOT Ransomware Detection Dataset",
+   "domain": "malware",
+   "year": "2019",
+   "task": "Ransomware detection",
+   "url": "https://onlineacademiccommunity.uvic.ca/isot/2022/11/27/botnet-and-ransomware-detection-datasets/",
+   "paper": "Modi et al., Foundations and Practice of Security 2019 — Detecting Ransomware in Encrypted Web Traffic"
+  },
+  {
+   "id": "bccc-mal-netmem-2025",
+   "name": "BCCC-Mal-NetMem-2025",
+   "domain": "malware",
+   "year": "2025",
+   "task": "Malware behavior profiling",
+   "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/large-scale-multisources-malware-analysis-dataset-using-network-traffic-and-memory-bccc-mal-netmem-2025/",
+   "paper": "Habibi Lashkari et al., Journal of Supercomputing 2025 — Unveiling evasive malware behavior: toward generating a multi-sources benchmark dataset and evasive malware behavior profiling using network traffic and memory analysis"
+  },
+  {
+   "id": "5g-nsd-nitk-2026",
+   "name": "5G-NSD",
+   "domain": "5g",
+   "year": "2026",
+   "task": "5G network slice threat detection",
+   "url": "https://huggingface.co/datasets/CSRL-NITK/5G-NSD",
+   "paper": "Pal, Adarsh, Singh & Lal, Hugging Face 2026 — 5G-NSD"
+  },
+  {
+   "id": "cmu-zigbee-eda-2021",
+   "name": "CRAWDAD cmu/zigbee-eda (HiveGuard)",
+   "domain": "iot",
+   "year": "2021",
+   "task": "Energy depletion attack detection",
+   "url": "https://ieee-dataport.org/open-access/crawdad-cmuzigbee-eda",
+   "paper": "Akestoridis & Tague, IEEE CNS 2021 — HiveGuard: A Network Security Monitoring Architecture for Zigbee Networks"
+  },
+  {
+   "id": "cmu-zigbee-smarthome-2020",
+   "name": "CRAWDAD cmu/zigbee-smarthome (Zigator)",
+   "domain": "iot",
+   "year": "2020",
+   "task": "Device identification, benign baseline",
+   "url": "https://ieee-dataport.org/open-access/crawdad-cmuzigbee-smarthome",
+   "paper": "Akestoridis, Harishankar, Weber & Tague, ACM WiSec 2020 — Zigator: Analyzing the Security of Zigbee-Enabled Smart Homes"
+  },
+  {
+   "id": "tuwien-ctc-2017",
+   "name": "TU Wien CTC Datasets",
+   "domain": "backbone",
+   "year": "2017",
+   "task": "Covert timing channel detection",
+   "url": "https://www.cn.tuwien.ac.at/data-analysis/ctc/",
+   "paper": "Iglesias, Bernhardt, Annessi & Zseby, CD-MAKE 2017 — Decision Tree Rule Induction for Detecting Covert Timing Channels in TCP/IP Traffic"
+  },
+  {
+   "id": "beihang-dns-covert-channel-2021",
+   "name": "DNS Covert Channel Dataset (Chen et al.)",
+   "domain": "web",
+   "year": "2021",
+   "task": "DNS covert channel and exfiltration detection",
+   "url": "https://github.com/chenshaojie-happy/DNS-covert-channel-detection-method-using-the-LSTM-model",
+   "paper": "Chen et al., Computers & Security 2021 — DNS covert channel detection method using the LSTM model"
+  },
+  {
+   "id": "sdn-mv-entropy-2026",
+   "name": "SDN-MV-Entropy",
+   "domain": "sdn",
+   "year": "2026",
+   "task": "DDoS detection in SDN",
+   "url": "https://data.mendeley.com/datasets/fkz6yc635m/2",
+   "paper": "Shohan, Mendeley Data 2026 — SDN-MV-Entropy: Multi-Vector Distributed DDoS Dataset with Sliding-Window Shannon Entropy Features"
+  },
+  {
+   "id": "ble-raw-capture-2026",
+   "name": "Bluetooth Low Energy (BLE) Dataset: Raw-Capture for Intrusion Analysis",
+   "domain": "wireless",
+   "year": "2026",
+   "task": "BLE advertisement spam and spoofing detection",
+   "url": "https://data.mendeley.com/datasets/ntmmcw6jj8/2",
+   "paper": "Rauf, Martinez & Mohsen, International Journal of Information Security 2026 — Quantifying the impact of stealthy attacks on IoT environments"
+  },
+  {
+   "id": "vehicular-context-aware-khan-2025",
+   "name": "Comprehensive Vehicular Communication Network Attack Dataset",
+   "domain": "v2x",
+   "year": "2025",
+   "task": "Misbehavior detection",
+   "url": "https://data.mendeley.com/datasets/x7tdmsf27x/2",
+   "paper": "Khan, Ta, Rafiq & Nnamoko, Applied Artificial Intelligence 2025 — Context-Aware Intrusion Detection in Vehicular Communication Networks: Enhanced Attack Modeling and Dataset"
+  },
+  {
+   "id": "bccc-aposemat-iot-bot-2024",
+   "name": "BCCC-Aposemat-IoT-BoT-2024",
+   "domain": "iot",
+   "year": "2024",
+   "task": "IoT botnet detection and profiling",
+   "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/bccc-aposemat-bot-iot-2024-developed-and-designed-for-large-language-models-llm/",
+   "paper": "Niktabe, Sharma & Habibi Lashkari, Journal of Supercomputing 2026 — Unveiling Intruders' Behaviors: Explainable AI-Based Profiling of Malicious Bot Activities in IoT Networks"
+  },
+  {
+   "id": "comnets-smart-home-ipv6-2025",
+   "name": "Smart Home Attack Topology (IPv6)",
+   "domain": "iot",
+   "year": "2025",
+   "task": "IPv6 DDoS detection",
+   "url": "https://zenodo.org/records/15233545",
+   "paper": "Stiawan & Hermansyah, Zenodo 2025 — Smart Home Attack Topology (IPv6)"
+  },
+  {
+   "id": "comnets-smart-home-ipv4-2025",
+   "name": "Smart Home Attack Topology (IPv4)",
+   "domain": "iot",
+   "year": "2025",
+   "task": "IoT attack detection",
+   "url": "https://zenodo.org/records/14807844",
+   "paper": "Stiawan & Afifah, Zenodo 2025 — Smart Home Attack Topology (IPv4)"
   }
  ]
 }

@@ -690,7 +690,7 @@
       "task": "Misbehavior detection",
       "domain": "Vehicular V2X",
       "data": [
-        "V2X message logs"
+        "V2X message logs (JSON, ZIP)"
       ],
       "family": "VeReMi",
       "category": "v2x",
@@ -716,11 +716,14 @@
         "timing",
         "other"
       ],
-      "notes": "Binary labels (attacker 0/1 per message); the attack type is given by the subset.",
+      "notes": "Binary labels (attacker 0/1 per message); the attack type is given by the subset. 15 scenarios, split 50/10/40 for training, validation and testing. Also deposited on Zenodo (dataset DOI 10.5281/zenodo.19665762). Licence CC BY 4.0.",
       "paper": {
         "cite": "Hermann, Remmers, Eisermann, Erb & Kargl, IEEE VNC 2026",
         "title": "VeReMi NextGen: A Dataset for Evaluating Misbehavior Detection Systems in VANETs",
-        "url": "https://oparu.uni-ulm.de/items/a1a874b1-c15a-4f8d-9fae-082368353aaf"
+        "doi": "10.18725/OPARU-60763"
+      },
+      "size": {
+        "gb": "36.2"
       }
     },
     {
@@ -1437,13 +1440,14 @@
       "derivation_tool": "HERA, Argus",
       "size": {
         "gb": "2.5",
-        "count": "369k flows"
+        "count": "2.8M flows"
       },
       "paper": {
         "cite": "Silva et al., Data in Brief 2025",
         "title": "GeNIS: A modular dataset for network intrusion detection and classification",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11986601/"
-      }
+        "doi": "10.1016/j.dib.2025.111487"
+      },
+      "notes": "37,681,001 packets and 2,806,168 flows in four aggregation windows (5, 10, 30 and 60 seconds) of the same traffic. Dataset DOI 10.5281/zenodo.14919237."
     },
     {
       "id": "cyber4ot",
@@ -1545,7 +1549,7 @@
       ],
       "classes": {
         "benign": true,
-        "attack": "14"
+        "attack": "12"
       },
       "attack_families": [
         "dos",
@@ -1554,10 +1558,14 @@
       ],
       "derivation_tool": "CICFlowMeter, custom (IEC 104 parser)",
       "paper": {
-        "cite": "Radoglou-Grammatikis et al., Zenodo 2022",
-        "title": "IEC 60870-5-104 Intrusion Detection Dataset",
-        "url": "https://zenodo.org/records/7108614"
-      }
+        "cite": "Radoglou-Grammatikis et al., IEEE Transactions on Industrial Informatics 2022",
+        "title": "Modeling, Detecting, and Mitigating Threats Against Industrial Healthcare Systems: A Combined Software Defined Networking and Reinforcement Learning Approach",
+        "doi": "10.1109/TII.2021.3093905"
+      },
+      "size": {
+        "gb": "1.1"
+      },
+      "notes": "Also distributed on IEEE DataPort (dataset DOI 10.21227/fj7s-f281). Licence CC BY 4.0."
     },
     {
       "id": "marsim",
@@ -5699,16 +5707,16 @@
     {
       "id": "biblio-us17",
       "name": "Biblio-US17",
-      "url": "https://fkie-cad.github.io/COMIDDS/content/all_datasets/",
+      "url": "https://doi.org/10.12795/11441/148254",
       "task": "Web request anomaly detection",
       "domain": "Web / Enterprise",
       "data": [
         "HTTP request-derived features"
       ],
       "paper": {
-        "cite": "Diaz-Verdejo et al., European Interdisciplinary Cybersecurity Conference 2024",
-        "doi": "10.1145/3655693.3661319",
-        "title": "Biblio-US17: A labeled real URL dataset for anomaly-based intrusion detection systems development"
+        "cite": "Díaz-Verdejo, Estepa, Estepa, Muñoz-Calle & Madinabeitia, Cybersecurity 2025",
+        "title": "Building a large, realistic and labeled HTTP URI dataset for anomaly-based intrusion detection systems: Biblio-US17",
+        "doi": "10.1186/s42400-024-00336-3"
       },
       "category": "web",
       "year": "2017",
@@ -5730,10 +5738,10 @@
         "web"
       ],
       "size": {
-        "gb": "6",
-        "count": "48M requests"
+        "gb": "1.14",
+        "count": "47.4M requests"
       },
-      "notes": "Attack vs normal from IDS alerts with 4 confidence levels.",
+      "notes": "Attack vs normal from IDS alerts with 4 confidence levels. 47,402,907 raw requests, 42,473,128 after cleaning, 327,906 of them attacks; 1.14 GB compressed. Published in the institutional repository of the Universidad de Sevilla (28 July 2023). Licence CC BY-NC-ND 4.0.",
       "evidence": "verified"
     },
     {
@@ -12088,19 +12096,18 @@
     {
       "id": "sr-bh-2020",
       "name": "SR-BH 2020",
-      "url": "",
+      "url": "https://doi.org/10.7910/DVN/OGOIXX",
       "task": "Web attack classification (CAPEC)",
       "domain": "DNS / web",
       "data": [
-        "HTTP requests",
-        "ModSecurity logs"
+        "HTTP requests with CAPEC labels (CSV)"
       ],
       "paper": {
         "cite": "Sureda Riera et al., Computers & Security 2022",
         "title": "A new multi-label dataset for Web attacks CAPEC classification using machine learning techniques",
         "doi": "10.1016/j.cose.2022.102788"
       },
-      "notes": "Multi-label CAPEC classes. Dataset on Harvard Dataverse (SR-BH 2020 multi-label dataset, CC0).",
+      "notes": "Multi-label CAPEC classes: 907,814 HTTP requests (525,195 normal and 382,619 anomalous) with 24 features and 13 labels, in data_capec_multilabel.csv. Version 1.2 (6 June 2022) on Harvard Dataverse; dataset DOI 10.7910/DVN/OGOIXX. Licence CC0 1.0.",
       "category": "web",
       "year": "2020",
       "artifact": {
@@ -12121,7 +12128,8 @@
       ],
       "derivation_tool": "ModSecurity",
       "size": {
-        "gb": "0.436"
+        "gb": "0.42",
+        "count": "907,814 requests"
       },
       "evidence": "verified"
     },
@@ -18217,10 +18225,10 @@
     {
       "evidence": "verified",
       "id": "ziza-dns-exfiltration",
-      "name": "DNS Exfiltration Dataset (Žiža et al.)",
+      "name": "DNS Exfiltration Dataset",
       "url": "https://data.mendeley.com/datasets/c4n7fckkz3/3",
       "task": "DNS exfiltration detection",
-      "domain": "DNS",
+      "domain": "DNS and web",
       "data": [
         "CSV features"
       ],
@@ -18229,7 +18237,7 @@
         "title": "DNS exfiltration detection in the presence of adversarial attacks and modified exfiltrator behaviour",
         "doi": "10.1007/s10207-023-00723-w"
       },
-      "notes": "University of Belgrade. More than 50 million DNS requests recorded on a DNS server of an ISP, with IP addresses anonymised, together with exfiltration and tunnelling performed with DNSExfiltrator and Iodine; single-request and aggregate features give about 35 million records. A second file holds only exfiltrations by a modified DNSExfiltrator with randomised timing and lower entropy (adversarial variant). Version 3. Licence CC BY 4.0.",
+      "notes": "University of Belgrade, School of Electrical Engineering. More than 50 million DNS requests recorded on a DNS server of an ISP, with IP addresses anonymised by a one-to-one mapping, together with exfiltration and tunnelling performed with DNSExfiltrator and Iodine; single-request (textual) features and aggregate features, over the requests of a client to a top-level domain, give about 35 million records. Files: dataset.csv; dataset_modified.csv, which holds only exfiltrations by a modified DNSExfiltrator with randomised timing and lower entropy (adversarial variant); dataset_description.txt; english_words.txt. Version 3 (11 July 2023); dataset DOI 10.17632/c4n7fckkz3.3. Licence CC BY 4.0.",
       "category": "web",
       "year": "2023",
       "representation": "Derived only",
@@ -18672,6 +18680,1030 @@
       ],
       "notify": true,
       "new_since": "2026-11-28"
+    },
+    {
+      "evidence": "verified",
+      "id": "cow160x4-2026",
+      "name": "COW160x4",
+      "url": "https://zenodo.org/records/21260400",
+      "task": "Honeypot attack analysis",
+      "domain": "Honeypot / SSH",
+      "data": [
+        "Honeypot events and sessions (JSON, JSONL)",
+        "File metadata (CSV)"
+      ],
+      "paper": {
+        "cite": "Mikuláš, Krajčík, Helebrandt & Kotuliak, Scientific Data 2026",
+        "title": "Deployment of 160 Cowrie SSH honeypot instances across four distinct configurations",
+        "doi": "10.1038/s41597-026-08668-0"
+      },
+      "notes": "Slovak University of Technology in Bratislava. 160 Cowrie SSH honeypots in 14 countries, in four configurations (default, enhanced and two with persistence), recorded for 50 days in 2025: more than 211 million events and 38 million sessions from over 214,000 source addresses, together with 1,770 files uploaded by the attackers (password-protected archives, potentially malicious). The schemas and ingestion code (ELK, ClickHouse) are on GitHub. 28.7 GB; dataset DOI 10.5281/zenodo.21260400. Licence CC BY 4.0.",
+      "category": "backbone",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "bruteforce",
+        "botnet-c2",
+        "malware"
+      ],
+      "derivation_tool": "Cowrie",
+      "size": {
+        "gb": "28.7",
+        "count": "211M events"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "cyberlab-honeynet-2020",
+      "name": "CyberLab Honeynet Dataset",
+      "url": "https://zenodo.org/records/3687527",
+      "task": "Honeypot attack analysis",
+      "domain": "Honeypot / SSH, Telnet",
+      "data": [
+        "Honeypot event logs (JSON, 293 daily files)"
+      ],
+      "paper": {
+        "cite": "Sedlar, Kren, Štefanič Južnič & Volk, Zenodo 2020",
+        "title": "CyberLab honeynet dataset",
+        "doi": "10.5281/zenodo.3687527"
+      },
+      "notes": "University of Ljubljana, Faculty of Electrical Engineering. Cowrie honeypots on about 50 nodes in universities and companies in the EU and the USA, from 13 May 2019 to 29 February 2020: low-interaction (Cowrie 1.6.0) until 8 November 2019, then high-interaction (Cowrie 2.0.2). Source addresses are pseudonymised. About 18 million events; 10 GB. Licence CC BY 4.0.",
+      "category": "backbone",
+      "year": "2020",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "bruteforce"
+      ],
+      "derivation_tool": "Cowrie",
+      "size": {
+        "gb": "10",
+        "count": "18M events"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "murhcad-cloud-honeynet-2025",
+      "name": "MURHCAD (Multi-Regional Cloud Honeynet Dataset)",
+      "url": "https://zenodo.org/records/15716735",
+      "task": "Honeypot attack analysis",
+      "domain": "Honeypot / Cloud (T-Pot)",
+      "data": [
+        "Structured honeypot events (ZIP)"
+      ],
+      "paper": {
+        "cite": "Feito-Casares, Gómez-Talal & Rojo-Álvarez, IEEE Data Descriptions 2026",
+        "title": "Descriptor: Multiregional Cloud Honeynet Dataset (MURHCAD)",
+        "doi": "10.1109/IEEEDATA.2026.3687845"
+      },
+      "notes": "Universidad Rey Juan Carlos. Cowrie, Dionaea and SentryPeer honeypots (T-Pot) on four Azure virtual machines in different regions, recorded for 72 hours from 9 to 11 June 2025: 132,425 events with timestamp, source and destination addresses, autonomous system, geolocation, ports and honeypot. 65 MB; dataset DOI 10.5281/zenodo.15716735. Licence MIT.",
+      "category": "backbone",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "scanning",
+        "bruteforce",
+        "exploitation",
+        "dos"
+      ],
+      "derivation_tool": "T-Pot",
+      "size": {
+        "gb": "0.06",
+        "count": "132,425 events"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "wamm-web-attack-2026",
+      "name": "WAMM DS-Augmented-v2",
+      "url": "https://github.com/CyShield-Security-R-D/WAMM-Dataset-Repository",
+      "task": "Web attack classification",
+      "domain": "Web / HTTP (WAF)",
+      "data": [
+        "HTTP requests with labels (SQLite, xz)"
+      ],
+      "paper": {
+        "cite": "Osama et al., IEEE Access 2026",
+        "title": "Enhanced Web Payload Classification Using WAMM: An AI-Based Framework for Dataset Refinement and Model Evaluation",
+        "doi": "10.1109/ACCESS.2026.3685450"
+      },
+      "notes": "Cyshield. Derived from SR-BH 2020: benign requests deduplicated (MinHash and LSH) and labels revised with regular expressions, the Qwen3-8B model and experts; version 1 adds attacks generated with Burp Suite Professional and 17,461 passively collected benign requests. Version 2 holds 704,665 requests, 493,515 of them benign, and eight attack classes: SQL injection (146,085), path traversal (36,115), OS command injection (17,720), cross-site scripting (2,895), command injection (2,645), SSRF (2,595), SSTI (1,895) and code injection (1,200). The earlier DS-Base and version 1 are previous states of the same dataset. Licence CC BY 4.0.",
+      "category": "web",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "8"
+      },
+      "attack_families": [
+        "web",
+        "injection"
+      ],
+      "parents": [
+        "sr-bh-2020"
+      ],
+      "size": {
+        "gb": "0.01",
+        "count": "704,665 requests"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "ufu-do53-exf-2026",
+      "name": "UFU-Do53-EXF",
+      "url": "https://github.com/CborgesUFU/DNS-360-Dataset",
+      "task": "DNS exfiltration detection",
+      "domain": "DNS (port 53)",
+      "data": [
+        "PCAP, PCAPNG",
+        "CSV flow features (29)"
+      ],
+      "paper": {
+        "cite": "Borges & Miani, SBSeg 2026",
+        "title": "UFU-Do53-EXF e UFU-DoH-EXF: conjuntos de dados para detecção de exfiltração via DNS",
+        "doi": "10.5753/sbseg.2026.26992"
+      },
+      "notes": "Universidade Federal de Uberlândia. Laboratory on AWS (Ubuntu victim, Kali attacker, FortiGate firewall, DNS resolver) with exfiltration over plain DNS performed with dnscat2: 5,351,064 flows, 538,945 of them exfiltration (10.07%), with 29 features; the label is given by the capture. Distinct from the UFU DNS Data Exfiltration Dataset (Mendeley), already in the catalogue. Also described in arXiv 2611.36105.",
+      "category": "web",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "exfiltration"
+      ],
+      "derivation_tool": "Custom Python scripts (dpkt)",
+      "size": {
+        "count": "5.35M flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "ufu-doh-exf-2026",
+      "name": "UFU-DoH-EXF",
+      "url": "https://github.com/CborgesUFU/DNS-360-Dataset",
+      "task": "DNS exfiltration detection",
+      "domain": "DNS over HTTPS (TCP 443)",
+      "data": [
+        "PCAP, PCAPNG",
+        "CSV flow features (28)"
+      ],
+      "paper": {
+        "cite": "Borges & Miani, SBSeg 2026",
+        "title": "UFU-Do53-EXF e UFU-DoH-EXF: conjuntos de dados para detecção de exfiltração via DNS",
+        "doi": "10.5753/sbseg.2026.26992"
+      },
+      "notes": "Universidade Federal de Uberlândia. Same laboratory as UFU-Do53-EXF, with exfiltration over DNS over HTTPS performed by a custom client: 1,048,575 flows, 32,137 of them exfiltration (3.06%), with 28 features; 1,022,257 samples after deduplication (the same release). Also described in arXiv 2611.36105.",
+      "category": "web",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "exfiltration"
+      ],
+      "derivation_tool": "Custom Python scripts (dpkt)",
+      "size": {
+        "count": "1.05M flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "graphtunnel-dns-2024",
+      "name": "GraphTunnel DNS Tunnel Datasets",
+      "url": "https://github.com/ggyggy666/DNS-Tunnel-Datasets",
+      "task": "DNS tunnel detection",
+      "domain": "DNS",
+      "data": [
+        "PCAP"
+      ],
+      "paper": {
+        "cite": "Gao et al., IEEE TIFS 2024",
+        "title": "GraphTunnel: Robust DNS Tunnel Detection Based on DNS Recursive Resolution Graph",
+        "doi": "10.1109/TIFS.2024.3443596"
+      },
+      "notes": "University of Electronic Science and Technology of China and NSFOCUS. 3,614,561 DNS records: 2,012,494 benign (queries to the top one million Cloudflare domains), 962,859 tunnel and 639,208 wildcard (top 1,000 Cloudflare domains). Training tunnels from dnscat2, dnspot, iodine, DNS-shell and tuns; robustness test sets with unseen tunnels (tcp-over-dns, Cobalt Strike, dns2tcp, OzymanDNS) and a cross-endpoint set (AndIodine on Android). No licence is stated; the authors ask to cite their paper.",
+      "category": "web",
+      "year": "2024",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "exfiltration"
+      ],
+      "size": {
+        "count": "3.6M records"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "gooseidrs-2026",
+      "name": "GOOSEIDRS Dataset",
+      "url": "https://zenodo.org/records/19969460",
+      "task": "GOOSE masquerade detection",
+      "domain": "ICS / Digital substation (IEC 61850 GOOSE)",
+      "data": [
+        "GOOSE message records (CSV)"
+      ],
+      "paper": {
+        "cite": "da Conceição Alberto et al., ACM Sustainability Week 2026",
+        "title": "GOOSEIDRS: Intrusion Detection and Automated Response for IEC61850 GOOSE Masquerade Attacks",
+        "doi": "10.1145/3765611.3815139"
+      },
+      "notes": "Université Gaston Berger and Karlsruhe Institute of Technology. GOOSE messages from a hardware-in-the-loop testbed, with masquerade attacks: 1,007,460 records with label, message data, sqNum, stNum and timestamps. The records are augmented, and the share of recorded and augmented records is not stated; no packet captures are distributed. Related software: 10.5281/zenodo.20040820. 88 MB; dataset DOI 10.5281/zenodo.19969460. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "spoofing"
+      ],
+      "size": {
+        "gb": "0.09",
+        "count": "1M records"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "bccc-mal-netmemlog-2026",
+      "name": "BCCC-Mal-NetMemLog-2026",
+      "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-malware-analysis-dataset-using-network-traffic-memory-and-logs-bccc-mal-netmemlog-2026/",
+      "task": "Multi-source malware detection",
+      "domain": "Malware / Windows (network, memory, logs)",
+      "data": [
+        "PCAP",
+        "Network, memory and log features (CSV)"
+      ],
+      "paper": {
+        "cite": "Behaviour-Centric Cybersecurity Center (BCCC), York University, 2026",
+        "title": "Multi-Source Malware Analysis Dataset Using Network Traffic, Memory and Logs (BCCC-Mal-NetMemLog-2026)",
+        "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/multi-source-malware-analysis-dataset-using-network-traffic-memory-and-logs-bccc-mal-netmemlog-2026/"
+      },
+      "notes": "BCCC, York University. 2,000 malware samples from VirusTotal and 250 benign programs executed in Windows 11 virtual machines (QEMU on Fedora 40), with network traffic, memory snapshots every 30 seconds and Application, Security, System and Sysmon logs: 2,014 valid executions in eight classes (backdoor, exploit, hacktool, hoax, rootkit, trojan, virus, worm). The records of the three views are not aligned. Paper accepted at ICISSP 2027.",
+      "category": "malware",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "8"
+      },
+      "attack_families": [
+        "malware",
+        "exploitation"
+      ],
+      "derivation_tool": "NetFlowLyzer",
+      "size": {
+        "count": "2,014 executions"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "fbsdetector-fbsad-msad",
+      "name": "FBSDetector Datasets (FBSAD, MSAD)",
+      "url": "https://zenodo.org/records/15337578",
+      "task": "False base station and multi-step attack detection",
+      "domain": "LTE control plane (NAS, RRC)",
+      "data": [
+        "NAS and RRC features (CSV)",
+        "NAS packet captures (PCAP)"
+      ],
+      "paper": {
+        "cite": "Mubasshir, Karim & Bertino, USENIX Security 2025",
+        "title": "Gotta Detect 'Em All: Fake Base Station and Multi-Step Attack Detection in Cellular Networks",
+        "doi": "10.48550/arXiv.2401.04958"
+      },
+      "notes": "Purdue University. Two datasets from the POWDER testbed: FBSAD, with false base station attacks, and MSAD, with 21 multi-step attacks (IMSI and IMEI catching, null encryption, attach, TAU and service reject, authentication bypass, paging and measurement report attacks), as NAS and RRC features (fbs_nas, fbs_rrc, msa_nas, msa_rrc and reshaped views of the same data). The ten NAS packet captures, one per false base station attack, are those published by PHOENIX (NDSS 2021) and are redistributed here. Distributed in a software record (version 4, 4 May 2025; 26.7 MB); dataset DOI 10.5281/zenodo.15337578. Licence CC BY 4.0.",
+      "category": "5g",
+      "year": "2025",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "binary",
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "spoofing",
+        "dos",
+        "downgrade",
+        "other"
+      ],
+      "size": {
+        "gb": "0.03"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "aids-smart-lighting-2024",
+      "name": "A-IDS Smart Lighting Dataset",
+      "url": "https://gitlab.com/neus_cslab/a-ids-smart-lighting-supplemental-material",
+      "task": "Anomaly-based intrusion detection, benign baseline",
+      "domain": "IoT / Smart lighting (HTTP, CoAP)",
+      "data": [
+        "IPFIX flows (CSV)",
+        "Electrical telemetry (CSV)"
+      ],
+      "paper": {
+        "cite": "Lara et al., Internet of Things 2024",
+        "title": "Anomaly-based Intrusion Detection System for smart lighting",
+        "doi": "10.1016/j.iot.2024.101427"
+      },
+      "notes": "Universidad de Sevilla and Universidad de Granada (NEUS CSLab). Traffic of a commercial smart lighting installation in operation, with 70 control units, recorded from 30 June to 19 July 2021: 153,014 IPFIX flows with six features (HTTP access to the web server, CoAP telemetry to the control server and other traffic), and electrical telemetry of each device (71 CSV files, 25 variables each, 549,682 records). Benign traffic only, without labels or packet captures; the attacks of the paper are not distributed. No licence is stated.",
+      "category": "iot",
+      "year": "2024",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "0"
+      },
+      "attack_families": [],
+      "derivation_tool": "IPFIX",
+      "size": {
+        "count": "153,014 flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "isot-ransomware-detection",
+      "name": "ISOT Ransomware Detection Dataset",
+      "url": "https://onlineacademiccommunity.uvic.ca/isot/2022/11/27/botnet-and-ransomware-detection-datasets/",
+      "task": "Ransomware detection",
+      "domain": "Malware / Windows sandbox",
+      "data": [
+        "PCAP (one per sample)",
+        "Cuckoo reports (JSON, BSON)",
+        "Memory dumps"
+      ],
+      "paper": {
+        "cite": "Modi et al., Foundations and Practice of Security 2019",
+        "title": "Detecting Ransomware in Encrypted Web Traffic",
+        "doi": "10.1007/978-3-030-45371-8_22"
+      },
+      "notes": "ISOT Research Group, University of Victoria. 772 executions (669 ransomware samples, such as Spora and Locky, and 103 benign programs) in Cuckoo Sandbox on Ubuntu 14.04 with Windows 7 64-bit guests connected to the Internet, so that command-and-control servers and kill switches could be reached. For each sample: packet capture, memory dump (not always), dropped files, logs and the Cuckoo report with connections, processes, system calls, file and registry activity; the family is given by the folder. Samples from VirusTotal and antimalware companies. Access requires a usage agreement signed by a supervisor; the data are downloaded via SFTP. 428 GB. Distinct from the ISOT HTTP Botnet Dataset published on the same page.",
+      "category": "malware",
+      "year": "2019",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "real",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "malware"
+      ],
+      "derivation_tool": "Cuckoo Sandbox",
+      "size": {
+        "gb": "428",
+        "count": "772 executions"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "bccc-mal-netmem-2025",
+      "name": "BCCC-Mal-NetMem-2025",
+      "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/large-scale-multisources-malware-analysis-dataset-using-network-traffic-and-memory-bccc-mal-netmem-2025/",
+      "task": "Malware behavior profiling",
+      "domain": "Malware / Windows (network, memory)",
+      "data": [
+        "Network and memory features"
+      ],
+      "paper": {
+        "cite": "Habibi Lashkari et al., Journal of Supercomputing 2025",
+        "title": "Unveiling evasive malware behavior: toward generating a multi-sources benchmark dataset and evasive malware behavior profiling using network traffic and memory analysis",
+        "doi": "10.1007/s11227-025-07267-x"
+      },
+      "notes": "BCCC, York University. Malware in 15 categories (such as ransomware, trojan downloader, coin miner, remote access trojan, spyware, backdoor and worm) executed in an isolated Windows environment with network and memory monitoring; more than 7.7 million records organised by session. Distinct from BCCC-Mal-NetMemLog-2026.",
+      "category": "malware",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": "15"
+      },
+      "attack_families": [
+        "malware",
+        "botnet-c2"
+      ],
+      "size": {
+        "count": "7.7M records"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "5g-nsd-nitk-2026",
+      "name": "5G-NSD",
+      "url": "https://huggingface.co/datasets/CSRL-NITK/5G-NSD",
+      "task": "5G network slice threat detection",
+      "domain": "5G / Standalone network slices (eMBB, URLLC, mMTC)",
+      "data": [
+        "CICFlowMeter flows (CSV)"
+      ],
+      "paper": {
+        "cite": "Pal, Adarsh, Singh & Lal, Hugging Face 2026",
+        "title": "5G-NSD",
+        "url": "https://huggingface.co/datasets/CSRL-NITK/5G-NSD"
+      },
+      "notes": "NIT Karnataka (Cyber Security Research Lab), with funding from C3iHub (IIT Kanpur) and the NITK 5G Lab. Containerised 5G Standalone testbed (Free5GC, UERANSIM) with eMBB, URLLC and mMTC slices: 1,369,879 flows with 83 features, labelled in 12 classes and 54 subclasses (DoS and DDoS, TCP exhaustion, reconnaissance and fingerprinting, botnet, slow-rate, ReDoS, SQL, NoSQL, LDAP and command injection, web attacks, man-in-the-middle and spoofing, core VNF and SBA exploitation, signalling storm); 68,426 benign flows. Packet captures are not distributed. 1.82 GB. Licence CC BY 4.0.",
+      "category": "5g",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "11"
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "botnet-c2",
+        "injection",
+        "web",
+        "spoofing",
+        "exploitation",
+        "other"
+      ],
+      "derivation_tool": "CICFlowMeter",
+      "size": {
+        "gb": "1.82",
+        "count": "1.37M flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "cmu-zigbee-eda-2021",
+      "name": "CRAWDAD cmu/zigbee-eda (HiveGuard)",
+      "url": "https://ieee-dataport.org/open-access/crawdad-cmuzigbee-eda",
+      "task": "Energy depletion attack detection",
+      "domain": "IoT / Zigbee (IEEE 802.15.4)",
+      "data": [
+        "Zigbee packet captures (PCAP)",
+        "Setup and key files (TXT)"
+      ],
+      "paper": {
+        "cite": "Akestoridis & Tague, IEEE CNS 2021",
+        "title": "HiveGuard: A Network Security Monitoring Architecture for Zigbee Networks",
+        "doi": "10.1109/CNS53000.2021.9705043"
+      },
+      "notes": "Carnegie Mellon University. Energy depletion attacks, launched from an ATUSB with modified firmware, against four commercial devices connected to a SmartThings hub (legacy motion and multipurpose sensors, Zigbee 3.0 button and multipurpose sensor) with new CR2450 batteries, captured by two wireless intrusion detection sensors (Raspberry Pi 3B+ with ATUSB in monitor mode) from 29 April to 2 May 2021. Labels per experiment. Requires a free IEEE account. 28 MB; dataset DOI 10.15783/t8mt-a674. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2021",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "access": "registration",
+      "acquisition": "real",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": "1"
+      },
+      "attack_families": [
+        "dos"
+      ],
+      "derivation_tool": "Zigator, HiveGuard",
+      "size": {
+        "gb": "0.03"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "cmu-zigbee-smarthome-2020",
+      "name": "CRAWDAD cmu/zigbee-smarthome (Zigator)",
+      "url": "https://ieee-dataport.org/open-access/crawdad-cmuzigbee-smarthome",
+      "task": "Device identification, benign baseline",
+      "domain": "IoT / Smart home (Zigbee, IEEE 802.15.4)",
+      "data": [
+        "Zigbee packet captures (PCAP)",
+        "Setup and key files (TXT)"
+      ],
+      "paper": {
+        "cite": "Akestoridis, Harishankar, Weber & Tague, ACM WiSec 2020",
+        "title": "Zigator: Analyzing the Security of Zigbee-Enabled Smart Homes",
+        "doi": "10.1145/3395351.3399363"
+      },
+      "notes": "Carnegie Mellon University. Zigbee traffic of ten commercial smart home devices captured with a USRP N210 in eight configurations (second- and third-generation SmartThings hubs; devices in the same room, in different rooms or behind a Zigbee router), recorded from February 2020: 571,509 valid packets over about 34.6 hours. Benign traffic only, without attacks. Requires a free IEEE account. 19 MB; dataset DOI 10.15783/c7-nvc6-4q28. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2020",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "access": "registration",
+      "acquisition": "real",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "0"
+      },
+      "attack_families": [],
+      "size": {
+        "gb": "0.02",
+        "count": "571,509 packets"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "tuwien-ctc-2017",
+      "name": "TU Wien CTC Datasets",
+      "aliases": [
+        "ARES/CUING-2017",
+        "CD-MAKE-2017",
+        "Feat_analysis-2017"
+      ],
+      "url": "https://www.cn.tuwien.ac.at/data-analysis/ctc/",
+      "task": "Covert timing channel detection",
+      "domain": "Backbone / TCP/IP flows",
+      "data": [
+        "Flow vectors with inter-arrival times (DAT, tar.gz)"
+      ],
+      "paper": {
+        "cite": "Iglesias, Bernhardt, Annessi & Zseby, CD-MAKE 2017",
+        "title": "Decision Tree Rule Induction for Detecting Covert Timing Channels in TCP/IP Traffic",
+        "doi": "10.1007/978-3-319-66808-6_8"
+      },
+      "notes": "TU Wien. Overt flows from real MAWI captures and covert flows generated in a synthetic testbed with published covert timing channel techniques, in three archives: outlier detection (ARES/CUING 2017, June 2017, seven techniques, flows of at least two packets), classification (CD-MAKE 2017, June 2017, eight techniques, at least two packets) and feature analysis (November 2017, ten techniques, at least ten packets, with five additional randomness and regularity features); also used in a 2018 article in the Journal of Cyber Security and Mobility. No licence is stated; the authors ask to cite their papers.",
+      "category": "backbone",
+      "year": "2017",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "10"
+      },
+      "attack_families": [
+        "exfiltration"
+      ],
+      "parents": [
+        "mawi-samplepoint-f"
+      ],
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "beihang-dns-covert-channel-2021",
+      "name": "DNS Covert Channel Dataset (Chen et al.)",
+      "url": "https://github.com/chenshaojie-happy/DNS-covert-channel-detection-method-using-the-LSTM-model",
+      "task": "DNS covert channel and exfiltration detection",
+      "domain": "DNS",
+      "data": [
+        "PCAP"
+      ],
+      "paper": {
+        "cite": "Chen et al., Computers & Security 2021",
+        "title": "DNS covert channel detection method using the LSTM model",
+        "doi": "10.1016/j.cose.2020.102095"
+      },
+      "notes": "Beihang University (State Key Laboratory of Software Development Environment). Attack traffic only: file transfers over DNS in an isolated network with eight tools (iodine, dnscat2, dns2tcp, OzymanDNS, dnshell 1.7, Cobalt Strike, DET, DNSExfiltrator), with upstream and downstream traffic recorded separately; the benign traffic of real users is not published for privacy reasons. A few non-DNS packets may be present. No licence is stated; the authors ask to cite their paper.",
+      "category": "web",
+      "year": "2021",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": false,
+        "attack": "8"
+      },
+      "attack_families": [
+        "exfiltration",
+        "botnet-c2"
+      ],
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "sdn-mv-entropy-2026",
+      "name": "SDN-MV-Entropy",
+      "url": "https://data.mendeley.com/datasets/fkz6yc635m/2",
+      "task": "DDoS detection in SDN",
+      "domain": "SDN (Mininet, Ryu, OpenFlow 1.3)",
+      "data": [
+        "PCAP",
+        "CICFlowMeter flows with entropy features (CSV)"
+      ],
+      "paper": {
+        "cite": "Shohan, Mendeley Data 2026",
+        "title": "SDN-MV-Entropy: Multi-Vector Distributed DDoS Dataset with Sliding-Window Shannon Entropy Features",
+        "doi": "10.17632/fkz6yc635m.2"
+      },
+      "notes": "Daffodil International University. Mininet tree topology of four switches in three zones with a Ryu controller, HTTP servers, a UDP sink, ICMP and background clients, and three attackers with spoofed addresses (SYN, UDP and ICMP floods and low-rate pulsing SYN). Two independent sessions with different rates give a cross-session test set for distribution shift: 68,774 flows (42,933 for training, 25,841 for testing) with 90 columns (84 CICFlowMeter features, protocol, four Shannon entropies over windows of 50 flows, binary and multiclass labels assigned by address). The code is on GitHub (MSR-Shohan/Multi-Vector-Distributed-DDoS-Dataset). Version 2 (1 December 2026); 313 MB. Licence CC BY 4.0.",
+      "category": "sdn",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary",
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "4"
+      },
+      "attack_families": [
+        "dos",
+        "spoofing"
+      ],
+      "derivation_tool": "CICFlowMeter",
+      "size": {
+        "gb": "0.31",
+        "count": "68,774 flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "ble-raw-capture-2026",
+      "name": "Bluetooth Low Energy (BLE) Dataset: Raw-Capture for Intrusion Analysis",
+      "url": "https://data.mendeley.com/datasets/ntmmcw6jj8/2",
+      "task": "BLE advertisement spam and spoofing detection",
+      "domain": "Wireless / Bluetooth Low Energy (advertising)",
+      "data": [
+        "BLE packet captures (PCAP, PCAPNG)"
+      ],
+      "paper": {
+        "cite": "Rauf, Martinez & Mohsen, International Journal of Information Security 2026",
+        "title": "Quantifying the impact of stealthy attacks on IoT environments",
+        "doi": "10.1007/s10207-026-01348-5"
+      },
+      "notes": "Mercy University and University of Groningen. Controlled testbed with real ambient devices (smartphone, laptop, tablet, thermometer, speaker, AirTag), a Flipper Zero sending BLE advertisement spam at intervals of 20 to 200 ms and an nRF52840 sniffer with Wireshark: 5,747,012 packets in seven sessions. Long captures of about 24 hours (two attacks with random MAC addresses, 1,488,501 and 1,769,635 packets, and a 12-hour baseline of 977,187) and one-hour captures with fixed MAC addresses (baseline 210,107; spam at 20 ms 661,873; two sessions at 100 ms, 333,919 and 305,790). Labels per session. Also described in arXiv 2606.21016. 478 MB; dataset DOI 10.17632/ntmmcw6jj8.2. Licence CC BY 4.0.",
+      "category": "wireless",
+      "year": "2026",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "acquisition": "real",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "dos",
+        "spoofing"
+      ],
+      "size": {
+        "gb": "0.48",
+        "count": "5.7M packets"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "vehicular-context-aware-khan-2025",
+      "name": "Comprehensive Vehicular Communication Network Attack Dataset",
+      "url": "https://data.mendeley.com/datasets/x7tdmsf27x/2",
+      "task": "Misbehavior detection",
+      "domain": "Vehicular V2X (VANET)",
+      "data": [
+        "V2X features (CSV, one file per attack)"
+      ],
+      "paper": {
+        "cite": "Khan, Ta, Rafiq & Nnamoko, Applied Artificial Intelligence 2025",
+        "title": "Context-Aware Intrusion Detection in Vehicular Communication Networks: Enhanced Attack Modeling and Dataset",
+        "doi": "10.1080/08839514.2025.2538453"
+      },
+      "notes": "Edge Hill University. Simulated vehicular communications with realistic mobility patterns (the simulator is not stated), in three separate files, one per attack: position spoofing (45,975 legitimate and 589 malicious instances), Sybil (14,829 and 1,753) and wormhole (52,237 and 5,219), with mobility, position and distance, timing and communication features. Version 2; 18.5 MB; dataset DOI 10.17632/x7tdmsf27x.2. Licence CC BY 4.0.",
+      "category": "v2x",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "3"
+      },
+      "attack_families": [
+        "falsification",
+        "sybil",
+        "other"
+      ],
+      "size": {
+        "gb": "0.02",
+        "count": "120,602 instances"
+      },
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "bccc-aposemat-iot-bot-2024",
+      "name": "BCCC-Aposemat-IoT-BoT-2024",
+      "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/bccc-aposemat-bot-iot-2024-developed-and-designed-for-large-language-models-llm/",
+      "task": "IoT botnet detection and profiling",
+      "domain": "IoT",
+      "data": [
+        "Bidirectional flows"
+      ],
+      "paper": {
+        "cite": "Niktabe, Sharma & Habibi Lashkari, Journal of Supercomputing 2026",
+        "title": "Unveiling Intruders' Behaviors: Explainable AI-Based Profiling of Malicious Bot Activities in IoT Networks",
+        "url": "https://www.yorku.ca/research/bccc/ucs-technical/cybersecurity-datasets-cds/bccc-aposemat-bot-iot-2024-developed-and-designed-for-large-language-models-llm/"
+      },
+      "notes": "BCCC, York University. Derived from Aposemat IoT-23: the labelled packet captures converted to flows with NTLFlowLyzer and aligned with the Zeek logs by address and port, without the samples labelled suspicious, then normalised, sampled and undersampled by clusters (CBUS); 315 features. Botnet families such as Mirai, Gafgyt, IRCBot, Kenjiro, Torii and Okiru.",
+      "category": "iot",
+      "year": "2024",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "real",
+      "labeling": [
+        "binary",
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "botnet-c2",
+        "malware"
+      ],
+      "derivation_tool": "NTLFlowLyzer",
+      "parents": [
+        "iot-23"
+      ],
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "comnets-smart-home-ipv6-2025",
+      "name": "Smart Home Attack Topology (IPv6)",
+      "url": "https://zenodo.org/records/15233545",
+      "task": "IPv6 DDoS detection",
+      "domain": "IoT / Smart home (IPv6)",
+      "data": [
+        "PCAP, PCAPNG (5-minute captures)"
+      ],
+      "paper": {
+        "cite": "Stiawan & Hermansyah, Zenodo 2025",
+        "title": "Smart Home Attack Topology (IPv6)",
+        "doi": "10.5281/zenodo.15233545"
+      },
+      "notes": "COMNETS, Universitas Sriwijaya. Smart home traffic in normal, attack and mixed scenarios, with IPv6 attacks performed with THC-IPv6 (router advertisement flooding, ICMPv6 Packet Too Big, ICMPv6 echo flooding), recorded from 19 to 23 September 2024. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2025",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "access": "request",
+      "acquisition": "real",
+      "labeling": [
+        "weak"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": "3"
+      },
+      "attack_families": [
+        "dos"
+      ],
+      "notify": true,
+      "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "comnets-smart-home-ipv4-2025",
+      "name": "Smart Home Attack Topology (IPv4)",
+      "url": "https://zenodo.org/records/14807844",
+      "task": "IoT attack detection",
+      "domain": "IoT / Smart home (IPv4)",
+      "data": [
+        "PCAP",
+        "CSV (T-Shark)"
+      ],
+      "paper": {
+        "cite": "Stiawan & Afifah, Zenodo 2025",
+        "title": "Smart Home Attack Topology (IPv4)",
+        "doi": "10.5281/zenodo.14807844"
+      },
+      "notes": "COMNETS, Universitas Sriwijaya. Smart home traffic with DoS, DDoS and man-in-the-middle attacks, recorded on 3 April 2024 and processed with CapLoader, NetworkMiner, Dynamite Lab, Snort and T-Shark. The labels are not documented. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2025",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "real",
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "dos",
+        "spoofing"
+      ],
+      "derivation_tool": "T-Shark",
+      "notify": true,
+      "new_since": "2026-12-04"
     }
   ],
   "model_intro": "Each dataset of the Observatory is described by the same entity model as the paper: the dataset at the centre, linked to ten entities. The five above it describe where the dataset comes from (dashed lines are optional associations: not every dataset has a family, a paper or a derivation tool); the five below describe what it contains and how to get it. Every value is also a filter of the catalogue: select one to see the datasets that have it.",
