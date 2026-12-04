@@ -2765,6 +2765,325 @@
      "name": "WEB-IDS23"
     }
    ]
+  },
+  {
+   "date": "2026-12-04",
+   "commit": "0759c00",
+   "source": "repository",
+   "message": "Observatory 1.3: 24 new records and 6 updated (verified list of 4 Dec 2026)",
+   "changes": [
+    {
+     "kind": "added",
+     "id": "5g-nsd-nitk-2026",
+     "name": "5G-NSD"
+    },
+    {
+     "kind": "added",
+     "id": "aids-smart-lighting-2024",
+     "name": "A-IDS Smart Lighting Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "bccc-aposemat-iot-bot-2024",
+     "name": "BCCC-Aposemat-IoT-BoT-2024"
+    },
+    {
+     "kind": "added",
+     "id": "bccc-mal-netmem-2025",
+     "name": "BCCC-Mal-NetMem-2025"
+    },
+    {
+     "kind": "added",
+     "id": "bccc-mal-netmemlog-2026",
+     "name": "BCCC-Mal-NetMemLog-2026"
+    },
+    {
+     "kind": "added",
+     "id": "ble-raw-capture-2026",
+     "name": "Bluetooth Low Energy (BLE) Dataset: Raw-Capture for Intrusion Analysis"
+    },
+    {
+     "kind": "added",
+     "id": "vehicular-context-aware-khan-2025",
+     "name": "Comprehensive Vehicular Communication Network Attack Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "cow160x4-2026",
+     "name": "COW160x4"
+    },
+    {
+     "kind": "added",
+     "id": "cmu-zigbee-eda-2021",
+     "name": "CRAWDAD cmu/zigbee-eda (HiveGuard)"
+    },
+    {
+     "kind": "added",
+     "id": "cmu-zigbee-smarthome-2020",
+     "name": "CRAWDAD cmu/zigbee-smarthome (Zigator)"
+    },
+    {
+     "kind": "added",
+     "id": "cyberlab-honeynet-2020",
+     "name": "CyberLab Honeynet Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "beihang-dns-covert-channel-2021",
+     "name": "DNS Covert Channel Dataset (Chen et al.)"
+    },
+    {
+     "kind": "added",
+     "id": "fbsdetector-fbsad-msad",
+     "name": "FBSDetector Datasets (FBSAD, MSAD)"
+    },
+    {
+     "kind": "added",
+     "id": "gooseidrs-2026",
+     "name": "GOOSEIDRS Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "graphtunnel-dns-2024",
+     "name": "GraphTunnel DNS Tunnel Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "isot-ransomware-detection",
+     "name": "ISOT Ransomware Detection Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "murhcad-cloud-honeynet-2025",
+     "name": "MURHCAD (Multi-Regional Cloud Honeynet Dataset)"
+    },
+    {
+     "kind": "added",
+     "id": "sdn-mv-entropy-2026",
+     "name": "SDN-MV-Entropy"
+    },
+    {
+     "kind": "added",
+     "id": "comnets-smart-home-ipv4-2025",
+     "name": "Smart Home Attack Topology (IPv4)"
+    },
+    {
+     "kind": "added",
+     "id": "comnets-smart-home-ipv6-2025",
+     "name": "Smart Home Attack Topology (IPv6)"
+    },
+    {
+     "kind": "added",
+     "id": "tuwien-ctc-2017",
+     "name": "TU Wien CTC Datasets"
+    },
+    {
+     "kind": "added",
+     "id": "ufu-do53-exf-2026",
+     "name": "UFU-Do53-EXF"
+    },
+    {
+     "kind": "added",
+     "id": "ufu-doh-exf-2026",
+     "name": "UFU-DoH-EXF"
+    },
+    {
+     "kind": "added",
+     "id": "wamm-web-attack-2026",
+     "name": "WAMM DS-Augmented-v2"
+    },
+    {
+     "kind": "changed",
+     "id": "biblio-us17",
+     "name": "Biblio-US17",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "https://fkie-cad.github.io/COMIDDS/content/all_datasets/",
+       "new": "https://doi.org/10.12795/11441/148254"
+      },
+      {
+       "field": "Paper",
+       "old": "Diaz-Verdejo et al., European Interdisciplinary Cybersecurity Conference 2024",
+       "new": "Díaz-Verdejo, Estepa, Estepa, Muñoz-Calle & Madinabeitia, Cybersecurity 2025"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "10.1145/3655693.3661319",
+       "new": "10.1186/s42400-024-00336-3"
+      },
+      {
+       "field": "Paper title",
+       "old": "Biblio-US17: A labeled real URL dataset for anomaly-based intrusion detection systems development",
+       "new": "Building a large, realistic and labeled HTTP URI dataset for anomaly-based intrusion detection systems: Biblio-US17"
+      },
+      {
+       "field": "Size (GB)",
+       "old": "6",
+       "new": "1.14"
+      },
+      {
+       "field": "Size",
+       "old": "48M requests",
+       "new": "47.4M requests"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "ziza-dns-exfiltration",
+     "name": "DNS Exfiltration Dataset",
+     "fields": [
+      {
+       "field": "Name",
+       "old": "DNS Exfiltration Dataset (Žiža et al.)",
+       "new": "DNS Exfiltration Dataset"
+      },
+      {
+       "field": "Domain labels",
+       "old": "DNS",
+       "new": "DNS and web"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "genis",
+     "name": "GeNIS",
+     "fields": [
+      {
+       "field": "Size",
+       "old": "369k flows",
+       "new": "2.8M flows"
+      },
+      {
+       "field": "Paper link",
+       "old": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11986601/",
+       "new": "–"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "–",
+       "new": "10.1016/j.dib.2025.111487"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "iec-60870-5-104-intrusion-detection-dataset",
+     "name": "IEC 60870-5-104 Intrusion Detection Dataset",
+     "fields": [
+      {
+       "field": "Attack classes",
+       "old": "14",
+       "new": "12"
+      },
+      {
+       "field": "Paper",
+       "old": "Radoglou-Grammatikis et al., Zenodo 2022",
+       "new": "Radoglou-Grammatikis et al., IEEE Transactions on Industrial Informatics 2022"
+      },
+      {
+       "field": "Paper title",
+       "old": "IEC 60870-5-104 Intrusion Detection Dataset",
+       "new": "Modeling, Detecting, and Mitigating Threats Against Industrial Healthcare Systems: A Combined Software Defined Networking and Reinforcement Learning Approach"
+      },
+      {
+       "field": "Paper link",
+       "old": "https://zenodo.org/records/7108614",
+       "new": "–"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "–",
+       "new": "10.1109/TII.2021.3093905"
+      },
+      {
+       "field": "Size (GB)",
+       "old": "–",
+       "new": "1.1"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "sr-bh-2020",
+     "name": "SR-BH 2020",
+     "fields": [
+      {
+       "field": "Distribution source",
+       "old": "–",
+       "new": "https://doi.org/10.7910/DVN/OGOIXX"
+      },
+      {
+       "field": "Traffic data",
+       "old": "HTTP requests, ModSecurity logs",
+       "new": "HTTP requests with CAPEC labels (CSV)"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      },
+      {
+       "field": "Size (GB)",
+       "old": "0.436",
+       "new": "0.42"
+      },
+      {
+       "field": "Size",
+       "old": "–",
+       "new": "907,814 requests"
+      }
+     ]
+    },
+    {
+     "kind": "changed",
+     "id": "veremi-nextgen",
+     "name": "VeReMi NextGen",
+     "fields": [
+      {
+       "field": "Traffic data",
+       "old": "V2X message logs",
+       "new": "V2X message logs (JSON, ZIP)"
+      },
+      {
+       "field": "Description",
+       "revised": true
+      },
+      {
+       "field": "Paper link",
+       "old": "https://oparu.uni-ulm.de/items/a1a874b1-c15a-4f8d-9fae-082368353aaf",
+       "new": "–"
+      },
+      {
+       "field": "Paper DOI",
+       "old": "–",
+       "new": "10.18725/OPARU-60763"
+      },
+      {
+       "field": "Size (GB)",
+       "old": "–",
+       "new": "36.2"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

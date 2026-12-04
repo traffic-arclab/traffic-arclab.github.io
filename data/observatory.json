@@ -34,6 +34,11 @@
       "version": "1.2",
       "date": "2026-11-28",
       "summary": "123 datasets added (374 available in total); 14 datasets updated with new versions, links, papers and licences."
+    },
+    {
+      "version": "1.3",
+      "date": "2026-12-04",
+      "summary": "24 datasets added (398 available in total); 6 datasets updated with new links, papers, sizes and licences."
     }
   ],
   "changelog_since": "2026-11-06",
