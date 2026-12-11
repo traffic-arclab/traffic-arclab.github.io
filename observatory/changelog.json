@@ -3084,6 +3084,34 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "commit": "db05763",
+   "source": "repository",
+   "message": "Observatory 1.4: 4 new records (verified list of 11 Dec 2026)",
+   "changes": [
+    {
+     "kind": "added",
+     "id": "causalis-threatsleuth-2026",
+     "name": "CAUSALIS / ThreatSleuth ATG experimental datasets"
+    },
+    {
+     "kind": "added",
+     "id": "dns-exfil-thomas-2025",
+     "name": "DNS_exfil (DNS Exfiltration Detection Dataset)"
+    },
+    {
+     "kind": "added",
+     "id": "genids-benchmark-2026",
+     "name": "GenIDS Benchmark"
+    },
+    {
+     "kind": "added",
+     "id": "one-ms-i-2025",
+     "name": "ONE-MS-I"
+    }
+   ]
   }
  ]
 }
