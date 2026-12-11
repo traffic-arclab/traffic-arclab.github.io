@@ -1493,6 +1493,42 @@
    "task": "IoT attack detection",
    "url": "https://zenodo.org/records/14807844",
    "paper": "Stiawan & Afifah, Zenodo 2025 — Smart Home Attack Topology (IPv4)"
+  },
+  {
+   "id": "genids-benchmark-2026",
+   "name": "GenIDS Benchmark",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Intrusion detection (cross-dataset generalisation)",
+   "url": "https://zenodo.org/records/21435638",
+   "paper": "Santos & Miani, SBSeg 2026 — Network Flow Integration to Improve Generalization of Machine Learning-Based IDS"
+  },
+  {
+   "id": "one-ms-i-2025",
+   "name": "ONE-MS-I",
+   "domain": "sdn",
+   "year": "2025",
+   "task": "Network anomaly detection",
+   "url": "https://zenodo.org/records/24791818",
+   "paper": "Tomás et al., IFIP SEC 2026 — ONE-MS-1: A Micro-Services Based Network Traffic Dataset"
+  },
+  {
+   "id": "causalis-threatsleuth-2026",
+   "name": "CAUSALIS / ThreatSleuth ATG experimental datasets",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Intrusion detection and attack attribution",
+   "url": "https://github.com/Threat-Sleuth/CAUSALIS",
+   "paper": "Díaz García et al., International Journal of Information Security 2026 — A reproducible framework for cybersecurity dataset generation and hierarchical two-phase cyberattack detection and attribution"
+  },
+  {
+   "id": "dns-exfil-thomas-2025",
+   "name": "DNS_exfil (DNS Exfiltration Detection Dataset)",
+   "domain": "web",
+   "year": "2025",
+   "task": "DNS exfiltration detection",
+   "url": "https://github.com/cyberjonlab/DNS_exfil/tree/main/dataset_v1",
+   "paper": "Thomas et al., ICCR 2025 — DNS Exfiltration Attack and Dataset Generation for Machine Learning-Based Detection"
   }
  ]
 }

@@ -19709,6 +19709,195 @@
       "derivation_tool": "T-Shark",
       "notify": true,
       "new_since": "2026-12-04"
+    },
+    {
+      "evidence": "verified",
+      "id": "genids-benchmark-2026",
+      "name": "GenIDS Benchmark",
+      "url": "https://zenodo.org/records/21435638",
+      "task": "Intrusion detection (cross-dataset generalisation)",
+      "domain": "Network / Merged benchmarks",
+      "data": [
+        "Flow features (NFStream, CSV)"
+      ],
+      "paper": {
+        "cite": "Santos & Miani, SBSeg 2026",
+        "title": "Network Flow Integration to Improve Generalization of Machine Learning-Based IDS",
+        "doi": "10.5753/sbseg.2026.27867"
+      },
+      "notes": "Instituto Federal do Piauí and Universidade Federal de Uberlândia. Flows extracted with NFStream from the original packet captures of UNSW-NB15, CIC-IDS2017 and CSE-CIC-IDS2018 and harmonised with a common preprocessing pipeline, in standardised binary and multiclass versions for cross-dataset experiments: GenIDS-NB15 (68.6 MB), GenIDS-CIC17 (282.4 MB) and GenIDS-CIC18 (446.8 MB). The code is on GitHub (kelsonc/genids-framework). Version 1 (19 July 2026); dataset DOI 10.5281/zenodo.21435638. Not related to UFU-Do53-EXF and UFU-DoH-EXF, from the same group. Licence CC BY 4.0.",
+      "category": "enterprise",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary",
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "bruteforce",
+        "exploitation",
+        "botnet-c2",
+        "malware",
+        "web",
+        "lateral",
+        "other"
+      ],
+      "derivation_tool": "NFStream",
+      "size": {
+        "gb": "0.80"
+      },
+      "parents": [
+        "unsw-nb15",
+        "cicids2017",
+        "cse-cic-ids2018"
+      ],
+      "notify": true,
+      "new_since": "2026-12-11"
+    },
+    {
+      "evidence": "verified",
+      "id": "one-ms-i-2025",
+      "name": "ONE-MS-I",
+      "aliases": [
+        "ONE-MS-1",
+        "A micro-services based network traffic dataset"
+      ],
+      "url": "https://zenodo.org/records/24791818",
+      "task": "Network anomaly detection",
+      "domain": "Cloud / Kubernetes (microservices)",
+      "data": [
+        "Flow features (NFStream, CSV)"
+      ],
+      "paper": {
+        "cite": "Tomás et al., IFIP SEC 2026",
+        "title": "ONE-MS-1: A Micro-Services Based Network Traffic Dataset",
+        "doi": "10.1007/978-3-032-27993-4_7"
+      },
+      "notes": "OneSource, University of Coimbra and Ruhr University Bochum. The cloud-native Mobitrust application (support for first responders) running on Kubernetes with five microservices and ten simulated IoT devices; flows collected with NFStream and custom plugins. Three services carry only normal traffic, two carry normal and malicious traffic (DDoS, brute force, SQL injection); more than one million flows, about 93% benign. Ten time intervals, both single and cumulative: the cumulative windows overlap and should not be summed. First published on IEEE DataPort on 4 February 2025 (DOI 10.21227/0h62-zy24), the same dataset; also described in arXiv 2612.07368. Developed within the EU projects RIGOUROUS and MIRANDA. 125 MB; dataset DOI 10.5281/zenodo.24791818. Licence CC BY 3.0 US.",
+      "category": "sdn",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "3"
+      },
+      "attack_families": [
+        "dos",
+        "bruteforce",
+        "web"
+      ],
+      "derivation_tool": "NFStream",
+      "size": {
+        "gb": "0.13",
+        "count": "1M+ flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-11"
+    },
+    {
+      "evidence": "verified",
+      "id": "causalis-threatsleuth-2026",
+      "name": "CAUSALIS / ThreatSleuth ATG experimental datasets",
+      "url": "https://github.com/Threat-Sleuth/CAUSALIS",
+      "task": "Intrusion detection and attack attribution",
+      "domain": "Honeynet / Network services (HTTP, FTP, SSH, SMTP, PostgreSQL, SMB, REST API)",
+      "data": [
+        "Service logs",
+        "JSONL events",
+        "CSV features"
+      ],
+      "paper": {
+        "cite": "Díaz García et al., International Journal of Information Security 2026",
+        "title": "A reproducible framework for cybersecurity dataset generation and hierarchical two-phase cyberattack detection and attribution",
+        "doi": "10.1007/s10207-026-01369-0"
+      },
+      "notes": "Universidad de Alcalá and Universidad Internacional de La Rioja. Containerised honeynet (Proxmox, Docker) with controlled attack campaigns in June, July and November 2026; labels obtained by correlating campaigns and logs, binary (normal or anomalous) and multiclass over eight CAPEC categories (abuse of functionality, data leakage, injection, probabilistic techniques, resource depletion, spoofing, authentication, time and state). Events: June 33,540 binary and 24,203 multiclass; July 47,927 and 38,300; November D1 4,673 and D2 2,621 valid (binary and multiclass views are not to be summed). No packet captures are distributed; WireGuard traffic is excluded from the benchmarks. The authors advise excluding the 2,603 superseded D2 events and splitting by campaign, since identifiers overlap across partitions. Software CAUSALIS version 0.9.1. No licence is stated.",
+      "category": "enterprise",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary",
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "8"
+      },
+      "attack_families": [
+        "dos",
+        "bruteforce",
+        "exfiltration",
+        "spoofing",
+        "injection",
+        "other"
+      ],
+      "notify": true,
+      "new_since": "2026-12-11"
+    },
+    {
+      "evidence": "verified",
+      "id": "dns-exfil-thomas-2025",
+      "name": "DNS_exfil (DNS Exfiltration Detection Dataset)",
+      "url": "https://github.com/cyberjonlab/DNS_exfil/tree/main/dataset_v1",
+      "task": "DNS exfiltration detection",
+      "domain": "DNS",
+      "data": [
+        "Flow features (Argus, CSV)"
+      ],
+      "paper": {
+        "cite": "Thomas et al., ICCR 2025",
+        "title": "DNS Exfiltration Attack and Dataset Generation for Machine Learning-Based Detection",
+        "doi": "10.1109/ICCR67387.2025.11292120"
+      },
+      "notes": "Higher Colleges of Technology and British University in Dubai. Virtualised testbed with a target PC holding a sensitive file, a DNS server, a monitoring node (Argus, Wireshark) and a Kali attacker using dnscat2 and a custom Python script, over two days with benign and exfiltration periods: 34,910 flows (29,100 benign, 5,810 exfiltration) with 80 Argus features, plus a reduced version with 12. Packet captures are not distributed in dataset_v1. Distinct from the DNS Exfiltration Dataset of Žiža et al. and from the UFU datasets. Licence CC BY-NC 4.0 (non-commercial).",
+      "category": "web",
+      "year": "2025",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "exfiltration"
+      ],
+      "derivation_tool": "Argus",
+      "size": {
+        "count": "34,910 flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-11"
     }
   ],
   "model_intro": "Each dataset of the Observatory is described by the same entity model as the paper: the dataset at the centre, linked to ten entities. The five above it describe where the dataset comes from (dashed lines are optional associations: not every dataset has a family, a paper or a derivation tool); the five below describe what it contains and how to get it. Every value is also a filter of the catalogue: select one to see the datasets that have it.",
