@@ -188,7 +188,7 @@
   "category": "journal",
   "doi": "10.1016/j.rineng.2026.111405",
   "url": "https://doi.org/10.1016/j.rineng.2026.111405",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S2590123026024321/pdf",
   "source": "openalex"
  },
  {
@@ -230,7 +230,7 @@
   "category": "journal",
   "doi": "10.1016/j.comnet.2026.112434",
   "url": "https://doi.org/10.1016/j.comnet.2026.112434",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1389128626004469/pdf",
   "source": "openalex"
  },
  {
@@ -362,7 +362,7 @@
   "category": "journal",
   "doi": "10.1016/j.comnet.2026.112090",
   "url": "https://doi.org/10.1016/j.comnet.2026.112090",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1389128626001027/pdf",
   "source": "openalex"
  },
  {
@@ -383,7 +383,7 @@
   "category": "journal",
   "doi": "10.1109/jrfid.2026.3704663",
   "url": "https://doi.org/10.1109/jrfid.2026.3704663",
-  "pdf": "",
+  "pdf": "https://ieeexplore.ieee.org/ielx8/7433271/11306213/11570781.pdf?arnumber=11570781",
   "source": "openalex"
  },
  {
@@ -405,7 +405,7 @@
   "category": "journal",
   "doi": "10.1109/tccn.2026.3741946",
   "url": "https://doi.org/10.1109/tccn.2026.3741946",
-  "pdf": "https://xplorestaging.ieee.org/ielx8/6687307/11304002/11733723.pdf?arnumber=11733723",
+  "pdf": "https://ieeexplore.ieee.org/ielx8/6687307/11304002/11733723.pdf?arnumber=11733723",
   "source": "openalex"
  },
  {
@@ -471,7 +471,7 @@
   "category": "journal",
   "doi": "10.1016/j.comnet.2025.111935",
   "url": "https://doi.org/10.1016/j.comnet.2025.111935",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1389128625009004/pdf",
   "source": "openalex"
  },
  {
@@ -688,7 +688,7 @@
   "category": "journal",
   "doi": "10.1016/j.comnet.2025.111448",
   "url": "https://doi.org/10.1016/j.comnet.2025.111448",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1389128625004153/pdf",
   "source": "openalex"
  },
  {
@@ -926,7 +926,7 @@
   "category": "journal",
   "doi": "10.1109/comst.2024.3504955",
   "url": "https://doi.org/10.1109/comst.2024.3504955",
-  "pdf": "https://xplorestaging.ieee.org/ielx8/9739/11207096/10763502.pdf?arnumber=10763502",
+  "pdf": "https://ieeexplore.ieee.org/ielx8/9739/11207096/10763502.pdf?arnumber=10763502",
   "source": "openalex"
  },
  {
@@ -1010,7 +1010,7 @@
   "category": "journal",
   "doi": "10.1016/j.jnca.2024.103926",
   "url": "https://doi.org/10.1016/j.jnca.2024.103926",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S1084804524001036/pdf",
   "source": "openalex"
  },
  {
@@ -1174,7 +1174,7 @@
   "category": "journal",
   "doi": "10.1109/ojcoms.2024.3481895",
   "url": "https://doi.org/10.1109/ojcoms.2024.3481895",
-  "pdf": "https://xplorestaging.ieee.org/ielx8/8782661/10362961/10720176.pdf?arnumber=10720176",
+  "pdf": "https://ieeexplore.ieee.org/ielx8/8782661/10362961/10720176.pdf?arnumber=10720176",
   "source": "openalex"
  },
  {
@@ -1513,7 +1513,7 @@
   "category": "journal",
   "doi": "10.1016/j.cose.2023.103167",
   "url": "https://doi.org/10.1016/j.cose.2023.103167",
-  "pdf": "",
+  "pdf": "https://www.sciencedirect.com/science/article/pii/S0167404823000779/pdf",
   "source": "openalex"
  },
  {
@@ -2100,7 +2100,7 @@
   "category": "journal",
   "doi": "10.1109/tnsm.2021.3062151",
   "url": "https://doi.org/10.1109/tnsm.2021.3062151",
-  "pdf": "",
+  "pdf": "https://research.dial.uclouvain.be/bitstreams/d3559891-2787-4ed1-9dad-d825758d0306/download",
   "source": "openalex"
  },
  {
@@ -3424,7 +3424,7 @@
    "A. Pescapè"
   ],
   "venue": "International Conference on Automation and Computing (ICAC)",
-  "volume": "",
+  "volume": "2017",
   "issue": "",
   "pages": "1-11",
   "date": "2017-09-01",
@@ -3583,30 +3583,6 @@
   "category": "journal",
   "doi": "10.1109/tpds.2017.2651810",
   "url": "https://doi.org/10.1109/tpds.2017.2651810",
-  "pdf": "",
-  "source": "openalex"
- },
- {
-  "id": "W3195665953",
-  "title": "UAVに対するGPSスポージング攻撃のためのSVMベース検出法【JST・京大機械翻訳】",
-  "authors": [
-   "G. Panice",
-   "S. Luongo",
-   "G. Gigante",
-   "D. Pascarella",
-   "C. Di Benedetto",
-   "A. Vozella",
-   "A. Pescapè"
-  ],
-  "venue": "IEEE Conference Proceedings",
-  "volume": "2017",
-  "issue": "",
-  "pages": "1-11",
-  "date": "2017-01-01",
-  "year": 2017,
-  "category": "conference",
-  "doi": "",
-  "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201902261865302674",
   "pdf": "",
   "source": "openalex"
  },
@@ -4212,7 +4188,7 @@
   "category": "conference",
   "doi": "10.1007/978-3-319-17172-2_10",
   "url": "https://doi.org/10.1007/978-3-319-17172-2_10",
-  "pdf": "http://wpage.unina.it/giuseppe.aceto/pub/aceto2015monitoring_TMA.pdf",
+  "pdf": "https://hal.science/hal-01411191v1/file/336978_1_En_10_Chapter.pdf",
   "source": "openalex"
  },
  {
@@ -4838,7 +4814,7 @@
   "venue": "PIK - Praxis der Informationsverarbeitung und Kommunikation",
   "volume": "36",
   "issue": "1",
-  "pages": "",
+  "pages": "48",
   "date": "2013-01-01",
   "year": 2013,
   "category": "journal",
@@ -4959,7 +4935,7 @@
   "source": "openalex"
  },
  {
-  "id": "legacy-327",
+  "id": "legacy-326",
   "title": "",
   "authors": [],
   "venue": "",
@@ -5026,7 +5002,7 @@
   "authors": [
    "A. Dainotti",
    "A. King",
-   "K. claffy",
+   "K. Claffy",
    "F. Papale",
    "A. Pescapè"
   ],
@@ -5363,7 +5339,7 @@
   "authors": [
    "A. Dainotti",
    "A. Pescapè",
-   "K. claffy"
+   "K. Claffy"
   ],
   "venue": "IEEE Network",
   "volume": "26",
@@ -5488,7 +5464,7 @@
    "A. Dainotti",
    "C. Squarcella",
    "E. Aben",
-   "K. claffy",
+   "K. Claffy",
    "M. Chiesa",
    "M. Russo",
    "A. Pescapè"
@@ -6212,7 +6188,7 @@
   "html": "G. Aceto, A. Dainotti, W. de Donato, F. Gargiulo, A. Pescap&egrave; C. Sansone, \"Combining Multiple Traffic Classification Techniques within a Single Platform\", <i>RECIPE Robust and Efficient traffic Classification in IP nEtworks</i>, Fridericiana Editrice Universitaria, pp.1-16, ISBN:978-88-833-8081-5, Napoli, Italy, 2009"
  },
  {
-  "id": "legacy-321",
+  "id": "legacy-320",
   "title": "",
   "authors": [],
   "venue": "",
@@ -6229,7 +6205,7 @@
   "html": "M. Mellia, A. Pescap&egrave;, L. Salgarelli, <a href=\"http://dx.doi.org/10.1016/j.comnet.2008.12.007\">Traffic classification and its applications to modern networks</a>, <i>Computer Networks</i>, Volume 53, Issue 6, 23 April 2009, Pages 759-760."
  },
  {
-  "id": "legacy-322",
+  "id": "legacy-321",
   "title": "",
   "authors": [],
   "venue": "",
@@ -6246,7 +6222,7 @@
   "html": "L. Angrisani, A. Pescap&egrave;, M. Vadursi, G. Ventre, \"<a href=\"http://wpage.unina.it/pescape/doc/IETCommpescape.pdf\"> Performance measurement of IEEE 802.11b-based networks affected by narrowband interference through cross-layer measurements</a>'', <i>IET Communications (formerly IEEE Proceedings - Communications)</i>, vol.2, no.1, pp.82-91, January 2008 - (<span style=\"color: rgb(255, 102, 102);\">This paper has been awarded with the IET Communications Premium Award 2009</span>)"
  },
  {
-  "id": "legacy-331",
+  "id": "legacy-330",
   "title": "",
   "authors": [],
   "venue": "",
@@ -6283,7 +6259,7 @@
   "category": "journal",
   "doi": "10.1016/j.comnet.2008.09.024",
   "url": "https://doi.org/10.1016/j.comnet.2008.09.024",
-  "pdf": "",
+  "pdf": "https://hal.science/hal-01154475v1/file/Silverston2008.pdf",
   "source": "openalex"
  },
  {
@@ -7129,7 +7105,7 @@
   "source": "scholar"
  },
  {
-  "id": "legacy-332",
+  "id": "legacy-331",
   "title": "",
   "authors": [],
   "venue": "",
@@ -7146,7 +7122,7 @@
   "html": "A.Botta, A. Pescap&egrave;, and G. Ventre, \"<a href=\"http://wpage.unina.it/pescape/doc/wnm2006pescape.pdf\">Identification of Network Bricks in Heterogeneous Scenarios</a>'', 31st IEEE Conference on Local Computer Networks (LCN), Nov. 2006 pp. 675 - 682"
  },
  {
-  "id": "legacy-333",
+  "id": "legacy-332",
   "title": "",
   "authors": [],
   "venue": "",
@@ -7999,7 +7975,7 @@
   "source": "openalex"
  },
  {
-  "id": "legacy-336",
+  "id": "legacy-335",
   "title": "",
   "authors": [],
   "venue": "",
@@ -8106,7 +8082,7 @@
   "venue": "Lecture notes in computer science",
   "volume": "2856",
   "issue": "",
-  "pages": "",
+  "pages": "10-79",
   "date": "2003-01-01",
   "year": 2003,
   "category": "conference",
@@ -8431,7 +8407,7 @@
   "source": "scholar"
  },
  {
-  "id": "legacy-341",
+  "id": "legacy-340",
   "title": "",
   "authors": [],
   "venue": "",
