@@ -1529,6 +1529,150 @@
    "task": "DNS exfiltration detection",
    "url": "https://github.com/cyberjonlab/DNS_exfil/tree/main/dataset_v1",
    "paper": "Thomas et al., ICCR 2025 — DNS Exfiltration Attack and Dataset Generation for Machine Learning-Based Detection"
+  },
+  {
+   "id": "air-ds-2026-001",
+   "name": "AIR-DS-2026-001 (ARTEX vs Mizan Chain)",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Incident response and intrusion detection (attack by an autonomous AI agent)",
+   "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
+   "paper": "Cruz, Hugging Face 2026 — AIR-DS-2026-001 (ARTEX vs Mizan Chain)"
+  },
+  {
+   "id": "cic-iec-61850-2026",
+   "name": "CIC-IEC-61850",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "Intrusion detection in digital substations",
+   "url": "https://www.unb.ca/cic/datasets/cic-iec-61850.html",
+   "paper": "Shokouhinejad et al., arXiv 2026 — Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset"
+  },
+  {
+   "id": "mm-5g-mec-2026",
+   "name": "MM-5G-MEC",
+   "domain": "5g",
+   "year": "2026",
+   "task": "Intrusion detection at the 5G edge (MEC, N6 interface)",
+   "url": "https://zenodo.org/records/24841933",
+   "paper": "Martinez Marques, Maximova Batista & Cabral Pinto, Preprints.org 2026 — A Flow-Level Intrusion Detection Dataset for Attacks Against Multi-Access Edge Computing Servers in Beyond 5G Networks"
+  },
+  {
+   "id": "itrust6g-labelled-traffic-2026",
+   "name": "Labelled Network Traffic Dataset: Malicious and Benign Captures for Intrusion Detection Research",
+   "domain": "web",
+   "year": "2026",
+   "task": "Intrusion detection",
+   "url": "https://zenodo.org/records/24560977",
+   "paper": "Areia, Landeiro Ribeiro & Correia, Zenodo 2026 — Labelled Network Traffic Dataset: Malicious and Benign Captures for Intrusion Detection Research"
+  },
+  {
+   "id": "sd5g-dataset-2026",
+   "name": "SD5G_DataSet",
+   "domain": "5g",
+   "year": "2026",
+   "task": "Intrusion detection in SDN-based 5G networks",
+   "url": "https://zenodo.org/records/24287101",
+   "paper": "Durmuş, Atasoy & Türkoğlu, IEEE Access 2025 — Comparative Detection of DDoS Attacks on Software-Defined 5G Network Data Using Deep Neural Networks and Machine Learning Methods"
+  },
+  {
+   "id": "iota-hornet-bruteforce-2026",
+   "name": "IOTA Hornet Brute-Force Authentication Attack Dataset",
+   "domain": "web",
+   "year": "2026",
+   "task": "Brute-force authentication attack detection",
+   "url": "https://ieee-dataport.org/documents/iota-hornet-brute-force-authentication-attack-dataset-dag-based-distributed-ledger",
+   "paper": "Ubaya et al., IEEE DataPort 2026 — IOTA Hornet Brute-Force Authentication Attack Dataset for DAG-Based Distributed Ledger Security"
+  },
+  {
+   "id": "iot-prism-corrected-flows-2026",
+   "name": "IoT-PRISM corrected-label flows",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT intrusion detection",
+   "url": "https://zenodo.org/records/24382005",
+   "paper": "Noura & Salman, Zenodo 2026 — IoT-PRISM: Corrected-label, leakage-controlled flow records rebuilt from the packet captures of CIC IoT 2023, CIC IoMT 2024 and CIC IIoT 2025 (release 1.3)"
+  },
+  {
+   "id": "tactic-iot-2026",
+   "name": "TACTIC-IoT",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT botnet-stage detection",
+   "url": "https://zenodo.org/records/24549008",
+   "paper": "Dutta, Chhetry, Matam & Barbhuiya, Zenodo 2026 — TACTIC-IoT: A multimodal cybersecurity dataset for IoT intrusion detection"
+  },
+  {
+   "id": "iec61850-goose-sv-hybrid-dt-2026",
+   "name": "IEC 61850 GOOSE and Sampled-Values Dataset from Hybrid Digital Twin",
+   "domain": "industrial",
+   "year": "2026",
+   "task": "GOOSE spoofing detection",
+   "url": "https://ieee-dataport.org/documents/iec-61850-goose-and-sampled-values-dataset-hybrid-digital-twin-replay-and-adversarial",
+   "paper": "Ayyalusamy et al., IEEE DataPort 2026 — IEC 61850 GOOSE and Sampled-Values Dataset — Hybrid Digital Twin with Replay and Adversarial-Aware Attacks"
+  },
+  {
+   "id": "micro-iot-ids-2026",
+   "name": "Micro-IoT-IDS",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT intrusion detection",
+   "url": "https://zenodo.org/records/24548970",
+   "paper": "Cheruku & Erukala, Zenodo 2026 — Micro-IoT-IDS: A Multi-Session ESP8266-Based IoT Intrusion Detection Benchmark"
+  },
+  {
+   "id": "iot-ids-lab-2026",
+   "name": "IoT-IDS Lab Dataset",
+   "domain": "iot",
+   "year": "2026",
+   "task": "IoT intrusion detection",
+   "url": "https://zenodo.org/records/24511639",
+   "paper": "Cheruku & Erukala, Zenodo 2026 — IoT-IDS Lab Dataset v1.0.1"
+  },
+  {
+   "id": "officeshield-ds-2026",
+   "name": "OfficeShield-DS",
+   "domain": "iot",
+   "year": "2026",
+   "task": "DDoS detection in IoT camera networks",
+   "url": "https://ieee-dataport.org/documents/officeshield-ds-behavioral-network-flow-dataset-ai-enhanced-ids-iot-camera-environments",
+   "paper": "Nadeem, Asif & Farooq, IEEE DataPort 2026 — OfficeShield-DS: A Behavioral Network Flow Dataset for AI-Enhanced IDS in IoT Camera Environments"
+  },
+  {
+   "id": "keystroke-protect-2026",
+   "name": "Keystroke-Protect",
+   "domain": "malware",
+   "year": "2026",
+   "task": "Keylogger exfiltration detection",
+   "url": "https://data.mendeley.com/datasets/dmfmssrhtv/1",
+   "paper": "Bhat, Mendeley Data 2026 — Keystroke-Protect: Network Traffic Dataset for Keylogger Detection via Flow-Level Feature Analysis"
+  },
+  {
+   "id": "emulator-generated-nid-2026",
+   "name": "Emulator-Generated NID Dataset (Five Attack Scenarios)",
+   "domain": "enterprise",
+   "year": "2026",
+   "task": "Network intrusion detection (explainable AI)",
+   "url": "https://zenodo.org/records/22844816",
+   "paper": "Keskin & Okatan, Zenodo 2026 — Emulator-Generated Network Intrusion Detection Dataset and Reproducibility Package for Five Attack Scenarios"
+  },
+  {
+   "id": "smart-home-ids-amrita-2026",
+   "name": "Smart Home Intrusion Detection Dataset",
+   "domain": "iot",
+   "year": "2026",
+   "task": "Multi-stage intrusion detection in smart homes",
+   "url": "https://data.mendeley.com/datasets/x95b37z2vy/1",
+   "paper": "Das & Nair, Data in Brief 2026 — A novel multi-stage attack dataset for smart home intrusion detection"
+  },
+  {
+   "id": "unsw-iotsat-2026",
+   "name": "UNSW-IoTSAT",
+   "domain": "backbone",
+   "year": "2026",
+   "task": "Intrusion and anomaly detection for satellite IoT communications",
+   "url": "https://github.com/Osama-Abdelhameed/UNSW-IoTSAT",
+   "paper": "Abdelhameed, Turnbull & Koroniotis, Cyber Security and Applications 2026 — UNSW-IoTSAT: A hybrid testbed-derived dataset for enabling cybersecurity research in the smart satellite domain"
   }
  ]
 }

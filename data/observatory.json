@@ -19903,6 +19903,719 @@
       },
       "notify": true,
       "new_since": "2026-12-11"
+    },
+    {
+      "evidence": "verified",
+      "id": "air-ds-2026-001",
+      "name": "AIR-DS-2026-001 (ARTEX vs Mizan Chain)",
+      "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain",
+      "task": "Incident response and intrusion detection (attack by an autonomous AI agent)",
+      "domain": "Enterprise / Cloud (Azure, Entra ID, Microsoft 365, Kubernetes)",
+      "data": [
+        "PCAP",
+        "Zeek logs, Suricata alerts",
+        "Host and cloud logs, memory and disk images"
+      ],
+      "paper": {
+        "cite": "Cruz, Hugging Face 2026",
+        "title": "AIR-DS-2026-001 (ARTEX vs Mizan Chain)",
+        "url": "https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain"
+      },
+      "notes": "Agentic Incident Response. A fictitious fintech company on Azure (15 virtual machines: 11 Windows, 4 Linux) compromised on 6 and 7 December 2026 by the autonomous AI agent ARTEX, starting from the Internet without credentials, up to Global Administrator of the tenant. Network captures of the 15 machines with Zeek logs and Suricata alerts, together with host and cloud logs, memory and forensic disk images (about 401 GB in total; the size given here refers to the network captures only). Version 1.0.0 has no labels or timeline: the agent transcript is announced for version 1.1.0 and a labelled timeline with Microsoft Sentinel alerts for version 1.2.0. Access on Hugging Face after login and acceptance of the conditions. Licence CC BY-NC 4.0 (non-commercial).",
+      "category": "enterprise",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "access": "registration",
+      "acquisition": "emulated",
+      "labeling": [
+        "none"
+      ],
+      "classes": {
+        "benign": null,
+        "attack": null
+      },
+      "attack_families": [
+        "lateral",
+        "other"
+      ],
+      "derivation_tool": "Zeek, Suricata",
+      "size": {
+        "gb": "26"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "cic-iec-61850-2026",
+      "name": "CIC-IEC-61850",
+      "url": "https://www.unb.ca/cic/datasets/cic-iec-61850.html",
+      "task": "Intrusion detection in digital substations",
+      "domain": "ICS / Digital substation (IEC 61850 SV, GOOSE, MMS)",
+      "data": [
+        "PCAP",
+        "CSV (SV and GOOSE packet features, MMS flows)"
+      ],
+      "paper": {
+        "cite": "Shokouhinejad et al., arXiv 2026",
+        "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+        "url": "https://arxiv.org/abs/2612.12073"
+      },
+      "notes": "Canadian Institute for Cybersecurity, University of New Brunswick. Physical multi-vendor testbed (Siemens SIPROTEC 7SX85, 7SJ64 and 7RW80, SEL-451, RTU A-8000, merging unit emulated with an OMICRON CMC-850) covering process, bay and station levels. Scenarios: normal operation, electrical faults (class Event) and four attacks on Sampled Values (DoS with forged SV, FDI on smpSynch, FDI on voltage and current, replay). Packet features for SV and GOOSE, 83 CICFlowMeter flow features for MMS. Only SV is labelled, manually and packet by packet (more than 10 million samples); GOOSE and MMS are not labelled. No licence is stated.",
+      "category": "industrial",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "4"
+      },
+      "attack_families": [
+        "dos",
+        "injection",
+        "replay"
+      ],
+      "derivation_tool": "CICFlowMeter, custom (SV/GOOSE parsers)",
+      "size": {
+        "count": "10M+ SV samples"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "mm-5g-mec-2026",
+      "name": "MM-5G-MEC",
+      "url": "https://zenodo.org/records/24841933",
+      "task": "Intrusion detection at the 5G edge (MEC, N6 interface)",
+      "domain": "5G SA / Multi-access edge computing",
+      "data": [
+        "PCAP",
+        "Argus flows (labelled)",
+        "CSV (preprocessed)"
+      ],
+      "paper": {
+        "cite": "Martinez Marques, Maximova Batista & Cabral Pinto, Preprints.org 2026",
+        "title": "A Flow-Level Intrusion Detection Dataset for Attacks Against Multi-Access Edge Computing Servers in Beyond 5G Networks",
+        "doi": "10.20944/preprints202612.1028.v1"
+      },
+      "notes": "Altice Labs. Real beyond-5G testbed of Altice Labs in Aveiro (Benetel RAN650 gNB, Open5GS core, MEC on Proxmox virtual machines), one capture per scenario: 41 sessions over 11.3 hours, 290,080 bidirectional Argus flows with 106 fields, labelled by session, and an ML table of 247,890 records with 51 attributes. Twelve attacks: UDP, SYN, ICMP, HTTP and DNS floods, slow-rate attacks (Slowloris, Torshammer), DDoS, nmap port scan, SSH brute force and Sliver command-and-control beaconing (mTLS). Version 1 (4 December 2026); the files are restricted on Zenodo and available on request. Dataset DOI 10.5281/zenodo.24841933. Licence CC BY 4.0.",
+      "category": "5g",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "real",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "12"
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "bruteforce",
+        "botnet-c2"
+      ],
+      "derivation_tool": "Argus",
+      "size": {
+        "count": "290,080 flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "itrust6g-labelled-traffic-2026",
+      "name": "Labelled Network Traffic Dataset: Malicious and Benign Captures for Intrusion Detection Research",
+      "url": "https://zenodo.org/records/24560977",
+      "task": "Intrusion detection",
+      "domain": "Web application (Frigate, sandbox)",
+      "data": [
+        "PCAP",
+        "CSV",
+        "Argus flows",
+        "Suricata logs",
+        "Application logs"
+      ],
+      "paper": {
+        "cite": "Areia, Landeiro Ribeiro & Correia, Zenodo 2026",
+        "title": "Labelled Network Traffic Dataset: Malicious and Benign Captures for Intrusion Detection Research",
+        "doi": "10.5281/zenodo.24560977"
+      },
+      "notes": "PDMFC, within the SNS project iTrust6G. Benign and malicious traffic recorded in an isolated sandbox running the Frigate application, with six attacks: brute force, SQL injection, scanning, RUDY, Slowloris and Slow Read. The topology, the labelling scheme and the number of records are not described. Not related to the AI4CYBER datasets of the same company. Published on 26 November 2026; 1.1 GB. Licence CC BY 4.0.",
+      "category": "web",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "classes": {
+        "benign": true,
+        "attack": "6"
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "bruteforce",
+        "web"
+      ],
+      "derivation_tool": "Argus, Suricata",
+      "size": {
+        "gb": "1.1"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "sd5g-dataset-2026",
+      "name": "SD5G_DataSet",
+      "url": "https://zenodo.org/records/24287101",
+      "task": "Intrusion detection in SDN-based 5G networks",
+      "domain": "SDN 5G (Mininet-WiFi)",
+      "data": [
+        "Packet-level features (CSV)",
+        "Annotation files"
+      ],
+      "paper": {
+        "cite": "Durmuş, Atasoy & Türkoğlu, IEEE Access 2025",
+        "title": "Comparative Detection of DDoS Attacks on Software-Defined 5G Network Data Using Deep Neural Networks and Machine Learning Methods",
+        "doi": "10.1109/ACCESS.2025.3631396"
+      },
+      "notes": "Samsun University. Multiclass extension of an emulated SDN-5G dataset, supplementing the IEEE Access 2025 article: 486,714 packets from 16 captures with nine attacks (UDP, HTTP, ICMP, TCP SYN and TCP ACK floods, OS scan, port scan, vulnerability scan, SQL injection). The annotations flag 20,442 benign packets in streams carrying OS scan probes and define three 10-fold cross-validation protocols. No packet captures are distributed. Version 2 (16 November 2026, updated on 29 November 2026); 190 MB; dataset DOI 10.5281/zenodo.24287101. Licence CC BY 4.0.",
+      "category": "5g",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "9"
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "web"
+      ],
+      "size": {
+        "gb": "0.19",
+        "count": "486,714 packets"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "iota-hornet-bruteforce-2026",
+      "name": "IOTA Hornet Brute-Force Authentication Attack Dataset",
+      "url": "https://ieee-dataport.org/documents/iota-hornet-brute-force-authentication-attack-dataset-dag-based-distributed-ledger",
+      "task": "Brute-force authentication attack detection",
+      "domain": "Distributed ledger (IOTA Hornet node, HTTP dashboard)",
+      "data": [
+        "PCAP",
+        "Snort 3 and Suricata alerts",
+        "Ground-truth scripts"
+      ],
+      "paper": {
+        "cite": "Ubaya et al., IEEE DataPort 2026",
+        "title": "IOTA Hornet Brute-Force Authentication Attack Dataset for DAG-Based Distributed Ledger Security",
+        "doi": "10.21227/caez-de60"
+      },
+      "notes": "Universitas Sriwijaya. Continuous capture of a real IOTA Hornet node on the mainnet, recorded on 31 March 2024 for 2 hours and 9 minutes, with dictionary brute-force attacks on the HTTP login of the dashboard from two attacking hosts: 784,076 packets, 2,816 of them attack requests. Labels are given by ground-truth scripts, together with the alerts of Snort 3 and Suricata; formal classes are not stated on the page. Version 2 with packet captures (30 November 2026); 123 MB. Requires an IEEE DataPort account. Distinct from the HORNET honeypot datasets of CTU. Licence CC BY 4.0.",
+      "category": "web",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "access": "registration",
+      "acquisition": "hybrid",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "bruteforce"
+      ],
+      "derivation_tool": "Snort 3, Suricata",
+      "size": {
+        "gb": "0.12",
+        "count": "784,076 packets"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "iot-prism-corrected-flows-2026",
+      "name": "IoT-PRISM corrected-label flows",
+      "url": "https://zenodo.org/records/24382005",
+      "task": "IoT intrusion detection",
+      "domain": "IoT / IoMT / IIoT",
+      "data": [
+        "Flow features (CSV, Parquet)",
+        "Windows of 10 frames"
+      ],
+      "paper": {
+        "cite": "Noura & Salman, Zenodo 2026",
+        "title": "IoT-PRISM: Corrected-label, leakage-controlled flow records rebuilt from the packet captures of CIC IoT 2023, CIC IoMT 2024 and CIC IIoT 2025 (release 1.3)",
+        "doi": "10.5281/zenodo.24382005"
+      },
+      "notes": "FEMTO-ST and DeepVu. Flows rebuilt with a single streaming extractor from the packet captures of CICIoT2023, CICIoMT2024 and CIC IIoT 2025 (the captures are not redistributed): 41.1 million flows with 291 columns, of which 209 behavioural features without timestamps, addresses and ports. Labels are derived by rules, each record stating the rule applied (34, 19 and 46 attack classes for the three sources); temporal split with gap records. Release 1.3 (2 December 2026); 6.3 GB. Licence CC BY 4.0, subject to the terms of use of the CIC datasets.",
+      "category": "iot",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": null
+      },
+      "attack_families": [
+        "dos",
+        "scanning",
+        "bruteforce",
+        "botnet-c2",
+        "malware",
+        "web",
+        "other"
+      ],
+      "derivation_tool": "custom (streaming extractor)",
+      "size": {
+        "gb": "6.3",
+        "count": "41.1M flows"
+      },
+      "parents": [
+        "ciciot2023",
+        "ciciomt2024",
+        "datasense-cic-iiot-2025"
+      ],
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "tactic-iot-2026",
+      "name": "TACTIC-IoT",
+      "url": "https://zenodo.org/records/24549008",
+      "task": "IoT botnet-stage detection",
+      "domain": "IoT (MQTT, CoAP, Modbus)",
+      "data": [
+        "PCAP",
+        "Zeek logs",
+        "Connection statistics",
+        "Host audit, resource telemetry and application logs"
+      ],
+      "paper": {
+        "cite": "Dutta, Chhetry, Matam & Barbhuiya, Zenodo 2026",
+        "title": "TACTIC-IoT: A multimodal cybersecurity dataset for IoT intrusion detection",
+        "doi": "10.5281/zenodo.24549008"
+      },
+      "notes": "IIIT Guwahati. Isolated physical testbed with a Raspberry Pi 5 orchestrator and Raspberry Pi 3B and 3B+ victims, with controlled attacks reproducing the stages of an IoT botnet (no real malware). Hierarchical multiclass labels (29 fine classes and 12 coarse classes, plus benign) over 167,145 windows of 1, 5, 8 and 10 seconds; the names of the individual attacks are not listed on the page. The code is on GitHub (rajdeepkd/tactic-iot). Version 1.0.0 (26 November 2026); 11.5 GB compressed, 92.1 GB uncompressed. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "29"
+      },
+      "attack_families": [
+        "botnet-c2"
+      ],
+      "derivation_tool": "Zeek, custom",
+      "size": {
+        "gb": "11.5",
+        "count": "167,145 windows"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "iec61850-goose-sv-hybrid-dt-2026",
+      "name": "IEC 61850 GOOSE and Sampled-Values Dataset from Hybrid Digital Twin",
+      "url": "https://ieee-dataport.org/documents/iec-61850-goose-and-sampled-values-dataset-hybrid-digital-twin-replay-and-adversarial",
+      "task": "GOOSE spoofing detection",
+      "domain": "ICS / Digital substation (IEC 61850 GOOSE, SV)",
+      "data": [
+        "PCAP"
+      ],
+      "paper": {
+        "cite": "Ayyalusamy et al., IEEE DataPort 2026",
+        "title": "IEC 61850 GOOSE and Sampled-Values Dataset — Hybrid Digital Twin with Replay and Adversarial-Aware Attacks",
+        "doi": "10.21227/xxq7-sk20"
+      },
+      "notes": "Newcastle University Singapore and Singapore Institute of Technology. Hybrid digital twin with a Simulink model of the IEEE 14-bus system, 14 IEDs on Raspberry Pi and a SCADA node. Three captures (training, naive test, adaptive test) with GOOSE spoofing attacks (state number increments, OUI spoofing), labelled per frame from the injection log. Created on 9 August 2026; 3.25 MB. Requires an IEEE DataPort account. Licence CC BY 4.0.",
+      "category": "industrial",
+      "year": "2026",
+      "representation": "PCAP",
+      "artifact": {
+        "traces": true,
+        "derived": false
+      },
+      "access": "registration",
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "spoofing"
+      ],
+      "size": {
+        "gb": "0.003",
+        "count": "3 captures"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "micro-iot-ids-2026",
+      "name": "Micro-IoT-IDS",
+      "url": "https://zenodo.org/records/24548970",
+      "task": "IoT intrusion detection",
+      "domain": "IoT (ESP8266, Wi-Fi WPA2)",
+      "data": [
+        "PCAP (sanitised)",
+        "Flow and window features (CSV)",
+        "Session register"
+      ],
+      "paper": {
+        "cite": "Cheruku & Erukala, Zenodo 2026",
+        "title": "Micro-IoT-IDS: A Multi-Session ESP8266-Based IoT Intrusion Detection Benchmark",
+        "doi": "10.5281/zenodo.24548970"
+      },
+      "notes": "NIT Warangal and Chaitanya Bharathi Institute of Technology. Physical testbed with three NodeMCU ESP8266 boards and three attacks (TCP port scan, TCP bursts, UDP bursts): 58 sanitised captures (27 single-scenario, 28 multi-scenario, 3 benign controls; payloads zeroed, MAC addresses pseudonymised, IP addresses rewritten to RFC 5737 ranges), 253,342 packets, with five flow and window feature tables and a session register. Same authors and scenarios as the IoT-IDS Lab Dataset, released separately. Version 1.0.0 (26 November 2026); 18 MB. Licence CC BY 4.0 (scripts MIT).",
+      "category": "iot",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "classes": {
+        "benign": true,
+        "attack": "3"
+      },
+      "attack_families": [
+        "dos",
+        "scanning"
+      ],
+      "derivation_tool": "custom",
+      "size": {
+        "gb": "0.02",
+        "count": "253,342 packets"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "iot-ids-lab-2026",
+      "name": "IoT-IDS Lab Dataset",
+      "aliases": [
+        "IoT-IDS Lab Dataset v1.0.1"
+      ],
+      "url": "https://zenodo.org/records/24511639",
+      "task": "IoT intrusion detection",
+      "domain": "IoT (ESP8266)",
+      "data": [
+        "PCAPNG (sanitised)",
+        "Flow and window features (CSV)",
+        "Experiment logs"
+      ],
+      "paper": {
+        "cite": "Cheruku & Erukala, Zenodo 2026",
+        "title": "IoT-IDS Lab Dataset v1.0.1",
+        "doi": "10.5281/zenodo.24511639"
+      },
+      "notes": "NIT Warangal and Chaitanya Bharathi Institute of Technology. 52 sanitised captures of ESP8266 devices with TCP port scan, TCP bursts and UDP bursts: 214,564 packets, labelled per packet and per flow from the logs of the traffic generator and checked with a separate audit, with flow and window representations. Same authors and scenarios as Micro-IoT-IDS, released separately. The page reports a 9.1 MB archive and a volume of 218.4 MB. Version 1.0.1 (24 November 2026). Licence CC BY 4.0 (scripts MIT).",
+      "category": "iot",
+      "year": "2026",
+      "representation": "PCAP + derived",
+      "artifact": {
+        "traces": true,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "3"
+      },
+      "attack_families": [
+        "dos",
+        "scanning"
+      ],
+      "derivation_tool": "custom",
+      "size": {
+        "gb": "0.01",
+        "count": "214,564 packets"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "officeshield-ds-2026",
+      "name": "OfficeShield-DS",
+      "url": "https://ieee-dataport.org/documents/officeshield-ds-behavioral-network-flow-dataset-ai-enhanced-ids-iot-camera-environments",
+      "task": "DDoS detection in IoT camera networks",
+      "domain": "IoT / Office camera network",
+      "data": [
+        "Flow features (CSV, 40 features)"
+      ],
+      "paper": {
+        "cite": "Nadeem, Asif & Farooq, IEEE DataPort 2026",
+        "title": "OfficeShield-DS: A Behavioral Network Flow Dataset for AI-Enhanced IDS in IoT Camera Environments",
+        "doi": "10.21227/race-ar29"
+      },
+      "notes": "Air University. Flows captured on a Raspberry Pi 5 in an office environment with IoT cameras, with SYN, UDP, ICMP and HTTP floods generated by Python scripts: 715,581 flows with 40 features, plus a balanced subset of 125,000. No packet captures or payloads are distributed; the extraction tool is not stated. Created on 16 May 2026; 24 MB. Requires an IEEE DataPort account. Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "access": "registration",
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "4"
+      },
+      "attack_families": [
+        "dos"
+      ],
+      "size": {
+        "gb": "0.02",
+        "count": "715,581 flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "keystroke-protect-2026",
+      "name": "Keystroke-Protect",
+      "url": "https://data.mendeley.com/datasets/dmfmssrhtv/1",
+      "task": "Keylogger exfiltration detection",
+      "domain": "Malware / Keyloggers (laboratory hosts)",
+      "data": [
+        "Flow features (CSV)"
+      ],
+      "paper": {
+        "cite": "Bhat, Mendeley Data 2026",
+        "title": "Keystroke-Protect: Network Traffic Dataset for Keylogger Detection via Flow-Level Feature Analysis",
+        "doi": "10.17632/dmfmssrhtv.1"
+      },
+      "notes": "University of Kashmir. Five client-server keyloggers with four exfiltration strategies (periodic, buffered, event-driven, hybrid): 1,487 flows, 743 keylogger and 744 benign. Packet captures and the extraction tool are not stated. Version 1 (27 July 2026). Licence CC BY 4.0.",
+      "category": "malware",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "1"
+      },
+      "attack_families": [
+        "malware",
+        "exfiltration"
+      ],
+      "size": {
+        "count": "1,487 flows"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "emulator-generated-nid-2026",
+      "name": "Emulator-Generated NID Dataset (Five Attack Scenarios)",
+      "url": "https://zenodo.org/records/22844816",
+      "task": "Network intrusion detection (explainable AI)",
+      "domain": "Enterprise (EVE-NG emulation)",
+      "data": [
+        "Flow features (CICFlowMeter, CSV)",
+        "Validation scripts"
+      ],
+      "paper": {
+        "cite": "Keskin & Okatan, Zenodo 2026",
+        "title": "Emulator-Generated Network Intrusion Detection Dataset and Reproducibility Package for Five Attack Scenarios",
+        "doi": "10.5281/zenodo.22844816"
+      },
+      "notes": "Burdur Mehmet Akif Ersoy University. Traffic generated in EVE-NG with five attacks (SQL injection, FTP attack, brute force, DNS amplification, DDoS), as CICFlowMeter flows; the original packet captures are no longer available. Includes scripts for nested grouped validation, DDoS scalability, cross-environment tests with CICIDS2017 (not redistributed) and SHAP explanations. Version 1 (19 September 2026); the files are restricted on Zenodo and available on request. Licence CC BY 4.0.",
+      "category": "enterprise",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "access": "request",
+      "acquisition": "emulated",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "5"
+      },
+      "attack_families": [
+        "dos",
+        "bruteforce",
+        "web",
+        "other"
+      ],
+      "derivation_tool": "CICFlowMeter",
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "smart-home-ids-amrita-2026",
+      "name": "Smart Home Intrusion Detection Dataset",
+      "url": "https://data.mendeley.com/datasets/x95b37z2vy/1",
+      "task": "Multi-stage intrusion detection in smart homes",
+      "domain": "IoT / Smart home (Wi-Fi)",
+      "data": [
+        "CSV per device (23 features)",
+        "PCAP (filtered sample)"
+      ],
+      "paper": {
+        "cite": "Das & Nair, Data in Brief 2026",
+        "title": "A novel multi-stage attack dataset for smart home intrusion detection",
+        "doi": "10.1016/j.dib.2026.112770"
+      },
+      "notes": "Amrita Vishwa Vidyapeetham. Testbed with real Wi-Fi smart home devices and seven multi-stage attack scenarios emulated with MITRE Caldera: 178,831 samples with 23 features, in separate training and test sets, with binary and scenario labels. About 3 million packets were captured (Aircrack-ng, Wireshark) but only a filtered sample is distributed. Dataset DOI 10.17632/x95b37z2vy.1 (online since 12 April 2026). Licence CC BY 4.0.",
+      "category": "iot",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "emulated",
+      "labeling": [
+        "binary",
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "7"
+      },
+      "attack_families": [
+        "other"
+      ],
+      "derivation_tool": "custom (Python)",
+      "size": {
+        "count": "178,831 samples"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
+    },
+    {
+      "evidence": "verified",
+      "id": "unsw-iotsat-2026",
+      "name": "UNSW-IoTSAT",
+      "url": "https://github.com/Osama-Abdelhameed/UNSW-IoTSAT",
+      "task": "Intrusion and anomaly detection for satellite IoT communications",
+      "domain": "Satellite IoT (CCSDS, SDR)",
+      "data": [
+        "Feature tables (telemetry, RF metrics, attack type, severity, detection confidence)"
+      ],
+      "paper": {
+        "cite": "Abdelhameed, Turnbull & Koroniotis, Cyber Security and Applications 2026",
+        "title": "UNSW-IoTSAT: A hybrid testbed-derived dataset for enabling cybersecurity research in the smart satellite domain",
+        "doi": "10.1016/j.csa.2026.100133"
+      },
+      "notes": "UNSW Canberra. Hybrid testbed with an Ubuntu 22.04 workstation as ground station and two simulated satellite nodes linked by bladeRF x40 software-defined radios, and a Raspberry Pi 4 with Adafruit sensors; NTP timestamps. Features derived from the CCSDS communications between nodes and ground station, labelled with six attacks (jamming, spoofing, replay, DoS, man-in-the-middle, eavesdropping) and their severity, with detection confidence scores: more than 404,000 records. No packet captures are distributed. The files are on UNSW SharePoint, linked from the README. The repository is under the MIT licence; no licence is stated for the data.",
+      "category": "backbone",
+      "year": "2026",
+      "representation": "Derived only",
+      "artifact": {
+        "traces": false,
+        "derived": true
+      },
+      "acquisition": "hybrid",
+      "labeling": [
+        "multiclass"
+      ],
+      "classes": {
+        "benign": true,
+        "attack": "6"
+      },
+      "attack_families": [
+        "dos",
+        "spoofing",
+        "replay",
+        "other"
+      ],
+      "size": {
+        "count": "404,000+ records"
+      },
+      "notify": true,
+      "new_since": "2026-12-18"
     }
   ],
   "model_intro": "Each dataset of the Observatory is described by the same entity model as the paper: the dataset at the centre, linked to ten entities. The five above it describe where the dataset comes from (dashed lines are optional associations: not every dataset has a family, a paper or a derivation tool); the five below describe what it contains and how to get it. Every value is also a filter of the catalogue: select one to see the datasets that have it.",
