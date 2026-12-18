@@ -3112,6 +3112,94 @@
      "name": "ONE-MS-I"
     }
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "commit": "6bc3ce8",
+   "source": "repository",
+   "message": "Observatory 1.5: 16 new records (verified list of 18 Dec 2026)",
+   "changes": [
+    {
+     "kind": "added",
+     "id": "air-ds-2026-001",
+     "name": "AIR-DS-2026-001 (ARTEX vs Mizan Chain)"
+    },
+    {
+     "kind": "added",
+     "id": "cic-iec-61850-2026",
+     "name": "CIC-IEC-61850"
+    },
+    {
+     "kind": "added",
+     "id": "emulator-generated-nid-2026",
+     "name": "Emulator-Generated NID Dataset (Five Attack Scenarios)"
+    },
+    {
+     "kind": "added",
+     "id": "iec61850-goose-sv-hybrid-dt-2026",
+     "name": "IEC 61850 GOOSE and Sampled-Values Dataset from Hybrid Digital Twin"
+    },
+    {
+     "kind": "added",
+     "id": "iot-ids-lab-2026",
+     "name": "IoT-IDS Lab Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "iot-prism-corrected-flows-2026",
+     "name": "IoT-PRISM corrected-label flows"
+    },
+    {
+     "kind": "added",
+     "id": "iota-hornet-bruteforce-2026",
+     "name": "IOTA Hornet Brute-Force Authentication Attack Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "keystroke-protect-2026",
+     "name": "Keystroke-Protect"
+    },
+    {
+     "kind": "added",
+     "id": "itrust6g-labelled-traffic-2026",
+     "name": "Labelled Network Traffic Dataset: Malicious and Benign Captures for Intrusion Detection Research"
+    },
+    {
+     "kind": "added",
+     "id": "micro-iot-ids-2026",
+     "name": "Micro-IoT-IDS"
+    },
+    {
+     "kind": "added",
+     "id": "mm-5g-mec-2026",
+     "name": "MM-5G-MEC"
+    },
+    {
+     "kind": "added",
+     "id": "officeshield-ds-2026",
+     "name": "OfficeShield-DS"
+    },
+    {
+     "kind": "added",
+     "id": "sd5g-dataset-2026",
+     "name": "SD5G_DataSet"
+    },
+    {
+     "kind": "added",
+     "id": "smart-home-ids-amrita-2026",
+     "name": "Smart Home Intrusion Detection Dataset"
+    },
+    {
+     "kind": "added",
+     "id": "tactic-iot-2026",
+     "name": "TACTIC-IoT"
+    },
+    {
+     "kind": "added",
+     "id": "unsw-iotsat-2026",
+     "name": "UNSW-IoTSAT"
+    }
+   ]
   }
  ]
 }
